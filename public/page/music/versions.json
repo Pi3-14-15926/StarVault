@@ -1,5 +1,141 @@
 [
   {
+    "id": "mu8j4k5gcswg6z",
+    "projectId": "mpwreu1xdmxt5v",
+    "version": "v2.12.6",
+    "publishedAt": "2026-09-19T02:23:52Z",
+    "changelog": "目前新项目 Any Listen 的桌面版、Web 版已实现 LX Music 的大部分功能，并额外支持 WebDAV 歌曲播放、WebDAV 数据同步、独立播放列表等功能。\r\n以后的开发精力将主要集中在新项目上，之前大家在 LX Music 提的功能我们也会考虑在新项目中添加。\r\n对于日常使用 LX Music 的人可以试试迁移到 Any Listen，若遇到任何问题可以发 issue 反馈。\r\nAny Listen 的项目地址为 https://github.com/any-listen/any-listen\r\n\r\n### 优化\r\n\r\n- 优化 tx 推荐歌单列表\r\n- 优化禁用透明窗口的窗口边框显示效果\r\n\r\n### 修复\r\n\r\n- 修复打开某些 kg 歌单时歌曲丢失的问题\r\n- 修复 Windows 7 无法启动的问题\r\n- 修复禁用透明窗口时按 F11 无法全屏的问题\r\n\r\n### 安装包快捷链接\r\n\r\n- Windows x64: [lx-music-desktop-v2.12.6-x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-v2.12.6-x64-Setup.exe)\r\n- MacOS arm64: [lx-music-desktop-2.12.6-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop-2.12.6-arm64.dmg)\r\n- Linux amd64 deb: [lx-music-desktop_2.12.6_amd64.deb](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.6/lx-music-desktop_2.12.6_amd64.deb)\r\n\r\n### File MD5\r\n\r\n```\r\n\r\nEE6E6C58B4EBCBADD689A26904245412  lx-music-desktop-v2.12.6-arm64-Setup.exe\r\nFC8D5CA1486C20A80A3872CAC164BD96  lx-music-desktop-v2.12.6-x64-Setup.exe\r\nE465D42988B2DEB1524C3FB93FB8C93C  lx-music-desktop-v2.12.6-win_arm64-green.7z\r\nD45A6D2069F029152E114D8E6E4D3285  lx-music-desktop-v2.12.6-win_x64-green.7z\r\n555B3AE80DABAADC12BD9FAC054844B7  lx-music-desktop-v2.12.6-win7_x64-Setup.exe\r\n3FC618E78ACCDC3BCB84FE28506DD968  lx-music-desktop-v2.12.6-win7_x64-green.7z\r\n98C8CCAA07D25C9D8B3D93AE4145275E  lx-music-desktop-v2.12.6-win7_x86-green.7z\r\n\r\nMD5 (lx-music-desktop-2.12.6-arm64.dmg) = de41c1e9be5c1e761e35994f06a61bcf\r\nMD5 (lx-music-desktop-2.12.6-x64.dmg) = ad60f91f8ea01116e3518500d353b503\r\n\r\n8e3cec15c0ec0d0c56bff682a5e8bb54  lx-music-desktop_2.12.6_amd64.deb\r\n2811f0cd205af44246c004067711e7ba  lx-music-desktop_2.12.6_arm64.deb\r\nd43640d0971df6c4844a5a7ad63a7a9f  lx-music-desktop_2.12.6_armv7l.deb\r\n5f974677148d22eb692fc4c5b84c80d2  lx-music-desktop-2.12.6.x64.rpm\r\nfcf688e6ecfdbd92c39fa781fdf1a1f5  lx-music-desktop_2.12.6_x64.pacman\r\n9c1107bf03e4b3c5502ed47992706336  lx-music-desktop_2.12.6_x64.AppImage\r\n```\r\n\r\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)\r\n",
+    "downloadIds": [
+      "mu8j4k5grd50kk",
+      "mu8j4k5giqhgja",
+      "mu8j4k5gkk2gcf",
+      "mu8j4k5gqmtj2g",
+      "mu8j4k5g03z4uk",
+      "mu8j4k5g4jpam1",
+      "mu8j4k5gno7j06",
+      "mu8j4k5g8qpajv",
+      "mu8j4k5gqy1r6h",
+      "mu8j4k5gcoxdh3",
+      "mu8j4k5g85enuq",
+      "mu8j4k5gbbj1qj",
+      "mu8j4k5gxdrzz5",
+      "mu8j4k5gy92tvy",
+      "mu8j4k5gxo49rz",
+      "mu8j4k5ghohpgc",
+      "mu8j4k5gnzvel9",
+      "mu8j4k5g5qv7kz",
+      "mu8j4k5gniaavb",
+      "mu8j4k5gxq3krb",
+      "mu8j4k5gvmodkg",
+      "mu8j4k5gch9vsa",
+      "mu8j4k5g6vmego",
+      "mu8j4k5gfft41n",
+      "mu8j4k5gf54ph4"
+    ]
+  },
+  {
+    "id": "mu1itpkdbu4mu1",
+    "projectId": "mpwreu1xdmxt5v",
+    "version": "v2.12.5",
+    "publishedAt": "2026-09-13T17:24:35Z",
+    "changelog": "目前新项目 Any Listen 的桌面版、Web 版已实现 LX Music 的大部分功能，并额外支持 WebDAV 歌曲播放、WebDAV 数据同步、独立播放列表等功能。\r\n以后的开发精力将主要集中在新项目上，之前大家在 LX Music 提的功能我们也会考虑在新项目中添加。\r\n对于日常使用 LX Music 的人可以试试迁移到 Any Listen，若遇到任何问题可以发 issue 反馈。\r\nAny Listen 的项目地址为 https://github.com/any-listen/any-listen\r\n\r\n### 修复\r\n\r\n- 修复自定义主题编辑器的颜色选择器默认值显示异常的问题（#2957）\r\n- 修复下载的 MP3 文件内嵌歌曲数据失败的问题（#2959）\r\n\r\n### 安装包快捷链接\r\n\r\n- Windows x64: [lx-music-desktop-v2.12.5-x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.5/lx-music-desktop-v2.12.5-x64-Setup.exe)\r\n- MacOS arm64: [lx-music-desktop-2.12.5-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.5/lx-music-desktop-2.12.5-arm64.dmg)\r\n- Linux amd64 deb: [lx-music-desktop_2.12.5_amd64.deb](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.5/lx-music-desktop_2.12.5_amd64.deb)\r\n\r\n### File MD5\r\n\r\n```\r\n60788AF789A32A16E1D5AB2B40570D45  lx-music-desktop-v2.12.5-arm64-Setup.exe\r\nDA92BA41848DB2605C07E8427FAD192A  lx-music-desktop-v2.12.5-x64-Setup.exe\r\n7B828CDC7ADAE6D08F0E7D288F846AEA  lx-music-desktop-v2.12.5-win_arm64-green.7z\r\n1F109D12022A45888AE6E5B0C2DCEEFB  lx-music-desktop-v2.12.5-win_x64-green.7z\r\n5E333B0D09812D2B4201F7084BD72FC7  lx-music-desktop-v2.12.5-win7_x64-Setup.exe\r\n37A657F2B6E0DE33E3BE5860B8AD2576  lx-music-desktop-v2.12.5-win7_x64-green.7z\r\n458E89515CF9F862D2283248FE2BFA14  lx-music-desktop-v2.12.5-win7_x86-green.7z\r\n\r\nMD5 (lx-music-desktop-2.12.5-arm64.dmg) = 08546c997e2e54e13c18a361ec3c8342\r\nMD5 (lx-music-desktop-2.12.5-x64.dmg) = 876137f737075ddfcc2df36580c70f3d\r\n\r\nc14035816430538622aa913d92c822ce  lx-music-desktop_2.12.5_amd64.deb\r\n940748458aa9293f5631a85eb8655bf5  lx-music-desktop_2.12.5_arm64.deb\r\n8bac0431a6c039fbd6e5a05ea1019a15  lx-music-desktop_2.12.5_armv7l.deb\r\n1ec4e8e169d8a230fb612aaed193a59f  lx-music-desktop-2.12.5.x64.rpm\r\nc4cf29b0ef095eda5b605a711fb5a483  lx-music-desktop_2.12.5_x64.pacman\r\n5259bbf5bf01f333bf31ad93c49d0d4b  lx-music-desktop_2.12.5_x64.AppImage\r\n```\r\n\r\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)",
+    "downloadIds": [
+      "mu1itpkdjgtxyb",
+      "mu1itpkdnrh4d5",
+      "mu1itpkd1v56zf",
+      "mu1itpkd28uf3t",
+      "mu1itpkdrxcwii",
+      "mu1itpkd15ox3d",
+      "mu1itpkdamtha4",
+      "mu1itpkduaax8s",
+      "mu1itpkdrk8jge",
+      "mu1itpkdxib7hu",
+      "mu1itpkdzbg42t",
+      "mu1itpkdoh12rt",
+      "mu1itpkdyk1w6x",
+      "mu1itpkd3ozwuv",
+      "mu1itpkda54v25",
+      "mu1itpkdhgunuh",
+      "mu1itpkdseh0z5",
+      "mu1itpkdk6hokt",
+      "mu1itpkdtwjhq4",
+      "mu1itpkdm7hreb",
+      "mu1itpkda1qcrj",
+      "mu1itpkd2d007d",
+      "mu1itpkdskzxmz",
+      "mu1itpkdf5r8a9",
+      "mu1itpkdkfsgd4"
+    ]
+  },
+  {
+    "id": "mtyiaf3g3mkfo2",
+    "projectId": "mpwreu1xdmxt5v",
+    "version": "v2.12.4",
+    "publishedAt": "2026-09-12T13:11:02Z",
+    "changelog": "目前新项目 Any Listen 的桌面版、Web 版已实现 LX Music 的大部分功能，并额外支持 WebDAV 歌曲播放、WebDAV 数据同步、独立播放列表等功能。\r\n以后的开发精力将主要集中在新项目上，之前大家在 LX Music 提的功能我们也会考虑在新项目中添加。\r\n对于日常使用 LX Music 的人可以试试迁移到 Any Listen，若遇到任何问题可以发 issue 反馈。\r\nAny Listen 的项目地址为 https://github.com/any-listen/any-listen\r\n\r\n### 修复\r\n\r\n- 修复自定义主题背景图片无法显示的问题\r\n\r\n### 安装包快捷链接\r\n\r\n- Windows x64: [lx-music-desktop-v2.12.4-x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.4/lx-music-desktop-v2.12.4-x64-Setup.exe)\r\n- MacOS arm64: [lx-music-desktop-2.12.4-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.4/lx-music-desktop-2.12.4-arm64.dmg)\r\n- Linux amd64 deb: [lx-music-desktop_2.12.4_amd64.deb](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.4/lx-music-desktop_2.12.4_amd64.deb)\r\n\r\n### File MD5\r\n\r\n```\r\n11DEB150E3F3FB6BE83684AAB9D9BD79  lx-music-desktop-v2.12.4-arm64-Setup.exe\r\nEF111435343AE47193274386339A3B17  lx-music-desktop-v2.12.4-x64-Setup.exe\r\n328EAB7C41894DEE6903B96FA29ABE35  lx-music-desktop-v2.12.4-win_arm64-green.7z\r\n4536C1764A111A72F0FFD1B6BC26B291  lx-music-desktop-v2.12.4-win_x64-green.7z\r\n0A268A2418F778624A28D5AC64A78174  lx-music-desktop-v2.12.4-win7_x64-Setup.exe\r\n65E3B8416832022A5855508F0667C5E8  lx-music-desktop-v2.12.4-win7_x64-green.7z\r\n8E113992FD5840170FDA8104E78450E7  lx-music-desktop-v2.12.4-win7_x86-green.7z\r\n\r\nMD5 (lx-music-desktop-2.12.4-arm64.dmg) = 2d8c164fe7f03ecbcca61a97ddb5d402\r\nMD5 (lx-music-desktop-2.12.4-x64.dmg) = e36d2a257fe75f3bd7791d8f1b6bb5e1\r\n\r\n47ea6b3bf407b030f61a730915501343  lx-music-desktop_2.12.4_amd64.deb\r\nff9530f5c73eed058b615514e4ad6520  lx-music-desktop_2.12.4_arm64.deb\r\nba8c4187d1f87506f4aef7bd29a652ac  lx-music-desktop_2.12.4_armv7l.deb\r\n4f4f88296dc6fabaf2691c23a014e137  lx-music-desktop-2.12.4.x64.rpm\r\n921585545c6bb143e6b4f039b5740d4b  lx-music-desktop_2.12.4_x64.pacman\r\ne66d340d73c2673f4a7dec1523441d0e  lx-music-desktop_2.12.4_x64.AppImage\r\n```\r\n\r\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)\r\n",
+    "downloadIds": [
+      "mtyiaf3gnzjsdw",
+      "mtyiaf3gek8o9i",
+      "mtyiaf3gws3j7l",
+      "mtyiaf3g1cf3a4",
+      "mtyiaf3gyfvcrq",
+      "mtyiaf3gbqs3xd",
+      "mtyiaf3giyfy67",
+      "mtyiaf3g9qhyui",
+      "mtyiaf3grddvke",
+      "mtyiaf3g5cl5mx",
+      "mtyiaf3g2eu9j2",
+      "mtyiaf3guca9ee",
+      "mtyiaf3g7sexa1",
+      "mtyiaf3gji9s0h",
+      "mtyiaf3g6rmifa",
+      "mtyiaf3g61fpjn",
+      "mtyiaf3g8jm82z",
+      "mtyiaf3g0zj15a",
+      "mtyiaf3g3j0wi4",
+      "mtyiaf3g5q8q42",
+      "mtyiaf3g7e7pjb",
+      "mtyiaf3gbkvxfp",
+      "mtyiaf3gmdfwj5",
+      "mtyiaf3godgzi0",
+      "mtyiaf3gjt2h9f"
+    ]
+  },
+  {
+    "id": "mtyiaf3govlw1r",
+    "projectId": "mpwreu1xdmxt5v",
+    "version": "v2.12.3",
+    "publishedAt": "2026-09-12T05:23:58Z",
+    "changelog": "目前新项目 Any Listen 的桌面版、Web 版已实现 LX Music 的大部分功能，并额外支持 WebDAV 歌曲播放、WebDAV 数据同步、独立播放列表等功能。\r\n以后的开发精力将主要集中在新项目上，之前大家在 LX Music 提的功能我们也会考虑在新项目中添加。\r\n对于日常使用 LX Music 的人可以试试迁移到 Any Listen，若遇到任何问题可以发 issue 反馈。\r\nAny Listen 的项目地址为 https://github.com/any-listen/any-listen\r\n\r\n### 优化\r\n\r\n- 优化kw歌单列表数据显示\r\n- 同步服务在连接时允许URL重定向\r\n- Linux 点击托盘时将显示主界面（#2840）\r\n- 优化自动换源歌曲匹配机制\r\n\r\n### 修复\r\n\r\n- 修复 kg 搜索结果显示问题 (#2782)\r\n- 修复某些情况下开放 API 获取到的音量为 0 的问题 (#2790)\r\n- 修复 mg 图片、歌词获取\r\n- 修复某些 tx 歌单打开失败的问题 (#1060, @ght-000)\r\n- 修复在某些情况下添加、移动歌曲时可能导致保存的歌曲顺序不对的问题（#2842）\r\n- 修复歌词标签解析格式没有严格按照标准的问题（#2855）\r\n- 修复 tx 歌曲搜索失败的问题（#2848, @ikun0014）\r\n\r\n### 安装包快捷链接\r\n\r\n- Windows x64: [lx-music-desktop-v2.12.3-x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.3/lx-music-desktop-v2.12.3-x64-Setup.exe)\r\n- MacOS arm64: [lx-music-desktop-2.12.3-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.3/lx-music-desktop-2.12.3-arm64.dmg)\r\n- Linux amd64 deb: [lx-music-desktop_2.12.3_amd64.deb](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.3/lx-music-desktop_2.12.3_amd64.deb)\r\n\r\n### File MD5\r\n\r\n```\r\nDC099FE3EEB367887A10D69049AD5E3F  lx-music-desktop-v2.12.3-arm64-Setup.exe\r\n58089AF957A54E7C0BB4A08507782835  lx-music-desktop-v2.12.3-x64-Setup.exe\r\nAEE8A2E55C2E5426E74AC83C357F7A2B  lx-music-desktop-v2.12.3-win_arm64-green.7z\r\nD2B168210746F7E36CB5ECD42C10ED2D  lx-music-desktop-v2.12.3-win_x64-green.7z\r\nFF90AB7A89137B2E919DE0F99E3CBFEF  lx-music-desktop-v2.12.3-win7_x64-Setup.exe\r\n6E2BA0A3BD3415075BC170FC025D481B  lx-music-desktop-v2.12.3-win7_x64-green.7z\r\n8F2F9ABC8E042E5F7AE30B766276FC16  lx-music-desktop-v2.12.3-win7_x86-green.7z\r\n\r\nMD5 (lx-music-desktop-2.12.3-arm64.dmg) = b9aacbc215a53b1bf53811be97216162\r\nMD5 (lx-music-desktop-2.12.3-x64.dmg) = f3025a03a08d5d235d0d822b5dd8c10f\r\n\r\n9f4878fbf52206ba13c3621af340ded3  lx-music-desktop_2.12.3_amd64.deb\r\nd3ac513e3aac266fb5c7b9b002677c04  lx-music-desktop_2.12.3_arm64.deb\r\n93d90cf28133c3643983caffc8cd8141  lx-music-desktop_2.12.3_armv7l.deb\r\na67f12fc55022aefaa4c4a2ea845b0c0  lx-music-desktop-2.12.3.x64.rpm\r\n6ba62ac35d1a7ee0caf2148eae71438c  lx-music-desktop_2.12.3_x64.pacman\r\n9491b256f1255f734152e3b217dd5553  lx-music-desktop_2.12.3_x64.AppImage\r\n```\r\n\r\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)\r\n",
+    "downloadIds": [
+      "mtyiaf3gjo3nsn",
+      "mtyiaf3gl4qjq6",
+      "mtyiaf3gcsyv2d",
+      "mtyiaf3grbipum",
+      "mtyiaf3gbze0xm",
+      "mtyiaf3gyui2te",
+      "mtyiaf3gjs3l4r",
+      "mtyiaf3g41klo1",
+      "mtyiaf3gklgtfb",
+      "mtyiaf3gfgoywu",
+      "mtyiaf3gkhbpnl",
+      "mtyiaf3g6us6ae",
+      "mtyiaf3gl50yno",
+      "mtyiaf3gknlvsk",
+      "mtyiaf3guleq4t",
+      "mtyiaf3gnvb9uy",
+      "mtyiaf3gfzaibk",
+      "mtyiaf3gjm5cnu",
+      "mtyiaf3gsed5uz",
+      "mtyiaf3ggupyi3",
+      "mtyiaf3gbap7ve",
+      "mtyiaf3gtuanio",
+      "mtyiaf3gsv7zbe",
+      "mtyiaf3goodaao",
+      "mtyiaf3g5gju5o"
+    ]
+  },
+  {
     "id": "mpwreeavwjr9sc",
     "projectId": "mpwreu1xdmxt5v",
     "version": "v2.12.2",
@@ -685,6 +821,34 @@
     ]
   },
   {
+    "id": "mu8j4kj0nuodw2",
+    "projectId": "mqdz0w9jb6a6mx",
+    "version": "v1.9.1",
+    "publishedAt": "2026-09-19T02:04:49Z",
+    "changelog": "### 优化\n\n- 优化 tx 推荐歌单列表\n\n### 修复\n\n- 修复打开某些 kg 歌单时歌曲丢失的问题\n\n### File MD5\n```\nacf082837b4340c89509b078af17de0c  lx-music-mobile-v1.9.1-arm64-v8a.apk\nd5bce179c988097f40628e9fb2607a86  lx-music-mobile-v1.9.1-armeabi-v7a.apk\n6e2f249f798f36e1fe41803deab575b1  lx-music-mobile-v1.9.1-universal.apk\n5ec9e4fc4056b027fc95f41a62bf8b61  lx-music-mobile-v1.9.1-x86.apk\n98f5040e8b13ea2870ff4c5d7cf8e2d7  lx-music-mobile-v1.9.1-x86_64.apk\n```\n\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)\n\n",
+    "downloadIds": [
+      "mu8j4kj06mx2ti",
+      "mu8j4kj0fucghe",
+      "mu8j4kj0ntonp1",
+      "mu8j4kj0sn8ttc",
+      "mu8j4kj0674t80"
+    ]
+  },
+  {
+    "id": "mtyiafiemyi3r8",
+    "projectId": "mqdz0w9jb6a6mx",
+    "version": "v1.9.0",
+    "publishedAt": "2026-09-12T04:48:29Z",
+    "changelog": "### 新增\n\n- 歌曲菜单新增 “清理缓存” 按钮，可用于清理 URL 缓存，当某首歌获取到了错误的歌曲链接时，可以使用该功能清理与其关联的歌曲URL缓存\n\n### 优化\n\n- 优化自动换源歌曲匹配机制\n\n### 修复\n\n- 修复 kg 搜索结果显示问题\n- 修复某些 tx 歌单打开失败的问题 (@ght-000)\n- 修复 mg 图片、歌词获取\n- 修复 tx 歌单翻页问题 (#1107, @jtcai)\n- 修复 tx 歌曲搜索失败的问题（@ikun0014）\n\n### File MD5\n```\n632b0de28e880a6caaea4c5200ed3f73  lx-music-mobile-v1.9.0-arm64-v8a.apk\ne66c56379f906d6619f8664a1d10ac88  lx-music-mobile-v1.9.0-armeabi-v7a.apk\nc59cec19807f2e4efb31119b93650c5b  lx-music-mobile-v1.9.0-universal.apk\ne4b4b7d2d113a99891f007a4afb60158  lx-music-mobile-v1.9.0-x86.apk\nc12353c7908ba85337bf412c5a509d7c  lx-music-mobile-v1.9.0-x86_64.apk\n```\n\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)\n\n",
+    "downloadIds": [
+      "mtyiafiestruee",
+      "mtyiafie8zppg0",
+      "mtyiafied9a7e6",
+      "mtyiafie05hzii",
+      "mtyiafie0fgs2u"
+    ]
+  },
+  {
     "id": "mqdz0wa7fzztrb",
     "projectId": "mqdz0w9jb6a6mx",
     "version": "v1.8.4",
@@ -969,6 +1133,48 @@
       "mqdz0wkpd9u8k0",
       "mqdz0wksudxz7m",
       "mqdz0wkv9ol1ot"
+    ]
+  },
+  {
+    "id": "mtzz1wv8ix8x3a",
+    "projectId": "mqdz4vlw18enkx",
+    "version": "v1.0.0-beta.3",
+    "publishedAt": "2026-09-13T14:28:51Z",
+    "changelog": "1. 修复歌曲详情页手机横屏显示异常，调整了横屏下的布局\r\n2. 补上下载路径的选择入口，在「设置 → 下载」里可以修改\r\n3. 修复扫描音乐时漏掉 SD 卡的问题\r\n4. 歌单、本地音乐等列表支持一键定位正在播放的歌曲\r\n5. 歌词页正在播放的歌词会用主题强调色高亮\r\n6. 修复 WebDAV 备份恢复一直没反应的问题，超时会给出提示\r\n7. 修复部分本地音乐的歌名、歌手乱码，重新扫描后会尝试修正，不会修改音乐文件\r\n8. 插件安装失败的提示更具体了，复制链接时混进的不可见字符也会自动清理\r\n9. 减少了播放失败时的重复请求\r\n10. 修复部分直链、WebDAV 歌曲有内嵌封面，但播放页不显示的问题\r\n11. 调整了设置背景图片时候的取色逻辑和主题\r\n12. 本地扫描默认排除部分常见录音目录，并识别 `.nomedia` 标记，减少扫进录音、缓存音频的情况\r\n13. 「下载完成后加入本地音乐」挪到「设置 → 下载」，默认开启，之前手动关闭的会保留\r\n14. 歌单数据损坏或迁移异常时，会留下更明确的错误日志，方便排查",
+    "downloadIds": [
+      "mtzz1wv8e315x3",
+      "mtzz1wv8fb4439",
+      "mtzz1wv83zuuhu",
+      "mtzz1wv8noe4qh",
+      "mtzz1wv8gen9pq"
+    ]
+  },
+  {
+    "id": "mtrhvh0h94f42u",
+    "projectId": "mqdz4vlw18enkx",
+    "version": "v1.0.0-beta.2",
+    "publishedAt": "2026-09-06T16:13:31Z",
+    "changelog": "修复了一些bug",
+    "downloadIds": [
+      "mtrhvh0hdok1sc",
+      "mtrhvh0hmy6xyz",
+      "mtrhvh0huduqjc",
+      "mtrhvh0hdb5i7y",
+      "mtrhvh0h1q1pls"
+    ]
+  },
+  {
+    "id": "mtpxib0db81rbs",
+    "projectId": "mqdz4vlw18enkx",
+    "version": "v1.0.0-beta.1",
+    "publishedAt": "2026-09-06T10:54:50Z",
+    "changelog": "重写了软件.\r\n完整代码会随正式版一起更新到主分支",
+    "downloadIds": [
+      "mtpxib0dhlxji3",
+      "mtpxib0dksrn0r",
+      "mtpxib0d7j3p1s",
+      "mtpxib0dxsdjh8",
+      "mtpxib0d5eilia"
     ]
   },
   {
@@ -1415,6 +1621,28 @@
     ]
   },
   {
+    "id": "mu2v8vklg5zqw6",
+    "projectId": "mqdzbe8bbd2xu8",
+    "version": "v1.3.9",
+    "publishedAt": "2026-09-15T10:56:25Z",
+    "changelog": "1、新增：专辑/歌手/歌单 搜索功能\r\n2、支持播放器页面 ❤️取消歌曲喜欢功能（从自建歌单移除改歌曲）\r\n3、底部播放器新增❤️图标，可以喜欢加入歌单或者取消\r\n4、修复后台顺序播放老是来回播放四首歌曲问题\r\n5、修复退出登录点击登录老是卡在 “正在登录恢复状态” 页面问题\r\n6、首页新增推荐热门MV板块\r\n7、优化MV搜索页面\r\n8、我的-更多设置新增【后台播放保护】设置\r\n9、更多设置-默认播放音质：支持自定义对应线路所有音质\r\n10、优化搜索页面下载弹窗，即使获取音质大小失败也不影响下载弹窗显示\r\n11、修复 Android 7 系统手机下载歌曲闪退问题\r\n12、修复 Android 7 系统手机部分页面返回闪退问题\r\n13、移除播放歌曲app底部提示\r\n14、优化一下app首页加载\r\n15、新增本地自动备份歌单数据功能，支持管理歌单备份数据\r\n16、新建歌单长按支持批量移除歌曲\r\n17、优化桌面歌词、播放页歌词同步，桌面歌词支持显示双语翻译歌词\r\n18、优化播放器页面UI，支持播放器页直接开启关闭桌面歌词\r\n19、我的 – 更多设置 – 下载设置支持下载歌曲是否包括翻译\r\n20、本地歌曲支持自定义元数据功能，播放器页支持自定义匹配歌词、封面\r\n21、我的 -更多设置新增：app服务线路选择功能，可自动选择服务线路，避免当地运营商网络拦截导致无法播放歌曲、登录账号同步服务异常等问题\r\n22、修复小q线路搜索不稳定的问题",
+    "downloadIds": [
+      "mu2v8vklv2vq3n",
+      "mu2v8vklka9spj"
+    ]
+  },
+  {
+    "id": "msg5k6o7mp1h4k",
+    "projectId": "mqdzbe8bbd2xu8",
+    "version": "v1.3.8",
+    "publishedAt": "2026-08-05T13:55:26Z",
+    "changelog": "1、修复单曲循环模式下通知了没有下一曲按钮\r\n2、新增账号系统，支持云端同步歌单数据\r\n3、更多播放设置新增自定义播放器页面歌词大小、透明度\r\n4、支持用户分享自建歌单给其他用户导入\r\n5、新增哔哩哔哩线路，支持显示多P结果\r\n6、优化综合搜索速度\r\n7、更多设置 – 搜索设置：支持搜索线路自定义加载页数\r\n8、接入bugly上报崩溃日志，方便后续优化\r\n9、修复APP切换前后台闪退崩溃问题\r\n10、修复小狗线路蝰蛇全景声、蝰蛇超清音质无法下载问题\r\n11、更多设置新增：【其他应用播放声音时，自动暂停播放】\r\n12、新增校验歌单本地歌曲是否有效，无效自动下一曲\r\n13、优化播放器页面横屏样式\r\n14、修复排序A-Z没有按照规格排序问题",
+    "downloadIds": [
+      "msg5k6o7pps88i",
+      "msg5k6o7oqhmzy"
+    ]
+  },
+  {
     "id": "mr0q5bu8bvsfya",
     "projectId": "mqdzbe8bbd2xu8",
     "version": "v1.3.7",
@@ -1600,6 +1828,46 @@
     "changelog": "1、优化APP首页UI界面样式\r\n2、优化播放器页面（可切换大专辑图和歌词）\r\n3、修复批量下载歌曲封面不正确问题\r\n4、添加深色模式，可切换浅色/深色\r\n5、修复本地歌曲无法切换下一曲上一曲问题\r\n6、增加搜索页面右侧图标触摸范围，防止误触播放歌曲\r\n7、新增超时检测，歌曲播放卡住超6秒自动播放下一曲\r\n8、新增搜索歌曲可以加载下一页更多歌曲\r\n9、搜索歌曲不同线路单独统计滚动位置",
     "downloadIds": [
       "mqdzbeffgvhcvm"
+    ]
+  },
+  {
+    "id": "mtpxic3k5rr7hc",
+    "projectId": "mqdzae23et9isy",
+    "version": "12.3.2",
+    "publishedAt": "2026-09-06T12:59:47Z",
+    "changelog": "回归 Salt Player AUDIOFX V4，放入 Salt Player 均衡器 V4 选项卡（无需 Pro）\r\n优化 Salt Player 均衡器音效列表样式\r\n优化 Morvanium 内存占用\r\n优化 USB 独占对 JM6PRO 2 的适配\r\n修复关闭 USB 独占模式后仍触发系统授权入口的问题\r\n修复迷你播放条和播放界面封面过渡的阴影动画问题\r\n其他的一些细节优化和问题修复",
+    "downloadIds": [
+      "mtpxic3keisjnu"
+    ]
+  },
+  {
+    "id": "mtk9zfelrk8s66",
+    "projectId": "mqdzae23et9isy",
+    "version": "12.3.1",
+    "publishedAt": "2026-09-02T11:09:30Z",
+    "changelog": "优化软件内存占用\r\n修复 Salt Player 均衡器保存异常的问题",
+    "downloadIds": [
+      "mtk9zfelql126t"
+    ]
+  },
+  {
+    "id": "mtiurq8doizsfu",
+    "projectId": "mqdzae23et9isy",
+    "version": "12.3.0",
+    "publishedAt": "2026-09-01T06:31:32Z",
+    "changelog": "*对比 12.2.2\r\n全新 Salt Player 均衡器（PRO）\r\n  - 8000+ AutoEQ 配置参数\r\n  - 20+ 内置均衡预设\r\n  - 图形化，至高 32 段参数均衡器\r\n  - 支持自定义，导入导出\r\n \r\n新增 Morvanium 智能过渡（Audiophile Pack 包）\r\n新增迷你播放条至播放界面的封面过渡动画\r\n新增支持播放队列拖拽排序歌曲\r\n新增支持 FLAC ID3 标签头封面\r\n新增歌词获取顺序调整（SPL、LRC、内嵌）\r\n新增支持 .spl 拓展歌词文件\r\n新增艺术家页面按数量排序的功能\r\n新增专辑页面在年份排序显示快速滚动条\r\n优化 USB 独占稳定性\r\n优化歌曲扫描流程\r\n优化 USB 独占音量进度条为 100 等级\r\n优化侧边栏手势滚动处理\r\n修复系统音量条无法控制 USB 独占音量的问题",
+    "downloadIds": [
+      "mtiurq8d68t6vj"
+    ]
+  },
+  {
+    "id": "msn8lnjv4poomv",
+    "projectId": "mqdzae23et9isy",
+    "version": "12.2.0",
+    "publishedAt": "2026-08-10T12:54:32Z",
+    "changelog": "全新的播放界面展开折叠动画，对部分机型实现了屏幕圆角的完美适配\r\n全新适配 libFLAC 1.5.0\r\n新增支持 M4A 容器 ReplayGain 标签\r\n新增适配词幕 Lyricon\r\n新增帮助与反馈 -> 诊断日志辅助记录反馈软件运行情况\r\n新增 USB 独占固定采样率输出模式与 300 级高精度音量\r\n变更关于描述 App 备案号改成 App 核准号\r\n优化音频焦点处理\r\n优化播放队列功能稳定性\r\n优化一些 UI 布局\r\n优化软件安全性\r\n优化 USB 独占对 Yuandao TC3 的适配\r\n修复无法解析 MP3 格式超过 3 MiB 大小封面的问题\r\n修复专辑封面查看超大图崩溃的问题\r\n修复液态玻璃迷你播放条效果可能崩溃的问题\r\n修复专辑详情页面反馈可能崩溃的问题\r\n修复启动软件悬浮窗状态栏歌词可能崩溃的问题\r\n修复内置网页页面跟随应用深色模式可能异常的问题\r\n修复播放界面歌词界面的嵌套滚动问题\r\n修复 GB2312 日文歌词编码误判为 BIG5 的问题\r\n修复 USB 独占 FreeDSP Mini 左右声道音量不同步的问题\r\n修复在部分系统上跟随系统深色模式失效的问题\r\n修复 USB 独占在部分系统上内核重连崩溃的问题",
+    "downloadIds": [
+      "msn8lnjvwiuvzw"
     ]
   },
   {

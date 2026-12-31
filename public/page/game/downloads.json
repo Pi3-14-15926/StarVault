@@ -1160,6 +1160,38 @@
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
   },
   {
+    "id": "mu9yqhqgs0yubn",
+    "versionId": "mu9yqhqg6wn1je",
+    "platform": "Other",
+    "filename": "Game.Cheats.Manager.Portable.2.5.1.zip",
+    "size": "51.3 MB",
+    "url": "https://github.com/dyang886/Game-Cheats-Manager/releases/download/v2.5.1/Game.Cheats.Manager.Portable.2.5.1.zip"
+  },
+  {
+    "id": "mu9yqhqg7ua3kh",
+    "versionId": "mu9yqhqg6wn1je",
+    "platform": "Windows",
+    "filename": "Game.Cheats.Manager.Setup.2.5.1.exe",
+    "size": "37.6 MB",
+    "url": "https://github.com/dyang886/Game-Cheats-Manager/releases/download/v2.5.1/Game.Cheats.Manager.Setup.2.5.1.exe"
+  },
+  {
+    "id": "mt5sd27nlv8aus",
+    "versionId": "mt5sd27njke4z3",
+    "platform": "Other",
+    "filename": "Game.Cheats.Manager.Portable.2.5.0.zip",
+    "size": "53.4 MB",
+    "url": "https://github.com/dyang886/Game-Cheats-Manager/releases/download/v2.5.0/Game.Cheats.Manager.Portable.2.5.0.zip"
+  },
+  {
+    "id": "mt5sd27nf47k6m",
+    "versionId": "mt5sd27njke4z3",
+    "platform": "Windows",
+    "filename": "Game.Cheats.Manager.Setup.2.5.0.exe",
+    "size": "39.1 MB",
+    "url": "https://github.com/dyang886/Game-Cheats-Manager/releases/download/v2.5.0/Game.Cheats.Manager.Setup.2.5.0.exe"
+  },
+  {
     "id": "mqf8eor35dw4rj",
     "versionId": "mqf8eoqlmqnjeq",
     "platform": "Windows",
@@ -1368,6 +1400,70 @@
     "url": "https://github.com/dyang886/Game-Cheats-Manager/releases/download/v2.0.0/Game.Cheats.Manager.Setup.2.0.0.exe",
     "downloadCount": 168411,
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
+  },
+  {
+    "id": "mtzz20ocbsezim",
+    "versionId": "mtzz20ocj9z59s",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.1-legacy-xr.apk",
+    "size": "542.2 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.1/gamenative-v1.2.1-legacy-xr.apk"
+  },
+  {
+    "id": "mtzz20ocqg6gph",
+    "versionId": "mtzz20ocj9z59s",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.1.apk",
+    "size": "541.0 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.1/gamenative-v1.2.1.apk"
+  },
+  {
+    "id": "mtpxiepgh7bqtv",
+    "versionId": "mtpxiepgo6era5",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.1-prerelease-legacy-xr.apk",
+    "size": "542.2 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.1-prerelease/gamenative-v1.2.1-prerelease-legacy-xr.apk"
+  },
+  {
+    "id": "mtpxiepgy9t6q0",
+    "versionId": "mtpxiepgo6era5",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.1-prerelease.apk",
+    "size": "540.9 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.1-prerelease/gamenative-v1.2.1-prerelease.apk"
+  },
+  {
+    "id": "mtc1q60kea9hxc",
+    "versionId": "mtc1q60kge5zem",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.0-legacy-xr.apk",
+    "size": "540.7 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.0/gamenative-v1.2.0-legacy-xr.apk"
+  },
+  {
+    "id": "mtc1q60k5jrv9a",
+    "versionId": "mtc1q60kge5zem",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.0.apk",
+    "size": "540.5 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.0/gamenative-v1.2.0.apk"
+  },
+  {
+    "id": "mt02trydohsir6",
+    "versionId": "mt02tryday86xa",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.0-prerelease-legacy-xr.apk",
+    "size": "540.4 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.0-prerelease/gamenative-v1.2.0-prerelease-legacy-xr.apk"
+  },
+  {
+    "id": "mt02trydjalhsn",
+    "versionId": "mt02tryday86xa",
+    "platform": "Android",
+    "filename": "gamenative-v1.2.0-prerelease.apk",
+    "size": "540.4 MB",
+    "url": "https://github.com/utkarshdalal/GameNative/releases/download/v1.2.0-prerelease/gamenative-v1.2.0-prerelease.apk"
   },
   {
     "id": "ms1tgyij852sy7",

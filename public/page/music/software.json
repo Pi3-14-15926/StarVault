@@ -9,8 +9,8 @@
     "featured": true,
     "githubRepo": "lyswhut/lx-music-desktop",
     "githubUrl": "https://github.com/lyswhut/lx-music-desktop",
-    "stars": 52347,
-    "forks": 6924,
+    "stars": 53818,
+    "forks": 7023,
     "platforms": [
       "Linux",
       "Other",
@@ -18,7 +18,8 @@
       "Windows"
     ],
     "latestVersionId": "mpwreeavwjr9sc",
-    "latestUpdateTime": "2026-05-01T05:35:34Z"
+    "latestUpdateTime": "2026-09-19T02:23:52Z",
+    "latestVersion": "v2.12.6"
   },
   {
     "id": "mqdz0w9jb6a6mx",
@@ -30,11 +31,12 @@
     "featured": false,
     "githubRepo": "lyswhut/lx-music-mobile",
     "githubUrl": "https://github.com/lyswhut/lx-music-mobile",
-    "latestUpdateTime": "2023-03-26T12:18:06Z",
+    "latestUpdateTime": "2026-09-19T02:04:49Z",
     "website": "LX Music 移动版",
-    "stars": 17578,
-    "forks": 2018,
-    "latestVersionId": "mqdz0wkh0n4nc6"
+    "stars": 18372,
+    "forks": 2112,
+    "latestVersionId": "mqdz0wkh0n4nc6",
+    "latestVersion": "v1.9.1"
   },
   {
     "id": "mqdz4vlw18enkx",
@@ -46,10 +48,11 @@
     "featured": false,
     "githubRepo": "maotoumao/MusicFree",
     "githubUrl": "https://github.com/maotoumao/MusicFree",
-    "latestUpdateTime": "2023-03-26T15:46:45Z",
-    "stars": 25717,
-    "forks": 1819,
-    "latestVersionId": "mqdz4vvp4x6d5o"
+    "latestUpdateTime": "2026-09-13T14:28:51Z",
+    "stars": 27029,
+    "forks": 1936,
+    "latestVersionId": "mqdz4vvp4x6d5o",
+    "latestVersion": "v1.0.0-beta.3"
   },
   {
     "id": "mqdz5tn7va86j4",
@@ -62,8 +65,8 @@
     "githubRepo": "maotoumao/MusicFreeDesktop",
     "githubUrl": "https://github.com/maotoumao/MusicFreeDesktop",
     "latestUpdateTime": "2023-07-23T14:37:10Z",
-    "stars": 8614,
-    "forks": 841,
+    "stars": 8881,
+    "forks": 857,
     "latestVersionId": "mqdz5twauyyawp"
   },
   {
@@ -76,11 +79,11 @@
     "featured": false,
     "githubRepo": "kejichangqing/QingMusic",
     "githubUrl": "https://github.com/kejichangqing/QingMusic",
-    "latestUpdateTime": "2026-06-30T06:24:55Z",
-    "stars": 1358,
-    "forks": 68,
+    "latestUpdateTime": "2026-09-15T10:56:25Z",
+    "stars": 1620,
+    "forks": 75,
     "latestVersionId": "mqdzbefc3z1ebn",
-    "latestVersion": "v1.3.7"
+    "latestVersion": "v1.3.9"
   },
   {
     "id": "mqdzae23et9isy",
@@ -92,10 +95,10 @@
     "featured": false,
     "githubRepo": "Moriafly/SaltPlayerSource",
     "githubUrl": "https://github.com/Moriafly/SaltPlayerSource",
-    "latestUpdateTime": "2026-07-05T07:31:34Z",
-    "stars": 7103,
-    "forks": 208,
+    "latestUpdateTime": "2026-09-06T12:59:47Z",
+    "stars": 7377,
+    "forks": 217,
     "latestVersionId": "mqdzae9ef24yz5",
-    "latestVersion": "12.1.1"
+    "latestVersion": "12.3.2"
   }
 ]

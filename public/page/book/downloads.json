@@ -1,5 +1,69 @@
 [
   {
+    "id": "mu5q47oreyky8m",
+    "versionId": "mu5q47or3co9w0",
+    "platform": "Android",
+    "filename": "legado_app_3.26.09160852-smooth_29825332.apk",
+    "size": "39.3 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.09160852-smooth/legado_app_3.26.09160852-smooth_29825332.apk"
+  },
+  {
+    "id": "mu5q47ore9a9wi",
+    "versionId": "mu5q47or3co9w0",
+    "platform": "Other",
+    "filename": "SHA256SUMS.txt",
+    "size": "0.0 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.09160852-smooth/SHA256SUMS.txt"
+  },
+  {
+    "id": "mtn4fmq1n0dc4p",
+    "versionId": "mtn4fmq1za7vjl",
+    "platform": "Android",
+    "filename": "legado_app_3.26.09041221_29808261.apk",
+    "size": "38.7 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.09041221/legado_app_3.26.09041221_29808261.apk"
+  },
+  {
+    "id": "mtn4fmq1v1bw8o",
+    "versionId": "mtn4fmq1ggsnca",
+    "platform": "Android",
+    "filename": "legado_app_3.26.09040230_29807670.apk",
+    "size": "38.7 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.09040230/legado_app_3.26.09040230_29807670.apk"
+  },
+  {
+    "id": "msynd7l854zojb",
+    "versionId": "msynd7l8150d57",
+    "platform": "Android",
+    "filename": "legado_app_3.26.08172114_29782314.apk",
+    "size": "38.4 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.08172114/legado_app_3.26.08172114_29782314.apk"
+  },
+  {
+    "id": "msiy4dn98wum1z",
+    "versionId": "msiy4dn91pn3j4",
+    "platform": "Android",
+    "filename": "legado_app_3.26.08051531_29765731.apk",
+    "size": "38.3 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.08051531/legado_app_3.26.08051531_29765731.apk"
+  },
+  {
+    "id": "msbtk2h90o04yd",
+    "versionId": "msbtk2h9ypok8h",
+    "platform": "Android",
+    "filename": "legado_app_3.26.08020301_29760661.apk",
+    "size": "38.3 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.08020301/legado_app_3.26.08020301_29760661.apk"
+  },
+  {
+    "id": "msae1kkjb9zwlm",
+    "versionId": "msae1kkj6ajh7s",
+    "platform": "Android",
+    "filename": "legado_app_3.26.08010418_29759298.apk",
+    "size": "38.3 MB",
+    "url": "https://github.com/Rimchars/legado/releases/download/archive-v3-3.26.08010418/legado_app_3.26.08010418_29759298.apk"
+  },
+  {
     "id": "mryz6ahe8du2pa",
     "versionId": "mryz6aheb56jqn",
     "platform": "Android",
@@ -2516,6 +2580,30 @@
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
   },
   {
+    "id": "msynd8kmxdem16",
+    "versionId": "msynd8kmau3ywt",
+    "platform": "Android",
+    "filename": "legado_app_3.26.081812_arm64-v8a.apk",
+    "size": "14.4 MB",
+    "url": "https://github.com/skybbk1001/legadoT/releases/download/3.26.081812/legado_app_3.26.081812_arm64-v8a.apk"
+  },
+  {
+    "id": "msynd8kmj7tnhn",
+    "versionId": "msynd8kmau3ywt",
+    "platform": "Android",
+    "filename": "legado_app_3.26.081812_armeabi-v7a.apk",
+    "size": "13.8 MB",
+    "url": "https://github.com/skybbk1001/legadoT/releases/download/3.26.081812/legado_app_3.26.081812_armeabi-v7a.apk"
+  },
+  {
+    "id": "msynd8kmnsv82f",
+    "versionId": "msynd8kmau3ywt",
+    "platform": "Android",
+    "filename": "legado_app_3.26.081812_universal.apk",
+    "size": "14.6 MB",
+    "url": "https://github.com/skybbk1001/legadoT/releases/download/3.26.081812/legado_app_3.26.081812_universal.apk"
+  },
+  {
     "id": "mruoxa6hagtiff",
     "versionId": "mruoxa6hkr8zex",
     "platform": "Android",
@@ -2572,6 +2660,1062 @@
     "url": "https://github.com/skybbk1001/legadoT/releases/download/release/legado_app_3.26.06062118_release.apk",
     "downloadCount": 317,
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
+  },
+  {
+    "id": "mubjdi96a5obfk",
+    "versionId": "mubjdi96xn6zkj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.39-arm64-v8a.apk",
+    "size": "18.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.39/legado-3.26.16-beta.39-arm64-v8a.apk"
+  },
+  {
+    "id": "mubjdi96optpou",
+    "versionId": "mubjdi96xn6zkj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.39-armeabi-v7a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.39/legado-3.26.16-beta.39-armeabi-v7a.apk"
+  },
+  {
+    "id": "mubjdi96lzuxdn",
+    "versionId": "mubjdi96xn6zkj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.39.apk",
+    "size": "25.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.39/legado-3.26.16-beta.39.apk"
+  },
+  {
+    "id": "mubjdi96xwou2h",
+    "versionId": "mubjdi96xn6zkj",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "256.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.39/mapping.txt"
+  },
+  {
+    "id": "mu8j4hmdh76wgk",
+    "versionId": "mu8j4hmdubca4u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.38-arm64-v8a.apk",
+    "size": "18.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.38/legado-3.26.16-beta.38-arm64-v8a.apk"
+  },
+  {
+    "id": "mu8j4hmdjrf5bv",
+    "versionId": "mu8j4hmdubca4u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.38-armeabi-v7a.apk",
+    "size": "18.4 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.38/legado-3.26.16-beta.38-armeabi-v7a.apk"
+  },
+  {
+    "id": "mu8j4hmdh0tmaj",
+    "versionId": "mu8j4hmdubca4u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.38.apk",
+    "size": "25.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.38/legado-3.26.16-beta.38.apk"
+  },
+  {
+    "id": "mu8j4hmdahux9y",
+    "versionId": "mu8j4hmdubca4u",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "255.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.38/mapping.txt"
+  },
+  {
+    "id": "mu2v8r741u7q0j",
+    "versionId": "mu2v8r74u10cps",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.37-arm64-v8a.apk",
+    "size": "18.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.37/legado-3.26.16-beta.37-arm64-v8a.apk"
+  },
+  {
+    "id": "mu2v8r74yrl5pv",
+    "versionId": "mu2v8r74u10cps",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.37-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.37/legado-3.26.16-beta.37-armeabi-v7a.apk"
+  },
+  {
+    "id": "mu2v8r748r2b3a",
+    "versionId": "mu2v8r74u10cps",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.37.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.37/legado-3.26.16-beta.37.apk"
+  },
+  {
+    "id": "mu2v8r74omn4ws",
+    "versionId": "mu2v8r74u10cps",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "254.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.37/mapping.txt"
+  },
+  {
+    "id": "mtzz1t7hg396ls",
+    "versionId": "mtzz1t7hi874uc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.36-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.36/legado-3.26.16-beta.36-arm64-v8a.apk"
+  },
+  {
+    "id": "mtzz1t7htlmd2p",
+    "versionId": "mtzz1t7hi874uc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.36-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.36/legado-3.26.16-beta.36-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtzz1t7hxwhywg",
+    "versionId": "mtzz1t7hi874uc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.36.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.36/legado-3.26.16-beta.36.apk"
+  },
+  {
+    "id": "mtzz1t7h0c6qu9",
+    "versionId": "mtzz1t7hi874uc",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.36/mapping.txt"
+  },
+  {
+    "id": "mtyiacax6h54qw",
+    "versionId": "mtyiacaxd42a9j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.35-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.35/legado-3.26.16-beta.35-arm64-v8a.apk"
+  },
+  {
+    "id": "mtyiacaxcow735",
+    "versionId": "mtyiacaxd42a9j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.35-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.35/legado-3.26.16-beta.35-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtyiacax7ielid",
+    "versionId": "mtyiacaxd42a9j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.35.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.35/legado-3.26.16-beta.35.apk"
+  },
+  {
+    "id": "mtyiacax8squuz",
+    "versionId": "mtyiacaxd42a9j",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.35/mapping.txt"
+  },
+  {
+    "id": "mtx4pl57ze85sp",
+    "versionId": "mtx4pl57mdinim",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.34-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.34/legado-3.26.16-beta.34-arm64-v8a.apk"
+  },
+  {
+    "id": "mtx4pl57swlytk",
+    "versionId": "mtx4pl57mdinim",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.34-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.34/legado-3.26.16-beta.34-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtx4pl571gf2o3",
+    "versionId": "mtx4pl57mdinim",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.34.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.34/legado-3.26.16-beta.34.apk"
+  },
+  {
+    "id": "mtx4pl57bel531",
+    "versionId": "mtx4pl57mdinim",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.34/mapping.txt"
+  },
+  {
+    "id": "mtvp7uqegd5lyz",
+    "versionId": "mtvp7uqehry85c",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.33-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.33/legado-3.26.16-beta.33-arm64-v8a.apk"
+  },
+  {
+    "id": "mtvp7uqeg61oad",
+    "versionId": "mtvp7uqehry85c",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.33-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.33/legado-3.26.16-beta.33-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtvp7uqe73vggi",
+    "versionId": "mtvp7uqehry85c",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.33.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.33/legado-3.26.16-beta.33.apk"
+  },
+  {
+    "id": "mtvp7uqe07k53m",
+    "versionId": "mtvp7uqehry85c",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.33/mapping.txt"
+  },
+  {
+    "id": "mtvp7uqeit9xa7",
+    "versionId": "mtvp7uqeyvdb5u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.32-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.32/legado-3.26.16-beta.32-arm64-v8a.apk"
+  },
+  {
+    "id": "mtvp7uqe8zi54v",
+    "versionId": "mtvp7uqeyvdb5u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.32-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.32/legado-3.26.16-beta.32-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtvp7uqe89b2he",
+    "versionId": "mtvp7uqeyvdb5u",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.32.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.32/legado-3.26.16-beta.32.apk"
+  },
+  {
+    "id": "mtvp7uqeyeiy6e",
+    "versionId": "mtvp7uqeyvdb5u",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.32/mapping.txt"
+  },
+  {
+    "id": "mtu9y0apnidik5",
+    "versionId": "mtu9y0ap8w5vfz",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.31-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.31/legado-3.26.16-beta.31-arm64-v8a.apk"
+  },
+  {
+    "id": "mtu9y0apk09tns",
+    "versionId": "mtu9y0ap8w5vfz",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.31-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.31/legado-3.26.16-beta.31-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtu9y0apsse3i3",
+    "versionId": "mtu9y0ap8w5vfz",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.31.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.31/legado-3.26.16-beta.31.apk"
+  },
+  {
+    "id": "mtu9y0apuhev1f",
+    "versionId": "mtu9y0ap8w5vfz",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.31/mapping.txt"
+  },
+  {
+    "id": "mtsunnuz8zsg0q",
+    "versionId": "mtsunnuzx1qdue",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.30-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.30/legado-3.26.16-beta.30-arm64-v8a.apk"
+  },
+  {
+    "id": "mtsunnuzmsykih",
+    "versionId": "mtsunnuzx1qdue",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.30-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.30/legado-3.26.16-beta.30-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtsunnuzhkf1lk",
+    "versionId": "mtsunnuzx1qdue",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.30.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.30/legado-3.26.16-beta.30.apk"
+  },
+  {
+    "id": "mtsunnuzerpvrs",
+    "versionId": "mtsunnuzx1qdue",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "252.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.30/mapping.txt"
+  },
+  {
+    "id": "mtrhvd4i6pc0dn",
+    "versionId": "mtrhvd4hs83jw4",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.29-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.29/legado-3.26.16-beta.29-arm64-v8a.apk"
+  },
+  {
+    "id": "mtrhvd4inb4w8o",
+    "versionId": "mtrhvd4hs83jw4",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.29-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.29/legado-3.26.16-beta.29-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtrhvd4igl3rej",
+    "versionId": "mtrhvd4hs83jw4",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.29.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.29/legado-3.26.16-beta.29.apk"
+  },
+  {
+    "id": "mtrhvd4i4u4cb1",
+    "versionId": "mtrhvd4hs83jw4",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "252.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.29/mapping.txt"
+  },
+  {
+    "id": "mtpxi7cmevm7lp",
+    "versionId": "mtpxi7cmmfgvji",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.28-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.28/legado-3.26.16-beta.28-arm64-v8a.apk"
+  },
+  {
+    "id": "mtpxi7cmzthxi3",
+    "versionId": "mtpxi7cmmfgvji",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.28-armeabi-v7a.apk",
+    "size": "18.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.28/legado-3.26.16-beta.28-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtpxi7cmqvfok5",
+    "versionId": "mtpxi7cmmfgvji",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.28.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.28/legado-3.26.16-beta.28.apk"
+  },
+  {
+    "id": "mtpxi7cmecke3z",
+    "versionId": "mtpxi7cmmfgvji",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "251.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.28/mapping.txt"
+  },
+  {
+    "id": "mtoha11l3rsj1v",
+    "versionId": "mtoha11lcd337j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.27-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.27/legado-3.26.16-beta.27-arm64-v8a.apk"
+  },
+  {
+    "id": "mtoha11l2cmjdf",
+    "versionId": "mtoha11lcd337j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.27-armeabi-v7a.apk",
+    "size": "18.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.27/legado-3.26.16-beta.27-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtoha11l4ssqm5",
+    "versionId": "mtoha11lcd337j",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.27.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.27/legado-3.26.16-beta.27.apk"
+  },
+  {
+    "id": "mtoha11lyxohy1",
+    "versionId": "mtoha11lcd337j",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "251.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.27/mapping.txt"
+  },
+  {
+    "id": "mtn4focdoia299",
+    "versionId": "mtn4focdgqokqd",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.26-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.26/legado-3.26.16-beta.26-arm64-v8a.apk"
+  },
+  {
+    "id": "mtn4focdjbnrxg",
+    "versionId": "mtn4focdgqokqd",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.26-armeabi-v7a.apk",
+    "size": "18.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.26/legado-3.26.16-beta.26-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtn4focdtrw60a",
+    "versionId": "mtn4focdgqokqd",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.26.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.26/legado-3.26.16-beta.26.apk"
+  },
+  {
+    "id": "mtn4focd8h0l4p",
+    "versionId": "mtn4focdgqokqd",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "251.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.26/mapping.txt"
+  },
+  {
+    "id": "mtlp11s6ee1yxz",
+    "versionId": "mtlp11s6vgeb7h",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.25-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.25/legado-3.26.16-beta.25-arm64-v8a.apk"
+  },
+  {
+    "id": "mtlp11s66dt6fp",
+    "versionId": "mtlp11s6vgeb7h",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.25-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.25/legado-3.26.16-beta.25-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtlp11s63wuocm",
+    "versionId": "mtlp11s6vgeb7h",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.25.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.25/legado-3.26.16-beta.25.apk"
+  },
+  {
+    "id": "mtlp11s69o5esg",
+    "versionId": "mtlp11s6vgeb7h",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "252.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.25/mapping.txt"
+  },
+  {
+    "id": "mtk9z9znd9i9pt",
+    "versionId": "mtk9z9zng3f7ie",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.24-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.24/legado-3.26.16-beta.24-arm64-v8a.apk"
+  },
+  {
+    "id": "mtk9z9znlxnolx",
+    "versionId": "mtk9z9zng3f7ie",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.24-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.24/legado-3.26.16-beta.24-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtk9z9zn11s2rx",
+    "versionId": "mtk9z9zng3f7ie",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.24.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.24/legado-3.26.16-beta.24.apk"
+  },
+  {
+    "id": "mtk9z9zn4ukcik",
+    "versionId": "mtk9z9zng3f7ie",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "253.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.24/mapping.txt"
+  },
+  {
+    "id": "mthl36xt5l5dbc",
+    "versionId": "mthl36xtsgov56",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.23-arm64-v8a.apk",
+    "size": "18.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.23/legado-3.26.16-beta.23-arm64-v8a.apk"
+  },
+  {
+    "id": "mthl36xtqalbj1",
+    "versionId": "mthl36xtsgov56",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.23-armeabi-v7a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.23/legado-3.26.16-beta.23-armeabi-v7a.apk"
+  },
+  {
+    "id": "mthl36xt79mdr8",
+    "versionId": "mthl36xtsgov56",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.23.apk",
+    "size": "25.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.23/legado-3.26.16-beta.23.apk"
+  },
+  {
+    "id": "mthl36xt6r0ws5",
+    "versionId": "mthl36xtsgov56",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "254.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.23/mapping.txt"
+  },
+  {
+    "id": "mtc1pyxgn2c23q",
+    "versionId": "mtc1pyxgeihkno",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.22-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.22/legado-3.26.16-beta.22-arm64-v8a.apk"
+  },
+  {
+    "id": "mtc1pyxgq1oujk",
+    "versionId": "mtc1pyxgeihkno",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.22-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.22/legado-3.26.16-beta.22-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtc1pyxg9ebytp",
+    "versionId": "mtc1pyxgeihkno",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.22.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.22/legado-3.26.16-beta.22.apk"
+  },
+  {
+    "id": "mtc1pyxgxu4odt",
+    "versionId": "mtc1pyxgeihkno",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "252.4 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.22/mapping.txt"
+  },
+  {
+    "id": "mt784dlgtbtig6",
+    "versionId": "mt784dlgp6xd5l",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.21-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.21/legado-3.26.16-beta.21-arm64-v8a.apk"
+  },
+  {
+    "id": "mt784dlg910ai1",
+    "versionId": "mt784dlgp6xd5l",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.21-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.21/legado-3.26.16-beta.21-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt784dlggjh0lj",
+    "versionId": "mt784dlgp6xd5l",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.21.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.21/legado-3.26.16-beta.21.apk"
+  },
+  {
+    "id": "mt784dlgyur6gn",
+    "versionId": "mt784dlgp6xd5l",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "252.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.21/mapping.txt"
+  },
+  {
+    "id": "mt5sculsf2tnxq",
+    "versionId": "mt5sculscw2okl",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.20-arm64-v8a.apk",
+    "size": "18.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.20/legado-3.26.16-beta.20-arm64-v8a.apk"
+  },
+  {
+    "id": "mt5sculs7ie1ub",
+    "versionId": "mt5sculscw2okl",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.20-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.20/legado-3.26.16-beta.20-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt5sculs407eua",
+    "versionId": "mt5sculscw2okl",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.20.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.20/legado-3.26.16-beta.20.apk"
+  },
+  {
+    "id": "mt5sculsj3ijhv",
+    "versionId": "mt5sculscw2okl",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "251.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.20/mapping.txt"
+  },
+  {
+    "id": "mt1iatkqh04bna",
+    "versionId": "mt1iatkqm3n6vj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.19-arm64-v8a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.19/legado-3.26.16-beta.19-arm64-v8a.apk"
+  },
+  {
+    "id": "mt1iatkqjels97",
+    "versionId": "mt1iatkqm3n6vj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.19-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.19/legado-3.26.16-beta.19-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt1iatkq8cpwj0",
+    "versionId": "mt1iatkqm3n6vj",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.19.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.19/legado-3.26.16-beta.19.apk"
+  },
+  {
+    "id": "mt1iatkqt4fpfd",
+    "versionId": "mt1iatkqm3n6vj",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "251.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.19/mapping.txt"
+  },
+  {
+    "id": "mt02tl6cpbhwnd",
+    "versionId": "mt02tl6c164502",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.18-arm64-v8a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.18/legado-3.26.16-beta.18-arm64-v8a.apk"
+  },
+  {
+    "id": "mt02tl6c5ft553",
+    "versionId": "mt02tl6c164502",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.18-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.18/legado-3.26.16-beta.18-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt02tl6cwf66dm",
+    "versionId": "mt02tl6c164502",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.18.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.18/legado-3.26.16-beta.18.apk"
+  },
+  {
+    "id": "mt02tl6cxzv7ee",
+    "versionId": "mt02tl6c164502",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "250.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.18/mapping.txt"
+  },
+  {
+    "id": "mssyb1dm944jpw",
+    "versionId": "mssyb1dm22cvby",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.17-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.17/legado-3.26.16-beta.17-arm64-v8a.apk"
+  },
+  {
+    "id": "mssyb1dmdwn4my",
+    "versionId": "mssyb1dm22cvby",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.17-armeabi-v7a.apk",
+    "size": "18.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.17/legado-3.26.16-beta.17-armeabi-v7a.apk"
+  },
+  {
+    "id": "mssyb1dmb36dru",
+    "versionId": "mssyb1dm22cvby",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.17.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.17/legado-3.26.16-beta.17.apk"
+  },
+  {
+    "id": "mssyb1dmhm7iay",
+    "versionId": "mssyb1dm22cvby",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "250.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.17/mapping.txt"
+  },
+  {
+    "id": "mssyb1dmy0bnvg",
+    "versionId": "mssyb1dmpkwlf2",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.16-arm64-v8a.apk",
+    "size": "18.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.16/legado-3.26.16-beta.16-arm64-v8a.apk"
+  },
+  {
+    "id": "mssyb1dm6zxjjq",
+    "versionId": "mssyb1dmpkwlf2",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.16-armeabi-v7a.apk",
+    "size": "18.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.16/legado-3.26.16-beta.16-armeabi-v7a.apk"
+  },
+  {
+    "id": "mssyb1dmxe8idm",
+    "versionId": "mssyb1dmpkwlf2",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.16.apk",
+    "size": "24.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.16/legado-3.26.16-beta.16.apk"
+  },
+  {
+    "id": "mssyb1dmxzk6cj",
+    "versionId": "mssyb1dmpkwlf2",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "250.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.16/mapping.txt"
+  },
+  {
+    "id": "msn8lj9sf49ra4",
+    "versionId": "msn8lj9sdlja4a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.15-arm64-v8a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.15/legado-3.26.16-beta.15-arm64-v8a.apk"
+  },
+  {
+    "id": "msn8lj9slar3i8",
+    "versionId": "msn8lj9sdlja4a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.15-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.15/legado-3.26.16-beta.15-armeabi-v7a.apk"
+  },
+  {
+    "id": "msn8lj9sd4df08",
+    "versionId": "msn8lj9sdlja4a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.15.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.15/legado-3.26.16-beta.15.apk"
+  },
+  {
+    "id": "msn8lj9sinqnyp",
+    "versionId": "msn8lj9sdlja4a",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "247.4 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.15/mapping.txt"
+  },
+  {
+    "id": "msn8lj9seqar9r",
+    "versionId": "msn8lj9shdu8c1",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.14-arm64-v8a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.14/legado-3.26.16-beta.14-arm64-v8a.apk"
+  },
+  {
+    "id": "msn8lj9s4rz3tj",
+    "versionId": "msn8lj9shdu8c1",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.14-armeabi-v7a.apk",
+    "size": "18.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.14/legado-3.26.16-beta.14-armeabi-v7a.apk"
+  },
+  {
+    "id": "msn8lj9suqds59",
+    "versionId": "msn8lj9shdu8c1",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.14.apk",
+    "size": "24.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.14/legado-3.26.16-beta.14.apk"
+  },
+  {
+    "id": "msn8lj9ssdati4",
+    "versionId": "msn8lj9shdu8c1",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "247.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.14/mapping.txt"
+  },
+  {
+    "id": "msiy4f06t1polf",
+    "versionId": "msiy4f06skb0wc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.13-arm64-v8a.apk",
+    "size": "18.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.13/legado-3.26.16-beta.13-arm64-v8a.apk"
+  },
+  {
+    "id": "msiy4f064qlde1",
+    "versionId": "msiy4f06skb0wc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.13-armeabi-v7a.apk",
+    "size": "18.0 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.13/legado-3.26.16-beta.13-armeabi-v7a.apk"
+  },
+  {
+    "id": "msiy4f069rclb7",
+    "versionId": "msiy4f06skb0wc",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.13.apk",
+    "size": "24.7 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.13/legado-3.26.16-beta.13.apk"
+  },
+  {
+    "id": "msiy4f06je5chl",
+    "versionId": "msiy4f06skb0wc",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "246.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.13/mapping.txt"
+  },
+  {
+    "id": "msdbs6zvlsekb8",
+    "versionId": "msdbs6zu80c0h9",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.12-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.12/legado-3.26.16-beta.12-arm64-v8a.apk"
+  },
+  {
+    "id": "msdbs6zvsdodhy",
+    "versionId": "msdbs6zu80c0h9",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.12-armeabi-v7a.apk",
+    "size": "17.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.12/legado-3.26.16-beta.12-armeabi-v7a.apk"
+  },
+  {
+    "id": "msdbs6zvajpq23",
+    "versionId": "msdbs6zu80c0h9",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.12.apk",
+    "size": "24.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.12/legado-3.26.16-beta.12.apk"
+  },
+  {
+    "id": "msdbs6zvb9dqit",
+    "versionId": "msdbs6zu80c0h9",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "243.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.12/mapping.txt"
+  },
+  {
+    "id": "msbtk46mg5zekm",
+    "versionId": "msbtk46m6awe8n",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.11-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.11/legado-3.26.16-beta.11-arm64-v8a.apk"
+  },
+  {
+    "id": "msbtk46m03vg4w",
+    "versionId": "msbtk46m6awe8n",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.11-armeabi-v7a.apk",
+    "size": "17.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.11/legado-3.26.16-beta.11-armeabi-v7a.apk"
+  },
+  {
+    "id": "msbtk46m4bo7fo",
+    "versionId": "msbtk46m6awe8n",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.11.apk",
+    "size": "24.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.11/legado-3.26.16-beta.11.apk"
+  },
+  {
+    "id": "msbtk46m7p96wj",
+    "versionId": "msbtk46m6awe8n",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "243.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.11/mapping.txt"
+  },
+  {
+    "id": "msae1lzyg1hunp",
+    "versionId": "msae1lzypsu8gy",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.10-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.10/legado-3.26.16-beta.10-arm64-v8a.apk"
+  },
+  {
+    "id": "msae1lzyhgr4et",
+    "versionId": "msae1lzypsu8gy",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.10-armeabi-v7a.apk",
+    "size": "17.9 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.10/legado-3.26.16-beta.10-armeabi-v7a.apk"
+  },
+  {
+    "id": "msae1lzy1g72wf",
+    "versionId": "msae1lzypsu8gy",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.10.apk",
+    "size": "24.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.10/legado-3.26.16-beta.10.apk"
+  },
+  {
+    "id": "msae1lzy5thlaf",
+    "versionId": "msae1lzypsu8gy",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "242.1 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.10/mapping.txt"
+  },
+  {
+    "id": "ms7kl9vp34jpsx",
+    "versionId": "ms7kl9vpmh629a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.9-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.9/legado-3.26.16-beta.9-arm64-v8a.apk"
+  },
+  {
+    "id": "ms7kl9vpna21g1",
+    "versionId": "ms7kl9vpmh629a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.9-armeabi-v7a.apk",
+    "size": "17.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.9/legado-3.26.16-beta.9-armeabi-v7a.apk"
+  },
+  {
+    "id": "ms7kl9vpbw5s19",
+    "versionId": "ms7kl9vpmh629a",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.9.apk",
+    "size": "24.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.9/legado-3.26.16-beta.9.apk"
+  },
+  {
+    "id": "ms7kl9vphl98k3",
+    "versionId": "ms7kl9vpmh629a",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "240.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.9/mapping.txt"
+  },
+  {
+    "id": "ms65jngb612uf9",
+    "versionId": "ms65jngbpca7ta",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.8-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.8/legado-3.26.16-beta.8-arm64-v8a.apk"
+  },
+  {
+    "id": "ms65jngbcf6elv",
+    "versionId": "ms65jngbpca7ta",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.8-armeabi-v7a.apk",
+    "size": "17.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.8/legado-3.26.16-beta.8-armeabi-v7a.apk"
+  },
+  {
+    "id": "ms65jngblxyaa5",
+    "versionId": "ms65jngbpca7ta",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.8.apk",
+    "size": "24.6 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.8/legado-3.26.16-beta.8.apk"
+  },
+  {
+    "id": "ms65jngb5rvw9a",
+    "versionId": "ms65jngbpca7ta",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "240.2 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.8/mapping.txt"
+  },
+  {
+    "id": "ms3bhqvl44npof",
+    "versionId": "ms3bhqvlb64eky",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.7-arm64-v8a.apk",
+    "size": "18.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.7/legado-3.26.16-beta.7-arm64-v8a.apk"
+  },
+  {
+    "id": "ms3bhqvl1d29sd",
+    "versionId": "ms3bhqvlb64eky",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.7-armeabi-v7a.apk",
+    "size": "17.8 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.7/legado-3.26.16-beta.7-armeabi-v7a.apk"
+  },
+  {
+    "id": "ms3bhqvl1adz8a",
+    "versionId": "ms3bhqvlb64eky",
+    "platform": "Android",
+    "filename": "legado-3.26.16-beta.7.apk",
+    "size": "24.5 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.7/legado-3.26.16-beta.7.apk"
+  },
+  {
+    "id": "ms3bhqvlb6bexv",
+    "versionId": "ms3bhqvlb64eky",
+    "platform": "Other",
+    "filename": "mapping.txt",
+    "size": "239.3 MB",
+    "url": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.16-beta.7/mapping.txt"
   },
   {
     "id": "ms1tgqoxs6h9b0",
@@ -6022,6 +7166,774 @@
     "url": "https://github.com/Luoyacheng/legado/releases/download/3.25.111622/legado_plus_3.25.11162230_releaseS.apk",
     "downloadCount": 151,
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
+  },
+  {
+    "id": "mtsunq9suh9blv",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "latest.json",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/latest.json"
+  },
+  {
+    "id": "mtsunq9sjebp1r",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8-1.aarch64.rpm",
+    "size": "138.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8-1.aarch64.rpm"
+  },
+  {
+    "id": "mtsunq9syrfd6c",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8-1.aarch64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8-1.aarch64.rpm.sig"
+  },
+  {
+    "id": "mtsunq9ssvjhgt",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8-1.koplugin.zip",
+    "size": "5.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8-1.koplugin.zip"
+  },
+  {
+    "id": "mtsunq9skgbxum",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8-1.x86_64.rpm",
+    "size": "139.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8-1.x86_64.rpm"
+  },
+  {
+    "id": "mtsunq9so5f1n9",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8-1.x86_64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8-1.x86_64.rpm.sig"
+  },
+  {
+    "id": "mtsunq9snydbnw",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest-0.12.8.calibre-plugin.zip",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest-0.12.8.calibre-plugin.zip"
+  },
+  {
+    "id": "mtsunq9squhcvt",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_aarch64.AppImage",
+    "size": "242.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_aarch64.AppImage"
+  },
+  {
+    "id": "mtsunq9sbwv3xl",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_aarch64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_aarch64.AppImage.sig"
+  },
+  {
+    "id": "mtsunq9srhymor",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_amd64.AppImage",
+    "size": "205.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_amd64.AppImage"
+  },
+  {
+    "id": "mtsunq9s7t8kma",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_amd64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_amd64.AppImage.sig"
+  },
+  {
+    "id": "mtsunq9s53fwpd",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_amd64.deb",
+    "size": "175.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_amd64.deb"
+  },
+  {
+    "id": "mtsunq9sk84l8v",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_amd64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_amd64.deb.sig"
+  },
+  {
+    "id": "mtsunq9strbl9x",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_arm64-portable.exe",
+    "size": "86.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64-portable.exe"
+  },
+  {
+    "id": "mtsunq9s5pjr5b",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_arm64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64-portable.exe.sig"
+  },
+  {
+    "id": "mtsunq9szaob6m",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_arm64-setup.exe",
+    "size": "55.7 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64-setup.exe"
+  },
+  {
+    "id": "mtsunq9smdvhmo",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_arm64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64-setup.exe.sig"
+  },
+  {
+    "id": "mtsunq9snefpkd",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Android",
+    "filename": "Readest_0.12.8_arm64.apk",
+    "size": "84.7 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64.apk"
+  },
+  {
+    "id": "mtsunq9sj3cngx",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Android",
+    "filename": "Readest_0.12.8_arm64.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64.apk.sig"
+  },
+  {
+    "id": "mtsunq9smqcc3e",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_arm64.deb",
+    "size": "180.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64.deb"
+  },
+  {
+    "id": "mtsunq9s8agpan",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Linux",
+    "filename": "Readest_0.12.8_arm64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_arm64.deb.sig"
+  },
+  {
+    "id": "mtsunq9s8mo91t",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Android",
+    "filename": "Readest_0.12.8_universal.apk",
+    "size": "310.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_universal.apk"
+  },
+  {
+    "id": "mtsunq9s59yy41",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Android",
+    "filename": "Readest_0.12.8_universal.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_universal.apk.sig"
+  },
+  {
+    "id": "mtsunq9sbzgfbz",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest_0.12.8_universal.app.tar.gz",
+    "size": "77.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_universal.app.tar.gz"
+  },
+  {
+    "id": "mtsunq9shznc3i",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "Readest_0.12.8_universal.app.tar.gz.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_universal.app.tar.gz.sig"
+  },
+  {
+    "id": "mtsunq9s4nfgqu",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "MacOS",
+    "filename": "Readest_0.12.8_universal.dmg",
+    "size": "78.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_universal.dmg"
+  },
+  {
+    "id": "mtsunq9sp8wir6",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_x64-portable.exe",
+    "size": "95.2 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_x64-portable.exe"
+  },
+  {
+    "id": "mtsunq9sorwcxv",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_x64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_x64-portable.exe.sig"
+  },
+  {
+    "id": "mtsunq9sdwtpy3",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_x64-setup.exe",
+    "size": "57.2 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_x64-setup.exe"
+  },
+  {
+    "id": "mtsunq9srvjjbm",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Windows",
+    "filename": "Readest_0.12.8_x64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/Readest_0.12.8_x64-setup.exe.sig"
+  },
+  {
+    "id": "mtsunq9spv4p2p",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "release-notes.json",
+    "size": "0.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/release-notes.json"
+  },
+  {
+    "id": "mtsunq9smbf15y",
+    "versionId": "mtsunq9s4piu1d",
+    "platform": "Other",
+    "filename": "send-to-readest-0.2.1.zip",
+    "size": "0.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.8/send-to-readest-0.2.1.zip"
+  },
+  {
+    "id": "mtdh82tqblkzqx",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "latest.json",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/latest.json"
+  },
+  {
+    "id": "mtdh82tqjay3c8",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6-1.aarch64.rpm",
+    "size": "41.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6-1.aarch64.rpm"
+  },
+  {
+    "id": "mtdh82tqg98vlp",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6-1.aarch64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6-1.aarch64.rpm.sig"
+  },
+  {
+    "id": "mtdh82tqwj75zx",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6-1.koplugin.zip",
+    "size": "5.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6-1.koplugin.zip"
+  },
+  {
+    "id": "mtdh82tqqrep2o",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6-1.x86_64.rpm",
+    "size": "40.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6-1.x86_64.rpm"
+  },
+  {
+    "id": "mtdh82tqwtqyj7",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6-1.x86_64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6-1.x86_64.rpm.sig"
+  },
+  {
+    "id": "mtdh82tqasfs0g",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest-0.12.6.calibre-plugin.zip",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest-0.12.6.calibre-plugin.zip"
+  },
+  {
+    "id": "mtdh82tq14us96",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_aarch64.AppImage",
+    "size": "139.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_aarch64.AppImage"
+  },
+  {
+    "id": "mtdh82tqr224po",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_aarch64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_aarch64.AppImage.sig"
+  },
+  {
+    "id": "mtdh82tqawwata",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_amd64.AppImage",
+    "size": "147.6 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_amd64.AppImage"
+  },
+  {
+    "id": "mtdh82tqj3fb1b",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_amd64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_amd64.AppImage.sig"
+  },
+  {
+    "id": "mtdh82tqmgr58u",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_amd64.deb",
+    "size": "40.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_amd64.deb"
+  },
+  {
+    "id": "mtdh82tq46jugw",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_amd64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_amd64.deb.sig"
+  },
+  {
+    "id": "mtdh82tqe7k3qn",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_arm64-portable.exe",
+    "size": "84.6 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64-portable.exe"
+  },
+  {
+    "id": "mtdh82tqo3t1nv",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_arm64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64-portable.exe.sig"
+  },
+  {
+    "id": "mtdh82tqyl4qov",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_arm64-setup.exe",
+    "size": "55.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64-setup.exe"
+  },
+  {
+    "id": "mtdh82tqjoyp9z",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_arm64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64-setup.exe.sig"
+  },
+  {
+    "id": "mtdh82tqbcl62r",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Android",
+    "filename": "Readest_0.12.6_arm64.apk",
+    "size": "82.2 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64.apk"
+  },
+  {
+    "id": "mtdh82tqn5yuxf",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Android",
+    "filename": "Readest_0.12.6_arm64.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64.apk.sig"
+  },
+  {
+    "id": "mtdh82tq7arrgf",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_arm64.deb",
+    "size": "41.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64.deb"
+  },
+  {
+    "id": "mtdh82tqlr0fk8",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Linux",
+    "filename": "Readest_0.12.6_arm64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_arm64.deb.sig"
+  },
+  {
+    "id": "mtdh82tq8v9ge5",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Android",
+    "filename": "Readest_0.12.6_universal.apk",
+    "size": "302.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_universal.apk"
+  },
+  {
+    "id": "mtdh82tqmafhzc",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Android",
+    "filename": "Readest_0.12.6_universal.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_universal.apk.sig"
+  },
+  {
+    "id": "mtdh82tqpiykhh",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest_0.12.6_universal.app.tar.gz",
+    "size": "76.6 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_universal.app.tar.gz"
+  },
+  {
+    "id": "mtdh82tqqmm5jw",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "Readest_0.12.6_universal.app.tar.gz.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_universal.app.tar.gz.sig"
+  },
+  {
+    "id": "mtdh82tq6bpf9t",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "MacOS",
+    "filename": "Readest_0.12.6_universal.dmg",
+    "size": "76.9 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_universal.dmg"
+  },
+  {
+    "id": "mtdh82tqa0k47f",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_x64-portable.exe",
+    "size": "93.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_x64-portable.exe"
+  },
+  {
+    "id": "mtdh82tqdjswue",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_x64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_x64-portable.exe.sig"
+  },
+  {
+    "id": "mtdh82tqqnulcz",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_x64-setup.exe",
+    "size": "56.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_x64-setup.exe"
+  },
+  {
+    "id": "mtdh82tqbsfbi7",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Windows",
+    "filename": "Readest_0.12.6_x64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/Readest_0.12.6_x64-setup.exe.sig"
+  },
+  {
+    "id": "mtdh82tq5ena9z",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "release-notes.json",
+    "size": "0.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/release-notes.json"
+  },
+  {
+    "id": "mtdh82tqjjhhi5",
+    "versionId": "mtdh82tqb7dvt5",
+    "platform": "Other",
+    "filename": "send-to-readest-0.2.1.zip",
+    "size": "0.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.6/send-to-readest-0.2.1.zip"
+  },
+  {
+    "id": "msn8ll6p62pr1v",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "latest.json",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/latest.json"
+  },
+  {
+    "id": "msn8ll6po8uetz",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1-1.aarch64.rpm",
+    "size": "39.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1-1.aarch64.rpm"
+  },
+  {
+    "id": "msn8ll6p1pdp8a",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1-1.aarch64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1-1.aarch64.rpm.sig"
+  },
+  {
+    "id": "msn8ll6p2ejuni",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1-1.koplugin.zip",
+    "size": "0.2 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1-1.koplugin.zip"
+  },
+  {
+    "id": "msn8ll6pbvdar6",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1-1.x86_64.rpm",
+    "size": "38.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1-1.x86_64.rpm"
+  },
+  {
+    "id": "msn8ll6pgmwkh4",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1-1.x86_64.rpm.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1-1.x86_64.rpm.sig"
+  },
+  {
+    "id": "msn8ll6pktutmm",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest-0.12.1.calibre-plugin.zip",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest-0.12.1.calibre-plugin.zip"
+  },
+  {
+    "id": "msn8ll6plecej3",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_aarch64.AppImage",
+    "size": "138.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_aarch64.AppImage"
+  },
+  {
+    "id": "msn8ll6q78dn93",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_aarch64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_aarch64.AppImage.sig"
+  },
+  {
+    "id": "msn8ll6q3p954a",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_amd64.AppImage",
+    "size": "146.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_amd64.AppImage"
+  },
+  {
+    "id": "msn8ll6qcuahfl",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_amd64.AppImage.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_amd64.AppImage.sig"
+  },
+  {
+    "id": "msn8ll6qwfhxhu",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_amd64.deb",
+    "size": "38.3 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_amd64.deb"
+  },
+  {
+    "id": "msn8ll6qt2ftp8",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_amd64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_amd64.deb.sig"
+  },
+  {
+    "id": "msn8ll6qtc4zdq",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_arm64-portable.exe",
+    "size": "85.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64-portable.exe"
+  },
+  {
+    "id": "msn8ll6q2tghpm",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_arm64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64-portable.exe.sig"
+  },
+  {
+    "id": "msn8ll6q4an2m2",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_arm64-setup.exe",
+    "size": "59.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64-setup.exe"
+  },
+  {
+    "id": "msn8ll6qbl6nvp",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_arm64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64-setup.exe.sig"
+  },
+  {
+    "id": "msn8ll6q02bsgm",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Android",
+    "filename": "Readest_0.12.1_arm64.apk",
+    "size": "74.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64.apk"
+  },
+  {
+    "id": "msn8ll6qyvisrj",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Android",
+    "filename": "Readest_0.12.1_arm64.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64.apk.sig"
+  },
+  {
+    "id": "msn8ll6q0k23il",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_arm64.deb",
+    "size": "39.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64.deb"
+  },
+  {
+    "id": "msn8ll6qn419hf",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Linux",
+    "filename": "Readest_0.12.1_arm64.deb.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_arm64.deb.sig"
+  },
+  {
+    "id": "msn8ll6qpunerq",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Android",
+    "filename": "Readest_0.12.1_universal.apk",
+    "size": "271.6 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_universal.apk"
+  },
+  {
+    "id": "msn8ll6q6amcwo",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Android",
+    "filename": "Readest_0.12.1_universal.apk.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_universal.apk.sig"
+  },
+  {
+    "id": "msn8ll6qhtmo2f",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest_0.12.1_universal.app.tar.gz",
+    "size": "72.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_universal.app.tar.gz"
+  },
+  {
+    "id": "msn8ll6qw38qzs",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "Readest_0.12.1_universal.app.tar.gz.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_universal.app.tar.gz.sig"
+  },
+  {
+    "id": "msn8ll6qtwgwd7",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "MacOS",
+    "filename": "Readest_0.12.1_universal.dmg",
+    "size": "72.8 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_universal.dmg"
+  },
+  {
+    "id": "msn8ll6qtms5x7",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_x64-portable.exe",
+    "size": "93.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_x64-portable.exe"
+  },
+  {
+    "id": "msn8ll6qlwfhe6",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_x64-portable.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_x64-portable.exe.sig"
+  },
+  {
+    "id": "msn8ll6qlmhxwz",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_x64-setup.exe",
+    "size": "60.4 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_x64-setup.exe"
+  },
+  {
+    "id": "msn8ll6quw6629",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Windows",
+    "filename": "Readest_0.12.1_x64-setup.exe.sig",
+    "size": "0.0 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/Readest_0.12.1_x64-setup.exe.sig"
+  },
+  {
+    "id": "msn8ll6qhopt5n",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "release-notes.json",
+    "size": "0.1 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/release-notes.json"
+  },
+  {
+    "id": "msn8ll6qd13vwk",
+    "versionId": "msn8ll6pd3q3sm",
+    "platform": "Other",
+    "filename": "send-to-readest-0.2.1.zip",
+    "size": "0.5 MB",
+    "url": "https://github.com/readest/readest/releases/download/v0.12.1/send-to-readest-0.2.1.zip"
   },
   {
     "id": "mrtagps6k1cny0",

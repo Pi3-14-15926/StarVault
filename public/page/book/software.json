@@ -9,14 +9,14 @@
     "featured": false,
     "githubRepo": "Rimchars/legado",
     "githubUrl": "https://github.com/Rimchars/legado",
-    "stars": 405,
-    "forks": 18,
+    "stars": 544,
+    "forks": 33,
     "platforms": [
       "Android"
     ],
     "latestVersionId": "mqdzx80hhogwvh",
-    "latestUpdateTime": "2026-07-24T07:45:32Z",
-    "latestVersion": "archive-v3-3.26.07241418"
+    "latestUpdateTime": "2026-09-16T19:22:45Z",
+    "latestVersion": "archive-v3-3.26.09160852-smooth"
   },
   {
     "id": "mqdordihsc5rxn",
@@ -29,8 +29,8 @@
     "githubRepo": "anxcye/anx-reader",
     "githubUrl": "https://github.com/anxcye/anx-reader",
     "latestUpdateTime": "2025-11-01T13:17:04Z",
-    "stars": 8543,
-    "forks": 587,
+    "stars": 8875,
+    "forks": 629,
     "latestVersionId": "mqdzx94ic2xzm0"
   },
   {
@@ -43,14 +43,14 @@
     "featured": false,
     "githubRepo": "skybbk1001/legadoT",
     "githubUrl": "https://github.com/skybbk1001/legadoT",
-    "stars": 95,
-    "forks": 14,
+    "stars": 130,
+    "forks": 23,
     "platforms": [
       "Android"
     ],
     "latestVersionId": "mqdzx9wjw77iny",
-    "latestUpdateTime": "2026-07-21T13:00:23Z",
-    "latestVersion": "3.26.072120"
+    "latestUpdateTime": "2026-08-18T04:36:13Z",
+    "latestVersion": "3.26.081812"
   },
   {
     "id": "mpwouieuddbq2d",
@@ -62,14 +62,14 @@
     "featured": false,
     "githubRepo": "HapeLee/legado-with-MD3",
     "githubUrl": "https://github.com/HapeLee/legado-with-MD3",
-    "stars": 5295,
-    "forks": 592,
+    "stars": 6195,
+    "forks": 694,
     "platforms": [
       "Android"
     ],
     "latestVersionId": "mqdzxbdokth5o5",
-    "latestUpdateTime": "2026-07-25T20:30:07Z",
-    "latestVersion": "3.26.16-beta.6"
+    "latestUpdateTime": "2026-09-20T20:41:28Z",
+    "latestVersion": "3.26.16-beta.39"
   },
   {
     "id": "mpwp1hvpsn5ffl",
@@ -81,8 +81,8 @@
     "featured": false,
     "githubRepo": "youfengknight/Legado_Max",
     "githubUrl": "https://github.com/youfengknight/Legado_Max",
-    "stars": 268,
-    "forks": 30,
+    "stars": 278,
+    "forks": 34,
     "platforms": [
       "Android"
     ],
@@ -115,7 +115,7 @@
     "featured": false,
     "githubRepo": "LegadoTeam/Legado-Tauri-Release",
     "githubUrl": "https://github.com/LegadoTeam/Legado-Tauri-Release",
-    "stars": 184,
+    "stars": 181,
     "forks": 15,
     "platforms": [
       "Windows",
@@ -134,8 +134,8 @@
     "featured": false,
     "githubRepo": "Luoyacheng/legado",
     "githubUrl": "https://github.com/Luoyacheng/legado",
-    "stars": 2177,
-    "forks": 483,
+    "stars": 2717,
+    "forks": 636,
     "platforms": [
       "Android"
     ],
@@ -153,10 +153,10 @@
     "featured": false,
     "githubRepo": "readest/readest",
     "githubUrl": "https://github.com/readest/readest",
-    "latestUpdateTime": "2026-07-19T20:11:12Z",
-    "stars": 22781,
-    "forks": 1401,
+    "latestUpdateTime": "2026-09-07T19:43:08Z",
+    "stars": 24507,
+    "forks": 1603,
     "latestVersionId": "mqe099q50edkdy",
-    "latestVersion": "v0.11.20"
+    "latestVersion": "v0.12.8"
   }
 ]

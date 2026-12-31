@@ -10,8 +10,8 @@
     "githubRepo": "BeyondDimension/SteamTools",
     "githubUrl": "https://github.com/BeyondDimension/SteamTools",
     "latestUpdateTime": "2022-08-14T15:30:17Z",
-    "stars": 26288,
-    "forks": 1669,
+    "stars": 26916,
+    "forks": 1715,
     "latestVersionId": "mqf92t0yg929g4"
   },
   {
@@ -24,10 +24,11 @@
     "featured": false,
     "githubRepo": "dyang886/Game-Cheats-Manager",
     "githubUrl": "https://github.com/dyang886/Game-Cheats-Manager",
-    "latestUpdateTime": "2024-05-24T07:46:40Z",
-    "stars": 13590,
-    "forks": 468,
-    "latestVersionId": "mqf8epidtj8829"
+    "latestUpdateTime": "2026-09-19T18:22:43Z",
+    "stars": 14780,
+    "forks": 505,
+    "latestVersionId": "mqf8epidtj8829",
+    "latestVersion": "v2.5.1"
   },
   {
     "id": "mqf8l4hpnnnf0w",
@@ -39,10 +40,10 @@
     "featured": false,
     "githubRepo": "utkarshdalal/GameNative",
     "githubUrl": "https://github.com/utkarshdalal/GameNative",
-    "latestUpdateTime": "2026-07-26T00:16:49Z",
-    "stars": 9355,
-    "forks": 341,
+    "latestUpdateTime": "2026-09-13T13:36:34Z",
+    "stars": 10670,
+    "forks": 427,
     "latestVersionId": "mqf8l5cl867cgo",
-    "latestVersion": "v1.1.1"
+    "latestVersion": "v1.2.1"
   }
 ]

@@ -1,5 +1,76 @@
 [
   {
+    "id": "mu5q47or3co9w0",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.09160852-smooth",
+    "publishedAt": "2026-09-16T19:22:45Z",
+    "changelog": "# 阅读 Archive 第十四版\n\n版本：`3.26.09160852-smooth` · versionCode：`29825332` · 架构：`arm64-v8a`\n\n本次集中更新正文排版、高亮规则、页面模板与共用素材，并继续优化 EPUB 连续翻页和章节切换体验。更新内容覆盖第十三版之后的累计改动。\n\n## 新增\n\n- **普通正文支持 EPUB 渲染**：TXT 和书源正文可选择原生或 EPUB 排版，分别保存阅读设置，并保留原书目录、书签和阅读进度。\n- **Reeden 高亮规则**：支持导入本地 `.red` 文件，提供搜索、启停、排序、编辑、预览、作用范围设置，以及全部或搜索结果导出。\n- **高亮字体与图片选择**：可从素材库选择字体和背景图片，选择字体后自动更新样式中的 `font-family`。\n- **自定义页面模板**：普通正文的 EPUB 模式可编辑首页 HTML、续页 HTML、CSS 和 JavaScript，支持预览、导入导出与独立备份。\n- **内置横排、竖排示例**：提供「星幕月相」和「古籍竖排」，可复制后继续修改。\n- **统一阅读素材管理**：支持浏览本地文件夹、导入图片和字体、搜索分类、预览、重命名、导出及复制引用；高亮规则和页面模板可以共用素材。\n- **网络与 DNS 设置**：支持按功能选择 DoH 或系统 DNS，提供域名例外、预设与自定义服务及测速。\n\n## 优化\n\n- **优先保证翻页流畅**：扩大相邻章节预加载和页面缓存，流畅模式最多预热 4 章，极致模式最多预热 6 章，减少切换章节时的等待。\n- **减少重复排版**：同章相邻页复用已排版的 WebView，减少长章节翻页时的重复文字扫描；手指按下时暂缓启动新的后台章节排版。\n- **改善页面上下衔接**：优先接入能够完整放下的下一行，再均匀调整剩余间距，减少页底忽高忽低、末段间距突兀和内容裁切。\n- **完善图片与气泡显示**：兼容更多行内图片、SVG、动态图片及软件气泡，优化缩放比例、资源加载和文字对齐。\n- **完善模板与动效**：首页章名适配长标题和大字号，动效随当前页面状态暂停、恢复与清理。\n- **改善详情页设置**：定时检测更新的文字和点击区域更清晰，沉浸式详情页提供入口；编辑书籍信息和标签弹窗支持完整滚动。\n\n## 修复\n\n- 修复沉浸式详情页自定义标签漏显、数量截断、长标签显示不完整，以及部分主题下对比度不足的问题。\n- 修复多行高亮图案头尾缺失、边缘错位，以及标点或引号换行时左侧不齐的问题。\n- 修复部分图片气泡偏大、偏下，或与对应文字被拆到两页的问题。\n- 修复合法 JPG 素材被误报缺少结束符的问题。\n- 修复高亮规则筛选排序、旧编辑结果覆盖新状态、已删除规则重新出现，以及重复导入未修复缺失图片的问题。\n- 修复异常高亮匹配、损坏资源和失败恢复对现有阅读配置的影响；完善素材引用检查，减少误删仍在使用的图片或字体。\n- 修复部分段评 WebView 关闭与复用时影响正文，以及切书后迟到的图片或排版结果覆盖当前页面的问题。\n\n## 使用说明\n\n- 高亮规则通过本地 `.red` 文件导入；复杂图片图案与 CSS 效果使用 EPUB 渲染，原生正文支持基础文字高亮。\n- 普通正文的 EPUB 模式当前不启用段落规则与 `pclick`；原始图片 `click` 和替换净化继续支持。\n- 页面模板用于普通正文的 EPUB 模式，提供独立备份；短章末页、强制分页和复杂插图保留自然布局。\n- DoH 默认关闭，修改后需重启应用生效；WebView 网页自身请求和系统／第三方 TTS 不会自动使用原生网络分流设置。\n\n本次提供 arm64-v8a 安装包。已完成自动化回归、浏览器渲染比较及安装包校验，尚未完成 Android 真机显示与触控手感验收。\n\n安装包 SHA256：`61dd7f5b5c93d1e0932449bc6248c17246940849bbe8561d83dc5da6446a2527`\n",
+    "downloadIds": [
+      "mu5q47oreyky8m",
+      "mu5q47ore9a9wi"
+    ]
+  },
+  {
+    "id": "mtn4fmq1za7vjl",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.09041221",
+    "publishedAt": "2026-09-04T06:46:01Z",
+    "changelog": "本版为 arm64-v8a 正式版，继续完善 EPUB 阅读体验、定时任务和导入稳定性。\n\n## 新增\n\n- 定时任务支持创建、编辑、启用、停用、删除、导入和导出，可按计划执行书籍更新、目录刷新及通知等操作。\n  - 定时任务功能感谢明月大佬的贡献与支持。\n\n## 优化\n\n- EPUB 阅读引擎使用纯 WebView 方式渲染，保留原始 XHTML、CSS 和页面结构。\n- 优化 EPUB 章节加载、分页、前后章节切换和连续翻页流程，减少页面跳动与渲染闪动。\n- 优化 EPUB 翻页动画响应速度与动画快照清晰度。\n- 优化 EPUB 自定义字体加载、字体重排和页面布局稳定性。\n- 优化复杂目录片段、共享 XHTML 和封面资源的处理。\n- EPUB 纯文本模式回归 Legado 原版文本处理逻辑。\n- 书架下拉刷新默认只更新目录，不在刷新过程中重复缓存章节正文。\n\n## 修复\n\n- 修复 `legado://import/auto` 自动导入链接被误判为定时任务导入的问题。\n- 修复部分 EPUB 封面无法识别或延迟显示的问题。\n- 修复部分 EPUB 章节片段边界异常导致的打开失败、章节拆分异常和内容重复。\n- 修复 EPUB 章节切换时随机跳页、首页空白、旧页面残留和快速翻页残影。\n- 修复切换翻页动画或阅读设置后，动画偶尔失效或无法继续翻页的问题。\n- 修复普通正文与 EPUB 页眉页脚颜色在导入配置或恢复备份后被错误重置的问题。\n\n",
+    "downloadIds": [
+      "mtn4fmq1n0dc4p"
+    ]
+  },
+  {
+    "id": "mtn4fmq1ggsnca",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.09040230",
+    "publishedAt": "2026-09-03T19:58:36Z",
+    "changelog": "本版为 arm64-v8a 正式版，重点更新阅读体验、EPUB 引擎和定时任务能力。\n\n## 新增\n\n- 新增 EPUB 嵌入式页眉与页脚，并与普通正文保持统一配置。\n  - 页脚支持常驻显示，页眉支持在章节首页自动隐藏。\n  - 支持章节标题、时间、电量、页码、阅读进度等信息。\n  - 支持自定义颜色、分隔线和边距。\n  - 页眉页脚参与 EPUB 页面排版和翻页动画，不遮挡 EPUB 原有背景和正文。\n- 新增定时任务功能，支持创建、编辑、启用、停用、删除、导入和导出任务，可按计划执行书籍更新、目录刷新及通知等操作。\n  - 定时任务功能感谢明月大佬的贡献与支持。\n\n## 优化\n\n- EPUB 阅读引擎更替为纯 WebView 引擎，直接使用 EPUB 原始 XHTML、CSS 和页面结构，提升原生排版还原度。\n- 优化 EPUB 章节加载、分页、前后章节切换和连续翻页流程，减少切章等待、页面跳动和渲染闪动。\n- 优化 EPUB 翻页动画响应速度和动画快照清晰度，改善快速连续翻页时的跟手性。\n- 优化 EPUB 自定义字体加载、字体重排和页面布局稳定性。\n- EPUB 普通正文排版与出版方复杂 CSS、背景图片等内容进一步隔离，避免阅读器排版设置覆盖原始页面效果。\n- EPUB 纯文本模式回归 Legado 原版文本处理逻辑，保持与原版一致的文本提取和阅读体验。\n- 优化 EPUB 自动翻页与朗读流程，改善章节边界、段落顺序和连续阅读体验。\n- 书架下拉刷新默认只更新目录，不在刷新过程中重复缓存章节正文，减少网络请求和无效加载。\n- 移除启动时的品牌 Splash，缩短应用进入时间。\n\n## 修复\n\n- 修复阅读配置导入或备份恢复后，普通正文和 EPUB 页眉页脚颜色可能被错误重置为白色的问题。\n- 修复部分 EPUB 封面无法识别、封面延迟显示以及封面资源提取失败的问题。\n- 修复共享 XHTML、目录片段和复杂章节结构处理不正确，导致章节拆分异常或章节内容重复的问题。\n- 修复无效片段边界可能导致 EPUB 打开失败的问题。\n- 修复 EPUB 章节切换时随机跳页、上一页闪回、首页空白和旧页面残留的问题。\n- 修复快速连续翻页时的残影、空白区域和目标页显示不完整问题。\n- 修复切换翻页动画或阅读设置后，动画偶尔失效或无法继续翻页的问题。\n- 修复部分 EPUB 出版方媒体控件恢复异常的问题。",
+    "downloadIds": [
+      "mtn4fmq1v1bw8o"
+    ]
+  },
+  {
+    "id": "msynd7l8150d57",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.08172114",
+    "publishedAt": "2026-08-17T14:14:21Z",
+    "changelog": "第十一版更新\n\n- EPUB 阅读引擎更替为纯 WebView 渲染引擎\n- EPUB 纯文本模式回归 Legado 原版文本处理逻辑",
+    "downloadIds": [
+      "msynd7l854zojb"
+    ]
+  },
+  {
+    "id": "msiy4dn91pn3j4",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.08051531",
+    "publishedAt": "2026-08-05T18:08:39Z",
+    "changelog": "## 修复\n- **正文排版位置交替跳变**：连续进出正文时，文字有时贴到屏幕最底、有时停在导航条上方，有规律地交替。原因是排版视口高度（ChapterProvider）是进程级单例，跨界面保留，而进入时视图先后上报两个高度（导航栏 insets 到达前后），300ms 防抖与回到存值就取消的逻辑使连续进入时在两个高度之间翻转。\n- 现进入阅读时标记尺寸未定，未定期内每次上报立即生效；挂新任务前撤旧任务消除双跑竞争。\n\nversionCode: 29765731",
+    "downloadIds": [
+      "msiy4dn98wum1z"
+    ]
+  },
+  {
+    "id": "msbtk2h9ypok8h",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.08020301",
+    "publishedAt": "2026-08-02T03:17:45Z",
+    "changelog": "## 修复\n- **打开小说正文闪退**：滚动翻页 + 高级标题时，阅读界面在构造过程中会重入自身的布局加载，递归重建界面约 370 层，主线程卡死后被系统杀掉。现已从根本上断开该递归。\n- 恢复备份后首次打开正文、反复进入正文闪退等现象均由此问题引起。\n\n## 其他改进\n- 新增主线程卡死监控：主线程超过 2 秒无响应时自动记录调用栈，便于后续定位问题。\n- 字体查找加入缓存：此前每次解析字体都会重新扫描字体目录并查询 SAF 文档树。\n- 移除高级标题/页眉页脚的 Lottie 软件渲染。\n\nversionCode: 29760661",
+    "downloadIds": [
+      "msbtk2h90o04yd"
+    ]
+  },
+  {
+    "id": "msae1kkj6ajh7s",
+    "projectId": "mpwoxcif3y72eu",
+    "version": "archive-v3-3.26.08010418",
+    "publishedAt": "2026-08-01T05:11:23Z",
+    "changelog": "修复高级标题在翻页时闪烁的问题。此前从标题页翻走再翻回来，标题会先消失再重新出现，快速连续翻页时尤其明显；现在已加载好的标题会直接复用，不再重新加载。\n\n修复开启高级页眉页脚后，进入正文的前两次翻页明显卡顿掉帧的问题。\n\n修复高级标题偶尔回退成普通文字标题的问题。标题素材中个别图片无法解码时不再整体放弃，素材过大时会自动缩放显示，而不是直接不显示。\n\n修复从发现页、搜索页进入书籍并阅读正文后，退出时无论选择“是”或“否”都会被加入书架的问题。关闭“退出时提示加入书架”后，即使没有弹窗也会被自动加入的问题一并修复。此问题在部分书源上必现，已在源头解决。\n\n修复统计页“自定义组件”的排序无法生效的问题。组件排序改为拖动排序，排序和开关的调整会立即保存并生效，不再需要额外确认。\r\n",
+    "downloadIds": [
+      "msae1kkjb9zwlm"
+    ]
+  },
+  {
     "id": "mryz6aheb56jqn",
     "projectId": "mpwoxcif3y72eu",
     "version": "archive-v3-3.26.07241418",
@@ -778,6 +849,18 @@
     ]
   },
   {
+    "id": "msynd8kmau3ywt",
+    "projectId": "mpwowqbvn123ig",
+    "version": "3.26.081812",
+    "publishedAt": "2026-08-18T04:36:13Z",
+    "changelog": "更新日志\n\n> ⚠️ **更新前请务必备份数据**，以免升级迁移出现意外导致数据丢失。\n> 本版数据库结构有升级（v87 → v91），首次启动会自动迁移，旧数据无损保留。\n\n## 朗读引擎\n\n- 新增角色化朗读：外部 AI 服务标注旁白和角色，可为每个角色指定朗读引擎及音色\n- 新增角色音色表和可编辑的引擎音色清单，配音方案随书保存\n- 章节标注结果自动缓存；标注或配音解析失败时回落普通朗读\n- HttpTTS 补齐 jsLib 和启用 CookieJar 选项\n\n## 书源/规则\n\n- 登录 UI v2 支持多步流程、下拉选择、和 toggle 登录开关\n- 增强书源网页会话桥接，关联书源的网页可访问source、java、cache\n- js文件源修复下载导入\n- MCP 服务：新增 Bearer Token 鉴权，工具增至 23 个\n- 书源加密兼容层改用 Android/JDK 原生 API，移除 Hutool 依赖\n\n## 阅读与界面\n\n- 高亮新增 5 种背景形态（圆角/马克笔/半高/基线/胶囊）与阴影发光效果\n- 主题自定义配色：日夜双联预览，四色日夜分别调整\n- 图片 URL 支持内联 style 选项，可为单图独立设置排版模式及 width/height\n- 日志面板支持类别色条、过滤、实时刷新和导出分享\n- 书架布局设置改为底部面板，发现页增加分组筛选\n- 辅助按键浮窗支持设置显示行数\n\n## 其他\n\n- 帮助文档支持全文搜索和两级章节目录，重写定时任务帮助\n- 启动时自动检查更新，更新弹窗显示安装包大小和发布日期，并支持忽略版本\n- 修复 Web 代码编辑器在 Android 端的交互问题\n- 代码编辑器语法检查上限放宽至 12 万字符，超限显示暂停提示，不再隐藏语法状态栏\n- 修复口令识别、华为导航栏显示、高亮定位偏移等问题\n\n---\n\n[完整更新历史](https://github.com/skybbk1001/legadoT/blob/master/app/src/main/assets/updateLog.md)\n",
+    "downloadIds": [
+      "msynd8kmxdem16",
+      "msynd8kmj7tnhn",
+      "msynd8kmnsv82f"
+    ]
+  },
+  {
     "id": "mruoxa6hkr8zex",
     "projectId": "mpwowqbvn123ig",
     "version": "3.26.072120",
@@ -818,6 +901,435 @@
     "changelog": "## 近期更新：\r\n1.Material Design 3 视觉改版，大量组件使用md3风格，更多圆角，更多色彩风格\r\n2.主题设置新增沉浸式操作栏开关，开启后顶栏和底栏透明并沉浸\r\n3.增加高亮功能，支持多种样式组合、批注式高亮和规则高亮(正则/关键词)\r\n4.书架管理支持批量定时更新\r\n",
     "downloadIds": [
       "mqdzx9wsjzdo0s"
+    ]
+  },
+  {
+    "id": "mubjdi96xn6zkj",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.39",
+    "publishedAt": "2026-09-20T20:41:28Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix(reader): preserve word selection until drag starts (#2288)\n* feat: 优化章节载入\n* feat: 优化换源与新书冲突\n* feat: 选择模式相关\n* feat: 高亮规则修复与预设\n* feat: 一些书源兼容性\n* feat: 神秘界面优化和依赖更新\n* feat: 听书底部按钮\n* feat: 详情页Web渲染\n* feat: 翻页速度\n* feat: 笔记样式优化\n* feat: 分组管理样式优化\n* fix(search): 从书籍详情返回后保留搜索关键词与结果列表\n* feat: 神秘黑客技能（很黑客）",
+    "downloadIds": [
+      "mubjdi96a5obfk",
+      "mubjdi96optpou",
+      "mubjdi96lzuxdn",
+      "mubjdi96xwou2h"
+    ]
+  },
+  {
+    "id": "mu8j4hmdubca4u",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.38",
+    "publishedAt": "2026-09-18T16:53:28Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\r\n### [发布页](https://t.me/materado)\r\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\r\n\r\n### 更新内容\r\n\r\n* feat: 油滑\r\n* feat: 适配Android 17的ACCESS_LOCAL_NETWORK权限\r\n* fix: 收掉 main 上的 CI 红灯并修正 Web 产物自动提交触发器 (#2281)\r\n* Bump web v3.26.091821\r\n* fix(web): 自动翻页章末与交互边界修正\r\n* fix(reader): Latin 换行回退不再制造行尾禁则违规\r\n* feat: 听书增加按章节定时，默认后台播放，全局播放胶囊等神秘功能\r\n* feat: 听书相关问题\r\n* feat: 增强章节编辑功能\r\n* Bump web v3.26.091800\r\n* feat: 添加 Xbox 手柄 LB 和 RB 按键支持，增加翻页功能\r\n* feat: 漫画条漫模式时的细线问题\r\n* feat: 阅读界面神必问题\r\n* fix(reader): preserve Latin word boundaries when wrapping\r\n* feat(reader): 预置 excludeActionImages 排版能力——带动作脚本的图片（段评气泡）可在测量层整体剔除\r\n* fix(app): 崩溃重启改走 launcher 组件解析——图标别名切换会禁用 MainActivity，显式 Intent 启动即崩\r\n* feat(web): 补全 BookChapter.vue 自动翻页核心逻辑（rAF 滚动 + 暂停恢复状态机）\r\n* feat(web): 阅读界面新增自动翻页功能（滚动模式）\r\n\r\n## What's Changed\r\n* feat(web)：阅读界面新增\"自动翻页\"功能（滚动模式） by @rinnki-L in https://github.com/HapeLee/legado-with-MD3/pull/2263\r\n* fix(app): 崩溃重启改走 launcher 组件解析——图标别名切换会禁用 MainActivity，显式 Intent 启动即崩 by @Mupceet in https://github.com/HapeLee/legado-with-MD3/pull/2266\r\n* feat(reader): 预置 excludeActionImages 排版能力——带动作脚本的图片（段评气泡）可在测量层整体剔除 by @Mupceet in https://github.com/HapeLee/legado-with-MD3/pull/2267\r\n* fix(reader): 修复英文/Latin 单词异常断行 by @ViqUey in https://github.com/HapeLee/legado-with-MD3/pull/2274\r\n* Add Xbox controller LB/RB support and paging feature by @mobeicanyue in https://github.com/HapeLee/legado-with-MD3/pull/2280\r\n* fix: 收掉 main 上的 CI 红灯（API 26 崩溃 / 规则引擎快捷路径 / lint / 文档死链） by @HapeLee in https://github.com/HapeLee/legado-with-MD3/pull/2281\r\n\r\n## New Contributors\r\n* @rinnki-L made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2263\r\n* @ViqUey made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2274\r\n\r\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.16-beta.37...3.26.16-beta.38",
+    "downloadIds": [
+      "mu8j4hmdh76wgk",
+      "mu8j4hmdjrf5bv",
+      "mu8j4hmdh0tmaj",
+      "mu8j4hmdahux9y"
+    ]
+  },
+  {
+    "id": "mu2v8r74u10cps",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.37",
+    "publishedAt": "2026-09-14T19:23:30Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\r\n### [发布页](https://t.me/materado)\r\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\r\n\r\n### 更新内容\r\n\r\n* recover(reader): 重建滚动阅读修复分支\r\n* fix: 封面持久化缓存与离线加载、目录字数剔除富文本、书架滚动性能等修复 (#2242)\r\n* fix(source-management): 完善删除确认与书源操作提示 (#2238)\r\n* fix(readaloud): AI 朗读分析补推理级别开关，默认关闭思考 (#2244)\r\n* fix(search): 全文搜索历史只记录确认过的查询 (#2245)\r\n* fix(rhino): 脚本入口先确保上下文工厂已安装，修 RhinoContext 强转崩溃 (#2258)\r\n\r\n## What's Changed\r\n* fix(rhino): 脚本入口先确保上下文工厂已安装，修 RhinoContext 强转崩溃 by @Mupceet in https://github.com/HapeLee/legado-with-MD3/pull/2258\r\n* fix(search): 全文搜索历史只记录确认过的查询 by @kungunier in https://github.com/HapeLee/legado-with-MD3/pull/2245\r\n* fix(readaloud): AI 朗读分析补推理级别开关，默认关闭思考 by @kungunier in https://github.com/HapeLee/legado-with-MD3/pull/2244\r\n* fix(source-management): 完善删除确认与书源操作提示 by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2238\r\n* fix: 封面持久化缓存与离线加载、目录字数剔除富文本、书架滚动性能等修复 by @2408893730 in https://github.com/HapeLee/legado-with-MD3/pull/2242\r\n\r\n## New Contributors\r\n* @2408893730 made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2242\r\n\r\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.16-beta.36...3.26.16-beta.37",
+    "downloadIds": [
+      "mu2v8r741u7q0j",
+      "mu2v8r74yrl5pv",
+      "mu2v8r748r2b3a",
+      "mu2v8r74omn4ws"
+    ]
+  },
+  {
+    "id": "mtzz1t7hi874uc",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.36",
+    "publishedAt": "2026-09-12T16:56:20Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 漫画小说听书相关神秘优化 值得一提听书目录改成了封面左侧，去掉按钮了SIUUUUUUUUUUUUUUUUUUU锟斤拷锟斤拷\n* feat: 阅读界面的一些问题\n* feat: 滚动翻页模式时的一些问题",
+    "downloadIds": [
+      "mtzz1t7hg396ls",
+      "mtzz1t7htlmd2p",
+      "mtzz1t7hxwhywg",
+      "mtzz1t7h0c6qu9"
+    ]
+  },
+  {
+    "id": "mtyiacaxd42a9j",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.35",
+    "publishedAt": "2026-09-11T17:16:01Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix(backup): 划线笔记表 book_marks 纳入备份与恢复（随书签忽略项统一控制） (#2231)\n* feat: 漫画问题",
+    "downloadIds": [
+      "mtyiacax6h54qw",
+      "mtyiacaxcow735",
+      "mtyiacax7ielid",
+      "mtyiacax8squuz"
+    ]
+  },
+  {
+    "id": "mtx4pl57mdinim",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.34",
+    "publishedAt": "2026-09-10T17:26:07Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 漫画问题\n* feat: 高亮问题\n* feat: 下划线问题\n* feat: 浏览器闪烁\n* feat: 神秘",
+    "downloadIds": [
+      "mtx4pl57ze85sp",
+      "mtx4pl57swlytk",
+      "mtx4pl571gf2o3",
+      "mtx4pl57bel531"
+    ]
+  },
+  {
+    "id": "mtvp7uqehry85c",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.33",
+    "publishedAt": "2026-09-09T20:49:13Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 滚动时上下边距问题",
+    "downloadIds": [
+      "mtvp7uqegd5lyz",
+      "mtvp7uqeg61oad",
+      "mtvp7uqe73vggi",
+      "mtvp7uqe07k53m"
+    ]
+  },
+  {
+    "id": "mtvp7uqeyvdb5u",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.32",
+    "publishedAt": "2026-09-09T20:03:43Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 书源兼容性\n* feat: 阅读器相关问题",
+    "downloadIds": [
+      "mtvp7uqeit9xa7",
+      "mtvp7uqe8zi54v",
+      "mtvp7uqe89b2he",
+      "mtvp7uqeyeiy6e"
+    ]
+  },
+  {
+    "id": "mtu9y0ap8w5vfz",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.31",
+    "publishedAt": "2026-09-08T19:07:35Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 阅读器相关问题",
+    "downloadIds": [
+      "mtu9y0apnidik5",
+      "mtu9y0apk09tns",
+      "mtu9y0apsse3i3",
+      "mtu9y0apuhev1f"
+    ]
+  },
+  {
+    "id": "mtsunnuzx1qdue",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.30",
+    "publishedAt": "2026-09-07T19:35:43Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix(reader): 行高排除异常 leading，修复部分字体顶部行距过大 (#2221)\n* feat: 阅读器相关问题\n* feat: 阅读器相关问题",
+    "downloadIds": [
+      "mtsunnuz8zsg0q",
+      "mtsunnuzmsykih",
+      "mtsunnuzhkf1lk",
+      "mtsunnuzerpvrs"
+    ]
+  },
+  {
+    "id": "mtrhvd4hs83jw4",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.29",
+    "publishedAt": "2026-09-06T20:18:43Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 阅读器相关问题\n* feat: 阅读器相关问题\n* feat: 允许字典打开网页，修复一些问题\n* feat: 阅读器相关优化与修复 允许书签角标大小为0",
+    "downloadIds": [
+      "mtrhvd4i6pc0dn",
+      "mtrhvd4inb4w8o",
+      "mtrhvd4igl3rej",
+      "mtrhvd4i4u4cb1"
+    ]
+  },
+  {
+    "id": "mtpxi7cmmfgvji",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.28",
+    "publishedAt": "2026-09-05T20:22:51Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 漫画阅读器相关优化与修复\n* feat: 阅读器相关优化与修复",
+    "downloadIds": [
+      "mtpxi7cmevm7lp",
+      "mtpxi7cmzthxi3",
+      "mtpxi7cmqvfok5",
+      "mtpxi7cmecke3z"
+    ]
+  },
+  {
+    "id": "mtoha11lcd337j",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.27",
+    "publishedAt": "2026-09-04T20:04:09Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 阅读器相关优化",
+    "downloadIds": [
+      "mtoha11l3rsj1v",
+      "mtoha11l2cmjdf",
+      "mtoha11l4ssqm5",
+      "mtoha11lyxohy1"
+    ]
+  },
+  {
+    "id": "mtn4focdgqokqd",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.26",
+    "publishedAt": "2026-09-03T18:32:24Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* refactor: 清理 View 体系死代码，遗留弹层迁移 Compose\n* fix: 阅读器相关\n* fix: 听书定时读完本章、脱离提示与翻页跟随",
+    "downloadIds": [
+      "mtn4focdoia299",
+      "mtn4focdjbnrxg",
+      "mtn4focdtrw60a",
+      "mtn4focd8h0l4p"
+    ]
+  },
+  {
+    "id": "mtlp11s6vgeb7h",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.25",
+    "publishedAt": "2026-09-02T17:45:57Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 章节边界加载占位页与阅读渲染优化\n* fix: 听书换章复读与停止\n* feat: 欢迎页\n* refactor: 消除编译弃用警告（421→72）",
+    "downloadIds": [
+      "mtlp11s6ee1yxz",
+      "mtlp11s66dt6fp",
+      "mtlp11s63wuocm",
+      "mtlp11s69o5esg"
+    ]
+  },
+  {
+    "id": "mtk9z9zng3f7ie",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.24",
+    "publishedAt": "2026-09-02T01:13:20Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\r\n### [发布页](https://t.me/materado)\r\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\r\n\r\n## 滚动模式有已知卡顿问题\r\n\r\n### 更新内容\r\n\r\n* feat: 不怕死的可以更新\r\n* feat: 更新依赖\r\n* feat: 重写阅读排版核心\r\n* refactor: onboarding 页面文案与错误提示资源化\r\n* feat: 欢迎页迁移至 Compose (feature/onboarding)\r\n* chore: 移除 70 个无引用的历史 XML 布局",
+    "downloadIds": [
+      "mtk9z9znd9i9pt",
+      "mtk9z9znlxnolx",
+      "mtk9z9zn11s2rx",
+      "mtk9z9zn4ukcik"
+    ]
+  },
+  {
+    "id": "mthl36xtsgov56",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.23",
+    "publishedAt": "2026-08-30T19:51:53Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix: clarify change-source action and sheet title (#2157)\n* fix: 从媒体控件打开阅读器时重置导航栈至主页 (#2158)\n* feat: 登录相关\n* feat: 订阅源相关\n* feat: 登录SheetWebView问题\n* feat: 听书相关\n* feat: 有声书相关\n* feat: 听书相关问题",
+    "downloadIds": [
+      "mthl36xt5l5dbc",
+      "mthl36xtqalbj1",
+      "mthl36xt79mdr8",
+      "mthl36xt6r0ws5"
+    ]
+  },
+  {
+    "id": "mtc1pyxgeihkno",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.22",
+    "publishedAt": "2026-08-26T17:42:25Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 导航和界面优化\n* feat: 漫画相关问题\n* feat: 眉/页脚边距上限300\n* feat: 补充详情页其他神秘组件",
+    "downloadIds": [
+      "mtc1pyxgn2c23q",
+      "mtc1pyxgq1oujk",
+      "mtc1pyxg9ebytp",
+      "mtc1pyxgxu4odt"
+    ]
+  },
+  {
+    "id": "mt784dlgp6xd5l",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.21",
+    "publishedAt": "2026-08-23T16:58:30Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 阅读设置相关\n* feat: 有声书封面比例设置\n* feat: 朗读脱离提示开关改为双态语义，默认关闭\n* feat: 简介更多渲染\n* feat: 阅读记录相关\n* feat: 朗读脱离提示增加启用开关",
+    "downloadIds": [
+      "mt784dlgtbtig6",
+      "mt784dlg910ai1",
+      "mt784dlggjh0lj",
+      "mt784dlgyur6gn"
+    ]
+  },
+  {
+    "id": "mt5sculscw2okl",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.20",
+    "publishedAt": "2026-08-22T18:20:29Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 神秘\n* Feat/reading anchor (#2089)\n* fix(read-record): 修复跨设备记录合并、时长统计及合并弹窗问题 (#2093)\n* feat: 依旧听书和有声书界面优化\n* feat: 依旧漫画优化\n* feat: 神的规范",
+    "downloadIds": [
+      "mt5sculsf2tnxq",
+      "mt5sculs7ie1ub",
+      "mt5sculs407eua",
+      "mt5sculsj3ijhv"
+    ]
+  },
+  {
+    "id": "mt1iatkqm3n6vj",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.19",
+    "publishedAt": "2026-08-19T18:39:41Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 漫画相关\n* feat: 重写有声书界面，添加跳过片头片尾、音频增减益功能喵\n* feat: 漫画相关\n* fix: web接口 saveReplaceRule/deleteReplaceRule 成功时响应仍为 isSuccess=false (Closes #2030) (#2081)\n* feat: 阅读菜单不透明度默认值由 100 调低为 85\n* revert: 回退底栏着色层不透明度封顶(#2075)",
+    "downloadIds": [
+      "mt1iatkqh04bna",
+      "mt1iatkqjels97",
+      "mt1iatkq8cpwj0",
+      "mt1iatkqt4fpfd"
+    ]
+  },
+  {
+    "id": "mt02tl6c164502",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.18",
+    "publishedAt": "2026-08-18T17:19:24Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 恢复扫码导入书源入口 (#2078)\n* refactor: 移除 Hutool 依赖,改用 JCA 与纯 Kotlin 实现\n* fix(read-record): 修复备份导入重复记录并完善未知作者归属 (#2076)\n* fix: 目录更新后新增章节点击无法跳转 (Closes #2043) (#2077)\n* fix: 听书系统媒体播放器进度条随朗读推进 (#2042)\n* fix: 底栏填充样式着色层半透明,修复模糊被完全遮住 (Closes #2044) (#2075)\n* feat: 智谱AI相关\n* feat: 优化漫画阅读\n* fix: 同步刷新后的在线目录阅读状态",
+    "downloadIds": [
+      "mt02tl6cpbhwnd",
+      "mt02tl6c5ft553",
+      "mt02tl6cwf66dm",
+      "mt02tl6cxzv7ee"
+    ]
+  },
+  {
+    "id": "mssyb1dm22cvby",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.17",
+    "publishedAt": "2026-08-14T08:45:14Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix: 统一听书播放器语速调节范围与经典朗读控制一致 (#2033)\n* feat: 书源外部导入问题",
+    "downloadIds": [
+      "mssyb1dm944jpw",
+      "mssyb1dmdwn4my",
+      "mssyb1dmb36dru",
+      "mssyb1dmhm7iay"
+    ]
+  },
+  {
+    "id": "mssyb1dmpkwlf2",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.16",
+    "publishedAt": "2026-08-14T05:47:52Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\r\n### [发布页](https://t.me/materado)\r\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\r\n\r\n## 重写了漫画阅读页，不怕死的朋友可以试试\r\n\r\n### 更新内容\r\n\r\n* fix: 修复 Verify 工作流失败并回归全绿\r\n* fix: 完善朗读媒体控制并抽取读完本章状态机\r\n* feat: 更完整的漫画实现\r\n* fix: 书源调试崩溃\r\n* fix: 前台服务超时崩溃\r\n* feat: add incremental AI bookshelf grouping\r\n* feat: 新增定时读完当前章节选项,优化朗读媒体控制通知\r\n* feat: 添加安卓媒体控制通知\r\n* fix: 修复听书播放器蒙版点击穿透\r\n* feat: 漫画相关\r\n* fix: prevent manga chapter navigation rollback\r\n* fix: align manga chapter navigation and sheets\r\n* feat:允许设置无规则匹配时的章节分割字数\r\n* refactor: align manga reader state with UDF\r\n* fix: stabilize manga reader navigation state\r\n* refactor: integrate manga reader with Nav3\r\n* refactor: migrate manga reader to Compose\r\n* fix: sigma的一些特性\r\n\r\n## What's Changed\r\n* feat:允许设置无规则匹配时的章节分割字数 by @todoXu in https://github.com/HapeLee/legado-with-MD3/pull/2016\r\n* feat: AI 自动分组支持增量模式 by @lalala-12138 in https://github.com/HapeLee/legado-with-MD3/pull/2029\r\n* 修复听书播放器蒙版点击穿透，添加Android媒体控制通知，朗读定时添加读完本章功能 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2024\r\n\r\n## New Contributors\r\n* @lingran7031 made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2024\r\n\r\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.16-beta.15...3.26.16-beta.16",
+    "downloadIds": [
+      "mssyb1dmy0bnvg",
+      "mssyb1dm6zxjjq",
+      "mssyb1dmxe8idm",
+      "mssyb1dmxzk6cj"
+    ]
+  },
+  {
+    "id": "msn8lj9sdlja4a",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.15",
+    "publishedAt": "2026-08-09T18:17:48Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 神秘优化\n* feat: 顶栏按钮液态玻璃效果\n* feat: 优化一些AI功能\n* feat: 优化快速滚动条",
+    "downloadIds": [
+      "msn8lj9sf49ra4",
+      "msn8lj9slar3i8",
+      "msn8lj9sd4df08",
+      "msn8lj9sinqnyp"
+    ]
+  },
+  {
+    "id": "msn8lj9shdu8c1",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.14",
+    "publishedAt": "2026-08-08T18:24:40Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 优化\n* feat: 一些Compose的WebView问题\n* feat: 笔记功能和书签标识自定义喵喵喵\n* feat: 顶栏图标相关\n* fix:修复seek无法刷新的问题 (#1993)",
+    "downloadIds": [
+      "msn8lj9seqar9r",
+      "msn8lj9s4rz3tj",
+      "msn8lj9suqds59",
+      "msn8lj9ssdati4"
+    ]
+  },
+  {
+    "id": "msiy4f06skb0wc",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.13",
+    "publishedAt": "2026-08-07T01:47:38Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix: 书签快照带书键隔离串台，toggle 只删最近一条并串行化\n* fix: 顶部提示条避让状态栏，书签角标改为黄色书签样式\n* feat: 下滑加书签支持拖动跟随、顶部提示与设置开关\n* fix: 按审查意见修复下滑书签手势与架构门禁\n* feat: 阅读页下滑手势切换书签并显示右上角角标\n* feat: 底栏图标相关\n* feat: 听书相关\n* feat: 优化了m3的按钮\n* feat: 界面优化\n* feat: 阅读界面相关问题\n* feat: 内置浏览器相关问题\n* fix(web): 手柄轮询回归常驻逻辑，保留已确认的修复\n* fix(web): 移除卸载时的 dispose，改为全局常驻手柄支持\n* fix(ai): 修复自动分组的多处问题并回退全局 DeepSeek 请求改动\n* fix(web): 修复手柄功能的生命周期与状态同步问题\n* feat: 优化自动分组功能\n* Bump web v3.26.080600\n* fix: 移除不必要的环境变量，简化推送条件\n* [优化] 增强手柄功能支持，统一代码风格，简化接口定义\n* feat: 在书架的分组管理中添加“AI自动分组”入口\n* Update README.md\n* 更新 README.md，完善实用功能描述，增加手柄翻页与章节切换支持说明\n* Bump web v3.26.022400\n* 更改web.yml上游\n* 修复 package.json 依赖问题\n* vue导入ts文件问题\n* disable debug log\n* xbox for web supported",
+    "downloadIds": [
+      "msiy4f06t1polf",
+      "msiy4f064qlde1",
+      "msiy4f069rclb7",
+      "msiy4f06je5chl"
+    ]
+  },
+  {
+    "id": "msdbs6zu80c0h9",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.12",
+    "publishedAt": "2026-08-02T18:01:10Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 优化导出\n* feat: 阅读界面新增一些设置项入口和目录相关优化\n* feat: 书源列表导出URL\n* fix: expose JS crypto utilities to WebView",
+    "downloadIds": [
+      "msdbs6zvlsekb8",
+      "msdbs6zvsdodhy",
+      "msdbs6zvajpq23",
+      "msdbs6zvb9dqit"
+    ]
+  },
+  {
+    "id": "msbtk46m6awe8n",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.11",
+    "publishedAt": "2026-08-01T17:52:47Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 界面优化\n* fix: preserve DeepSeek medium reasoning effort\n* fix(read): 导出配置补齐 fontSizeOffset 字段，字号偏移描述改用字符串资源\n* refactor: AppContextWrapper.getFontScale 复用 resolveAppFontScale\n* Revert \"fix: 修复探索和RSS页面弹窗字体缩放问题\"\n* feat: 补充书源管理页功能，重写登录Sheet\n* fix: 修复探索和RSS页面弹窗字体缩放问题\n* fix: 修复弹窗字体缩放不跟随设置且窗口尺寸变化后失效\n* feat: 补充书源管理页功能\n* refactor(reader): 摘 ReadReplaceRuleDelegate，清上游两笔提交的护栏账单\n* fix(config): 收紧 ReadStyleConfigStore 并发与 Config 不可变性\n* fix(reader): 绘制热路径三项进 RenderStyle 快照，补齐快照重建入口\n* feat(read): add font size offset adjustment for text styles\n* refactor(read): 简化标题字体大小的计算逻辑\n* feat: 增加模型思考强度配置，使用openai标准low / medium / high / xhigh / max 五个挡位，deepseek等模型做了向此挡位配置的映射",
+    "downloadIds": [
+      "msbtk46mg5zekm",
+      "msbtk46m03vg4w",
+      "msbtk46m4bo7fo",
+      "msbtk46m7p96wj"
+    ]
+  },
+  {
+    "id": "msae1lzypsu8gy",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.10",
+    "publishedAt": "2026-07-31T15:25:14Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 整理代码\n* feat: 整理阅读配置和更多菜单\n* feat: 书源列表溢出菜单\n* feat: 刷新时刷新之后章节的问题\n* fix: 书架布局模式切换不生效及列表封面未垂直居中\n* feat:阅读界面更多设置里补充按钮切换新旧目录显示\n* 删除未使用的环境变量\n* 添加自助还原日志工作流\n* chore(lint): 基线去掉 UnusedResources 并修掉 rebase 带进来的两个 error\n* fix(rebase): 合上游后修复护栏、DAO 直连与弹层全局直读\n* docs: 同步 D1c 第一批与 D2 写面清零的落地情况\n* test(D1c): 补阅读器翻页边界与换章的第一批测试\n* refactor(D2): 取页器的页位置命令收进 ReaderPageSource，排版取图改构造期定参\n* 文档更新\n* fix(guard): 堵住配置护栏的三个绕过口\n* fix(read): 应用设置页切底部对齐后重排读到旧快照\n* refactor(R4.7): Config 的值字段改不可变，写入口从正则护栏升级为编译器\n* refactor(R4.6): 页眉页脚的静态选项表搬到消费方，E3 护栏取消白名单\n* refactor(R4.5): 排版配置的状态本体搬进 ReadStyleConfigStore\n* fix(read): linePaint 改由 upStyle 重建；清掉 ChapterProvider 671 行注释死代码与两个死 import\n* refactor(R4.4): 排版配置的写面收进 gateway 实现，ReadBookConfig 降为只读投影\n* fix(read): 自定义页眉页脚的 {PageRemaining} 不再在剩 0 页时替换成本章完\n* refactor(R4.1): 阅读器渲染层的排版直读全部收进快照\n* refactor(D2): ReadView 的页数据改由 ReaderPageSource 喂入\n* fix(R4.2): 主题配置与备份恢复的写盘一并改原子写\n* refactor(R4.3): 解开 ReadBookConfig 与排版 gateway 的双向依赖\n* fix(R4.2): 排版配置写盘改原子写，消除杀进程丢配置的窗口\n* refactor(D1b): ReadView.CallBack 拆成瞬时副作用面，业务项改走 ReaderEvent\n* refactor(D1a): ReadView 的 7 处业务直呼改 ReaderEvent 出站\n* docs: 同步 DAO 主线基线 36 → 0\n* refactor(R2.2): 朗读/样式/开书/书签四域摘出，ReadBookViewModel 达到 2500 行验收线\n* refactor(R2.2): 正文处理域与菜单按钮配置域摘出 ReadBookViewModel\n* refactor(R2.3): VM 不再实现 ReadBook.CallBack，渲染 Effect 内联进 controller\n* refactor(R2.1): ReadBookViewModel 33 处 DAO 直连溶解进 BookRepository\n* refactor(read): 删除不可达的 TTS 引擎配置 UI（净删 838 行）\n* refactor(R2.2): 配置更新分发 790 行摘出 ReadBookViewModel\n* refactor(R2.2): 搜索结果定位的纯逻辑摘出 ReadBookViewModel 并补测\n* refactor(R2.2): 正文编辑域 130 行摘出 ReadBookViewModel\n* refactor(R2.2): 高亮规则域 288 行摘出 ReadBookViewModel\n* refactor(R2.2): AI 域 1182 行摘出 ReadBookViewModel，状态独立成 ReadAiUiState\n* fix(R1.5): 补全 update{} 的键映射，消除 56 个字段的静默丢写\n* fix(lint): 清掉 9 个既存 lint 错误，让 verify 门禁真正可用\n* refactor(R1.4): 排版度量收进不可变快照，消除渲染管线数据竞争\n* refactor(Track E·E3/R1.2): 阅读设置弹层去可变全局直读\n* ci(verify): 删除 aliyun 镜像，与 auto-release 对齐\n* refactor(Track E·R1.1): 排版快照重建站点收敛到三条真实通道\n* refactor(Track E·E4): UP_CONFIG 整数码退役，改用 typed ReadConfigUpdateBus\n* test: DictionaryRepositoryImplTest 补 appCtx 注入\n* fix(阅读设置): readMenuFloatingIconLiquidGlass 接入 update{} 持久化与通道归类\n* chore(F2): 冻结护栏缺席期 main 新增的 DAO 直连基线\n* docs(Track E): 记录 E2 落地情况与两条未达成的验收判据\n* feat(Track E · E2): 排版快照改由 gateway 统一驱动，修复弹层显示旧值\n* fix(阅读设置): 修正两处 ConfigUpdateAction 错配导致的「改了不生效」\n* docs(Track E): 撤销 E1——前提不成立\n* test(Track E · E0): 阅读设置的三条防回归不变式\n* docs(Track E): 新增阅读设置 SSOT/UDF 改造计划\n* refactor(reader): 排版 viewport 解耦与首帧就绪信号\n* refactor(Track B): B2 渲染子集下沉到 UI 层渲染控制器\n* refactor(Track B): B1 拆分 CallBack — 渲染子集 ReaderRenderCallback\n* docs: Track A 收官 — A4/A5 落地说明与验证边界\n* feat(Track A): A4 权威快照 + A5 ReaderSession + VM 消费\n* docs: Track A A1-A3 落地记录 + A4/A5 暂缓理由\n* refactor(Track A): ReadBook 会话字段 private set + 语义化写入命令\n* docs: 更新 MAD 计划进度快照(F2 主线 130→36)\n* refactor: 清零 ReadBookViewModel 非阅读态 DAO 直连(httpTTS/书源/书签)\n* refactor: 清零 BookInfoViewModel DAO 直连\n* refactor: 清零 ReadMangaViewModel DAO 直连\n* refactor: 清零 AudioPlayViewModel DAO 直连\n* refactor: 清零 SourceLoginViewModel DAO 直连\n* refactor: 清零 TagGroupRuleViewModel DAO 直连\n* refactor: 清零 ChangeCoverViewModel DAO 直连\n* refactor: 清零 BookInfoEditViewModel DAO 直连\n* refactor: 清零 WebViewModel DAO 直连\n* refactor: 更新 MAD 现代化计划，增加进度快照与已完成任务描述\n* fix: 保证目录替换和书源排序原子性\n* refactor: 清零换源与目录 DAO 直连\n* chore: 扩展非 ViewModel UI DAO 护栏\n* refactor: 清零书源管理 DAO 直连\n* refactor: 清零书籍导入 DAO 直连\n* refactor: 清零 RSS DAO 直连\n* refactor: 清零关联导入 DAO 直连\n* refactor: 落地 F2 UI DAO 去注入\n* feat: add Reader core modernization plan (MAD convergence) document\n* refactor(typography): 简化字体和颜色相关字符串key\n* refactor(read): remove unused shadow set and chinese convert feature",
+    "downloadIds": [
+      "msae1lzyg1hunp",
+      "msae1lzyhgr4et",
+      "msae1lzy1g72wf",
+      "msae1lzy5thlaf"
+    ]
+  },
+  {
+    "id": "ms7kl9vpmh629a",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.9",
+    "publishedAt": "2026-07-29T19:13:01Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* feat: 界面优化\n* feat: 界面优化\n* feat: 优化主题管理\n* feat: 优化一下MIUIX主题管理\n* feat: 书源管理界面优化\n* feat: 界面优化\n* feat: 重构书源与订阅源编辑调试界面\n* refactor: 提取可复用书源编辑与调试组件\n* fix: 修复书源列表开关状态更新\n* feat:阅读设置里增加按钮切换新旧目录显示\n* feat: 重写书源编辑界面\n* feat: 重写书源列表界面\n* style(zh-strings): simplify \"正文标题\" to \"标题\" across chinese locales\n* chore(zh-strings): remove unused header and footer related strings\n* refactor(txtToc): 重构文本目录规则，拆分章节与分卷正则\n* feat(toc): 添加更新目录按钮并修复卷目录层级逻辑\n* refactor(read): 重构排版配置页面，整合页眉页脚设置\n* feat(highlight): add font weight, italic and 9-slice background support\n* feat(highlight): add font weight, italic and 9-slice background support",
+    "downloadIds": [
+      "ms7kl9vp34jpsx",
+      "ms7kl9vpna21g1",
+      "ms7kl9vpbw5s19",
+      "ms7kl9vphl98k3"
+    ]
+  },
+  {
+    "id": "ms65jngbpca7ta",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.8",
+    "publishedAt": "2026-07-28T20:38:13Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 更新内容\n\n* fix(cache): 缓存文字书正文插图\n* feat: 小容器背景喵喵喵\n* feat: 简单的替换\n* feat: 目录Sheet\n* fix(book): 简介统一段首缩进并过滤书籍信息字段\n* feat(reader): 优化全文页码计算与页眉页脚展示",
+    "downloadIds": [
+      "ms65jngb612uf9",
+      "ms65jngbcf6elv",
+      "ms65jngblxyaa5",
+      "ms65jngb5rvw9a"
+    ]
+  },
+  {
+    "id": "ms3bhqvlb64eky",
+    "projectId": "mpwouieuddbq2d",
+    "version": "3.26.16-beta.7",
+    "publishedAt": "2026-07-26T16:21:35Z",
+    "changelog": "**此版本为测试版，会存在不稳定问题。**\r\n### [发布页](https://t.me/materado)\r\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\r\n\r\n### 更新内容\r\n\r\n* feat: 一些优化\r\n* fix: restore TXT TOC volume collapse\r\n* fix(reader): 开书不再闪一帧加载数据中\r\n* fix(cache): 对齐图片缓存成功判定，并完善多书 FIFO 独占调度\r\n* 修复几个遗留问题\r\n\r\n## What's Changed\r\n* 修复几个遗留问题 by @5151561 in https://github.com/HapeLee/legado-with-MD3/pull/1870\r\n* fix(cache): 对齐图片缓存成功判定，并完善多书 FIFO 独占调度 by @Homchen in https://github.com/HapeLee/legado-with-MD3/pull/1872\r\n* fix(reader): 开书不再闪一帧\"加载数据中\" by @5151561 in https://github.com/HapeLee/legado-with-MD3/pull/1873\r\n\r\n\r\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.16-beta.6...3.26.16-beta.7",
+    "downloadIds": [
+      "ms3bhqvl44npof",
+      "ms3bhqvl1d29sd",
+      "ms3bhqvl1adz8a",
+      "ms3bhqvlb6bexv"
     ]
   },
   {
@@ -2104,6 +2616,129 @@
     "downloadIds": [
       "mqdzxdb5lnla46",
       "mqdzxdbb1uke0t"
+    ]
+  },
+  {
+    "id": "mtsunq9s4piu1d",
+    "projectId": "mqe091nl2j14ej",
+    "version": "v0.12.8",
+    "publishedAt": "2026-09-07T19:43:08Z",
+    "changelog": "## Release Highlights\r\n* Reading: Customize the information shown in headers and footers, resize text with zoom shortcuts\r\n* Sync: You can choose whether to use Readest Cloud before signing in, and recover missing covers during sync\r\n* Annotations: You can now import highlights, bookmarks, and reading progress from ReadEra, and sync your notes and highlights to Notion\r\n* Audiobooks: You can now stream ebook-only titles from Audiobookshelf\r\n* Text-to-Speech: use Apple Enhanced and Premium voices on the web, and optionally skip parenthetical readings in Japanese books\r\n* Web Imports: You can now clip signed-in pages and import web novels that require an account, with more reliable text decoding\r\n* Styling: Your library and reader can now use separate theme modes and colors, and e-ink mode is available on every platform\r\n* PDF: You can lock horizontal panning while zoomed, highlights stay visible in dark mode, and PDFs work on older devices\r\n* Dictionary: Dictionary entries can now play embedded audio, jump to parts of speech, and enlarge images\r\n* Sharing: Nearby BookDrop now offers easier pairing, transfer sounds, and more reliable device discovery and reconnection\r\n\r\n## What's Changed\r\n* fix(ios): stop web-browser downloads from deadlocking the main thread by @chrox in https://github.com/readest/readest/pull/5947\r\n* feat(settings): show which scope the Settings dialog writes by @bmfrosty in https://github.com/readest/readest/pull/5933\r\n* feat(ui): separate theme mode and color for the library and the reader by @chrox in https://github.com/readest/readest/pull/5948\r\n* fix(reader): stop a mid-touch text selection from hijacking the brightness swipe (#5939) by @chrox in https://github.com/readest/readest/pull/5958\r\n* feat(reader): customizable header and footer style (#5938) by @chrox in https://github.com/readest/readest/pull/5960\r\n* fix(reader): contain Notebook text while typing (#5956) by @chrox in https://github.com/readest/readest/pull/5962\r\n* fix(library): update the existing book when an updated EPUB is re-imported (#5959) by @chrox in https://github.com/readest/readest/pull/5961\r\n* feat(grouping): Adding existing status as Grouping by @rigen1048 in https://github.com/readest/readest/pull/5935\r\n* fix(reader): keep TTS chapter indicators synced (#5953) by @chrox in https://github.com/readest/readest/pull/5968\r\n* fix(reader): correct PDF reference totals and slider endpoint (#5951) by @chrox in https://github.com/readest/readest/pull/5969\r\n* feat(notion): sync notes and highlights to Notion by @PaleVerge in https://github.com/readest/readest/pull/5949\r\n* fix(reader): stabilize Hardcover Sync submenu sizing by @chrox in https://github.com/readest/readest/pull/5978\r\n* fix(reader): shrink hidden Android navigation controls (#5966) by @chrox in https://github.com/readest/readest/pull/5974\r\n* fix(markdown): support tab-indented footnotes by @chrox in https://github.com/readest/readest/pull/5975\r\n* chore: update agent memories and tidy library styles by @chrox in https://github.com/readest/readest/pull/5985\r\n* feat(payments): yearly subscription plans and a modernized store front by @chrox in https://github.com/readest/readest/pull/5989\r\n* feat(payments): record Apple one-time purchases from ONE_TIME_CHARGE by @chrox in https://github.com/readest/readest/pull/5993\r\n* fix(payments): acknowledge Apple notifications that carry no transaction by @chrox in https://github.com/readest/readest/pull/5994\r\n* feat(payments): separate storage and customization entitlements, unlock all when self-hosted by @chrox in https://github.com/readest/readest/pull/5996\r\n* fix(payments): align the plan panels and stop the header eating clicks by @chrox in https://github.com/readest/readest/pull/6000\r\n* READ-9: shrink hidden Android navigation buttons to 8px by @chrox in https://github.com/readest/readest/pull/6001\r\n* fix(bookorbit): cap page-stat uploads at server limits by @chrox in https://github.com/readest/readest/pull/6002\r\n* fix(reader): stop the note popup growing scrollbars of its own by @chrox in https://github.com/readest/readest/pull/6006\r\n* fix(opds): import the publication date, not the calibre added-date by @chrox in https://github.com/readest/readest/pull/6008\r\n* fix(kosync): resolve KOReader XPointers in their own DocFragment by @chrox in https://github.com/readest/readest/pull/6014\r\n* fix(reader): write a new note on the selection, not in the sidebar by @chrox in https://github.com/readest/readest/pull/6013\r\n* fix(pdf): render documents on older WebKit by @chrox in https://github.com/readest/readest/pull/6019\r\n* fix(dict): play MDD audio, jump to POS sections, zoom entry images by @chrox in https://github.com/readest/readest/pull/6021\r\n* fix(reader): keep lookup surfaces open when native handles are suppressed by @chrox in https://github.com/readest/readest/pull/6022\r\n* feat(bookdrop): AirDrop-style Nearby BookDrop with pairing, sounds, and resilient discovery by @chrox in https://github.com/readest/readest/pull/6023\r\n* feat(settings): add a Gamepad Support toggle by @chrox in https://github.com/readest/readest/pull/6027\r\n* feat(pdf): add a Lock Horizontal Panning toggle for zoomed pages by @chrox in https://github.com/readest/readest/pull/6030\r\n* feat(annotator): show highlight options immediately when highlight tool is present by @chrox in https://github.com/readest/readest/pull/6031\r\n* fix(sync): fit OAuth tokens in Windows keychain by @chrox in https://github.com/readest/readest/pull/6033\r\n* feat(annotator): import highlights, bookmarks and progress from ReadEra by @chrox in https://github.com/readest/readest/pull/6032\r\n* feat(sync): add a manual sync option for BookOrbit (#6029) by @chrox in https://github.com/readest/readest/pull/6034\r\n* fix(reader): keep mobile header tools stationary by @chrox in https://github.com/readest/readest/pull/6035\r\n* fix(annotator): keep the annotation toolbar below the range handles by @chrox in https://github.com/readest/readest/pull/6036\r\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/6037\r\n* fix(reader): restore XHTML namespaces so book CSS selectors match by @chrox in https://github.com/readest/readest/pull/6040\r\n* fix(reader): draw scripted canvases and keep them inside their column by @chrox in https://github.com/readest/readest/pull/6042\r\n* feat(sync): choose Readest Cloud before sign-in starts syncing by @chrox in https://github.com/readest/readest/pull/6045\r\n* chore(deps): bump the github-actions group with 5 updates by @dependabot[bot] in https://github.com/readest/readest/pull/6039\r\n* fix(ui): preserve mobile toast gutters by @chrox in https://github.com/readest/readest/pull/6046\r\n* fix(bookdrop): recover the iOS service after suspension and keep peer presence honest by @chrox in https://github.com/readest/readest/pull/6049\r\n* fix(koplugin): honour BookDrop goodbyes and un-dangle the localsend pin by @chrox in https://github.com/readest/readest/pull/6050\r\n* fix(novel): decode imported pages with the charset they declare by @chrox in https://github.com/readest/readest/pull/6052\r\n* fix(audiobookshelf): add web CORS setup hint by @chrox in https://github.com/readest/readest/pull/6053\r\n* fix(reader): restore EPUB namespace in section fragments by @chrox in https://github.com/readest/readest/pull/6054\r\n* fix(reader): stop the default font from overriding a book's embedded fonts by @k6G52m4Dz75W in https://github.com/readest/readest/pull/6047\r\n* fix(reader): make the reading ruler legible on e-ink by @chrox in https://github.com/readest/readest/pull/6055\r\n* feat(tts): skip inline parenthetical readings by @chrox in https://github.com/readest/readest/pull/6057\r\n* fix(tts): stop Android narration rewinding when the block cursor stalls by @chrox in https://github.com/readest/readest/pull/6058\r\n* feat(audiobookshelf): stream ebook-only books by @chrox in https://github.com/readest/readest/pull/6056\r\n* fix(annotator): stop PDF selections opening the translator popup by @chrox in https://github.com/readest/readest/pull/6063\r\n* chore(agent): update agent memories by @chrox in https://github.com/readest/readest/pull/6064\r\n* fix: resolve dependency and code-scanning alerts by @chrox in https://github.com/readest/readest/pull/6065\r\n* fix(annotator): keep PDF highlights visible in dark mode by @chrox in https://github.com/readest/readest/pull/6066\r\n* feat(reader): zoom shortcuts adjust font size in reflowable books, closes #5694 by @chrox in https://github.com/readest/readest/pull/6067\r\n* fix(annotator): anchor the selection toolbar to the book cell by @chrox in https://github.com/readest/readest/pull/6068\r\n* fix: own route transitions and scope Yandex cancellation by @chrox in https://github.com/readest/readest/pull/6069\r\n* fix: guard reader reloads, search views, and sentence navigation by @chrox in https://github.com/readest/readest/pull/6070\r\n* fix: await PDF destinations for TTS download chapters by @chrox in https://github.com/readest/readest/pull/6072\r\n* fix: skip desktop fullscreen commands on mobile by @chrox in https://github.com/readest/readest/pull/6073\r\n* fix(tts): read aloud only the selection on Ctrl/Cmd+R by @chrox in https://github.com/readest/readest/pull/6076\r\n* fix(tts): stop a redundant PDF render detaching the ranges TTS reads by @chrox in https://github.com/readest/readest/pull/6075\r\n* fix: ignore incomplete reader relocation events after close by @chrox in https://github.com/readest/readest/pull/6077\r\n* feat(linux): ship Readest on the tauri CEF runtime by @chrox in https://github.com/readest/readest/pull/6074\r\n* fix(linux): catch the CEF stack up with upstream feat/cef by @chrox in https://github.com/readest/readest/pull/6080\r\n* fix: serialize TTS cache compaction before shutdown by @chrox in https://github.com/readest/readest/pull/6078\r\n* chore: bump tauri to version 2.11.5 by @chrox in https://github.com/readest/readest/pull/6081\r\n* feat(nix): build the Linux package on the CEF runtime by @chrox in https://github.com/readest/readest/pull/6083\r\n* fix(nix): let the linker resolve libcef.so's own dependencies by @chrox in https://github.com/readest/readest/pull/6084\r\n* chore: remove the packages/tao submodule by @chrox in https://github.com/readest/readest/pull/6085\r\n* feat(linux): debug the CEF build over CDP, and three fixes it found by @chrox in https://github.com/readest/readest/pull/6087\r\n* fix: continue library sync after cover download failures by @chrox in https://github.com/readest/readest/pull/6086\r\n* fix(epub): match `[xml|lang]` and `:lang()` on `xml:lang` attributes by @chrox in https://github.com/readest/readest/pull/6090\r\n* feat(ui): dismiss bottom sheets by swiping down from anywhere by @chrox in https://github.com/readest/readest/pull/6097\r\n* fix(tts): allow Apple Enhanced and Premium Web TTS voices by @chrox in https://github.com/readest/readest/pull/6099\r\n* fix(docker): unbreak large uploads and self-hosted cloud sync by @chrox in https://github.com/readest/readest/pull/6100\r\n* fix(ci): bundle the NSS modules the CEF AppImage dlopens by @chrox in https://github.com/readest/readest/pull/6101\r\n* Fix Wayland WebKitGTK window sizing bug on non-CEF Linux builds by @Frebbers in https://github.com/readest/readest/pull/6098\r\n* fix(reader): never let the hidden nav buttons take taps by @chrox in https://github.com/readest/readest/pull/6102\r\n* fix(ui): pad the plans section so its buttons align on mobile by @chrox in https://github.com/readest/readest/pull/6103\r\n* feat(reader): hinge the two-column Page Curl at the spine by @kad-air in https://github.com/readest/readest/pull/6107\r\n* fix(ci): bundle the audio libraries the CEF AppImage dlopens by @chrox in https://github.com/readest/readest/pull/6108\r\n* fix(test): keep the curl leaf in flight until the incoming bitmap lands by @chrox in https://github.com/readest/readest/pull/6114\r\n* feat(ui): remove e-ink mode checks for all devices and platforms by @54wedge in https://github.com/readest/readest/pull/6113\r\n* ci: manual Linux AppImage build for validating bundler changes by @chrox in https://github.com/readest/readest/pull/6115\r\n* feat: unify web imports with signed-in page clipping by @chrox in https://github.com/readest/readest/pull/6117\r\n* feat(proofread): allow tts rules to be created in proofread management panel by @54wedge in https://github.com/readest/readest/pull/6109\r\n* fix(deeplink): consume the launch URL once per app run by @chrox in https://github.com/readest/readest/pull/6111\r\n* fix(tts): keep mini player above navigation panels by @chrox in https://github.com/readest/readest/pull/6118\r\n* fix(sync): repair missing local covers from the file-sync remote by @jadhavgaurav in https://github.com/readest/readest/pull/6116\r\n* compat(image): exclude some images in gallery view by @54wedge in https://github.com/readest/readest/pull/6120\r\n* chore(scripts): account inspector and merge scripts for support tickets by @chrox in https://github.com/readest/readest/pull/6121\r\n* feat: support authenticated web novel imports by @chrox in https://github.com/readest/readest/pull/6119\r\n* fix(sync): closing unclosed void tags before XML re-parsing, closes #5271 by @chrox in https://github.com/readest/readest/pull/6122\r\n* fix(ci): use CEF bundler with deployment array quoting fix by @chrox in https://github.com/readest/readest/pull/6125\r\n* fix(nix): sync CEF dependencies for offline builds by @chrox in https://github.com/readest/readest/pull/6126\r\n* release: version 0.12.8 by @chrox in https://github.com/readest/readest/pull/6127\r\n* fix(reader): sync reading progress on a first open in scrolled mode by @chrox in https://github.com/readest/readest/pull/6130\r\n* fix(android): follow system theme in reading widget by @chrox in https://github.com/readest/readest/pull/6131\r\n* fix(abs): refresh cached token for streaming file access by @chrox in https://github.com/readest/readest/pull/6132\r\n* i18n: update translations by @chrox in https://github.com/readest/readest/pull/6134\r\n\r\n## New Contributors\r\n* @bmfrosty made their first contribution in https://github.com/readest/readest/pull/5933\r\n* @rigen1048 made their first contribution in https://github.com/readest/readest/pull/5935\r\n* @PaleVerge made their first contribution in https://github.com/readest/readest/pull/5949\r\n* @k6G52m4Dz75W made their first contribution in https://github.com/readest/readest/pull/6047\r\n* @Frebbers made their first contribution in https://github.com/readest/readest/pull/6098\r\n* @kad-air made their first contribution in https://github.com/readest/readest/pull/6107\r\n\r\n**Full Changelog**: https://github.com/readest/readest/compare/v0.12.6...v0.12.8",
+    "downloadIds": [
+      "mtsunq9suh9blv",
+      "mtsunq9sjebp1r",
+      "mtsunq9syrfd6c",
+      "mtsunq9ssvjhgt",
+      "mtsunq9skgbxum",
+      "mtsunq9so5f1n9",
+      "mtsunq9snydbnw",
+      "mtsunq9squhcvt",
+      "mtsunq9sbwv3xl",
+      "mtsunq9srhymor",
+      "mtsunq9s7t8kma",
+      "mtsunq9s53fwpd",
+      "mtsunq9sk84l8v",
+      "mtsunq9strbl9x",
+      "mtsunq9s5pjr5b",
+      "mtsunq9szaob6m",
+      "mtsunq9smdvhmo",
+      "mtsunq9snefpkd",
+      "mtsunq9sj3cngx",
+      "mtsunq9smqcc3e",
+      "mtsunq9s8agpan",
+      "mtsunq9s8mo91t",
+      "mtsunq9s59yy41",
+      "mtsunq9sbzgfbz",
+      "mtsunq9shznc3i",
+      "mtsunq9s4nfgqu",
+      "mtsunq9sp8wir6",
+      "mtsunq9sorwcxv",
+      "mtsunq9sdwtpy3",
+      "mtsunq9srvjjbm",
+      "mtsunq9spv4p2p",
+      "mtsunq9smbf15y"
+    ]
+  },
+  {
+    "id": "mtdh82tqb7dvt5",
+    "projectId": "mqe091nl2j14ej",
+    "version": "v0.12.6",
+    "publishedAt": "2026-08-28T19:39:03Z",
+    "changelog": "## Release Highlights\n* Audiobooks: Added Audiobookshelf support for streaming audiobooks and podcasts, and you can now pair an audiobook with its ebook to read along as it plays\n* Text-to-Speech: Added a lyric-style view that shows the sentences around the one being read, plus per-book offline voice downloads and steadier pauses between sentences\n* Library: You can now browse the web inside Readest to add books, choose which chapters to import from a web novel, hide covers for privacy, and watch download progress right on the shelf\n* Sharing: Added Nearby BookDrop to send and receive books between nearby devices over your local network, including KOReader devices\n* Reading: Added customizable keyboard and mouse shortcuts, Yomitan dictionary support, a full-screen book cover view, and right-to-left page order for comics and fixed-layout books\n* Reading: The Notebook is now a full writing workspace, where your notes save as you type, sync across devices, and link back to the passage they came from\n* Footnotes: Footnote popups no longer get cut off, let you select and look up text, and can jump straight to the note's place in the book\n* PDF: You can now select text across page boundaries, copy paragraphs without broken line breaks, and see the printed page numbers as reference pages\n* Sync: Your book groups and shelves now sync, file sync between devices settles reliably, highlights you delete in KOReader come across, and your progress survives an OPDS re-download\n* More: Fixed crashes on launch, garbled AZW3 books, the reading position drifting after rotating the screen, and unreadable highlights on e-ink screens\n\n## What's Changed\n* fix(ios): App Review launch crash, CarPlay crash on connect, and main thread hangs by @chrox in https://github.com/readest/readest/pull/5590\n* fix(opds): make the title bar draggable in the online library view by @chrox in https://github.com/readest/readest/pull/5592\n* fix(opds): filter incompatible download formats and offer one-click EPUB by @chrox in https://github.com/readest/readest/pull/5593\n* fix(sync): drop the Origin header from OAuth token requests by @chrox in https://github.com/readest/readest/pull/5604\n* fix(android): stop claiming APKs and other downloads as openable books by @chrox in https://github.com/readest/readest/pull/5610\n* feat(localsend): send and receive books over the local network by @chrox in https://github.com/readest/readest/pull/5611\n* fix(library): release TXT sources and chapter HTML during import by @ChuwuYo in https://github.com/readest/readest/pull/5607\n* fix(library): checkpoint, serialize, and pool folder imports by @chrox in https://github.com/readest/readest/pull/5615\n* fix(translation): gate Enable Translation on book availability by @chrox in https://github.com/readest/readest/pull/5617\n* docs(readme): restore the Sponsors / TestMu AI section by @chrox in https://github.com/readest/readest/pull/5619\n* fix(translate): send Bing language codes in the Azure provider by @chrox in https://github.com/readest/readest/pull/5620\n* fix(library): stop a long press from selecting and then deselecting a book by @chrox in https://github.com/readest/readest/pull/5621\n* fix(ci): stop cargo pulling the flutter SDK for the localsend dep by @chrox in https://github.com/readest/readest/pull/5622\n* fix(reader): isolate the book cell to drop the Linux black corner by @PolybiusPro in https://github.com/readest/readest/pull/5618\n* fix(popup): stop mounting the filtered pointer triangle at rest by @chrox in https://github.com/readest/readest/pull/5628\n* fix(localsend): let Readest devices discover each other by @chrox in https://github.com/readest/readest/pull/5626\n* fix(sync): recover KOReader progress when a chapter is not well-formed XML by @chrox in https://github.com/readest/readest/pull/5630\n* fix(ci): gate build_tauri_app on tauri paths and give webdriver its own timeout by @chrox in https://github.com/readest/readest/pull/5644\n* feat(ci): Added new step to release workflow to send release notes to a Discord channel by @sloaner in https://github.com/readest/readest/pull/5637\n* fix(reader): commit settled image zoom into the layout size, closes #5633 by @chrox in https://github.com/readest/readest/pull/5639\n* fix(novel): retry transient fetch failures and backfill work metadata by @chrox in https://github.com/readest/readest/pull/5650\n* fix(markdown): title imported books after the file, not the first heading by @chrox in https://github.com/readest/readest/pull/5653\n* fix(sanitizer): render Persian/Arabic half-space by converting misused RLM to ZWNJ by @shahram7 in https://github.com/readest/readest/pull/5651\n* fix(reader): stop iOS 16 WebContent crash when opening a book by @chrox in https://github.com/readest/readest/pull/5654\n* feat(reader): flash the target of in-page footnote jumps, closes #5647 by @chrox in https://github.com/readest/readest/pull/5655\n* fix(koplugin): extract self-update with ffi/archiver on KOReader 2026.07+ by @chrox in https://github.com/readest/readest/pull/5656\n* fix(reader): render fixed-layout pages as authored in dark mode, closes #5649 by @chrox in https://github.com/readest/readest/pull/5657\n* fix(reader): disable text autosizing in fixed-layout books, closes #5641 by @chrox in https://github.com/readest/readest/pull/5659\n* ci: raise nightly and release build timeouts to 90 minutes by @chrox in https://github.com/readest/readest/pull/5664\n* fix(opds): stop auto-downloaded books from vanishing on restart by @chrox in https://github.com/readest/readest/pull/5665\n* fix(iap): re-verify restored iOS one-time purchases with the server by @chrox in https://github.com/readest/readest/pull/5669\n* chore(deps): bump the github-actions group with 6 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5668\n* fix(ui): size the alert surface off its container, not its content by @WantenMN in https://github.com/readest/readest/pull/5662\n* fix(koplugin): push reading stats in bounded chunks, closes #5666 by @chrox in https://github.com/readest/readest/pull/5670\n* feat(reader): jump to the start or end of the book with Home/End by @chrox in https://github.com/readest/readest/pull/5673\n* fix(sync): never show a future Last Synced time from a clock-skewed peer by @chrox in https://github.com/readest/readest/pull/5674\n* fix(reader): update progress during Auto Scroll and put slider overlay values on top by @chrox in https://github.com/readest/readest/pull/5676\n* fix(reader): reach the last page of the book on iOS by @chrox in https://github.com/readest/readest/pull/5678\n* feat(reader): scroll Auto Scroll smoothly at low speeds by @chrox in https://github.com/readest/readest/pull/5679\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5682\n* fix(library): allow unchecking Read books in place for registered folders, closes #5680 by @chrox in https://github.com/readest/readest/pull/5685\n* fix(reader): keep table label columns from collapsing by @chrox in https://github.com/readest/readest/pull/5686\n* feat(tts): scroll to the current chapter when opening Offline Audio by @gfreitash in https://github.com/readest/readest/pull/5684\n* feat(koplugin): LocalSend receive and send for KOReader devices by @chrox in https://github.com/readest/readest/pull/5687\n* fix(sync): create the replica bundle dir before downloading, closes #5675 by @chrox in https://github.com/readest/readest/pull/5700\n* chore(koplugin): build nightly plugin zip and default to device targets by @chrox in https://github.com/readest/readest/pull/5699\n* feat(sync): add cloud shelves and safe provider deletion by @chrox in https://github.com/readest/readest/pull/5701\n* fix(android): gate gamepad polling on controller connection by @chrox in https://github.com/readest/readest/pull/5702\n* fix(dictionary): recover StarDict searches after an empty result by @chrox in https://github.com/readest/readest/pull/5705\n* feat(tts): symmetric minimal mini-player with centered play button by @chrox in https://github.com/readest/readest/pull/5707\n* fix(reader): remove header controls duplicated by the mobile footer bar by @chrox in https://github.com/readest/readest/pull/5708\n* feat(sync): optional document metadata on KOSync progress uploads by @chrisbutler in https://github.com/readest/readest/pull/5704\n* feat(reader): resume Auto Scroll when reopening a book by @chrox in https://github.com/readest/readest/pull/5710\n* fix(reader): support page turner key combinations by @chrox in https://github.com/readest/readest/pull/5709\n* feat(reader): right-to-left page order for fixed-layout books by @chrox in https://github.com/readest/readest/pull/5712\n* fix(reader): avoid wide word gaps from authored text-wrap pretty, closes #5582 by @chrox in https://github.com/readest/readest/pull/5718\n* fix(reader): restore scrolled PDF highlights by @chrox in https://github.com/readest/readest/pull/5719\n* fix(sync): remove the mixed-fleet info toast, closes #5720 by @chrox in https://github.com/readest/readest/pull/5726\n* fix(sync): sync the reference page count and stop import wiping configs, closes #5716 by @chrox in https://github.com/readest/readest/pull/5727\n* fix(reader): highlight search results visible across chapter boundary by @WantenMN in https://github.com/readest/readest/pull/5725\n* fix(reader): drop the 500-result cap from in-book search by @chrox in https://github.com/readest/readest/pull/5728\n* fix(annotator): drop the selection when the instant dictionary opens, closes #5585 by @chrox in https://github.com/readest/readest/pull/5730\n* fix(reader): neutralize fixed backgrounds and drop negative margins by @chrox in https://github.com/readest/readest/pull/5729\n* fix(library): optimize bookshelf covers in background, closes #5632 by @chrox in https://github.com/readest/readest/pull/5731\n* fix(eink): make e-ink highlights and chips visible, closes #5667 by @chrox in https://github.com/readest/readest/pull/5735\n* feat(wordlens): add the en-vi gloss pack, sync incrementally by @chrox in https://github.com/readest/readest/pull/5737\n* feat(wordlens): add the en-hu gloss pack by @chrox in https://github.com/readest/readest/pull/5738\n* fix(wordlens): key the manifest diff on pack routing fields too by @chrox in https://github.com/readest/readest/pull/5739\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5740\n* feat(library): add hide-covers privacy option for the bookshelf by @WantenMN in https://github.com/readest/readest/pull/5733\n* feat(tts): queue chapter downloads with per-book persistence by @gfreitash in https://github.com/readest/readest/pull/5690\n* feat(library): show download progress overlay on book covers by @WantenMN in https://github.com/readest/readest/pull/5736\n* feat(annotator): support text selection tools in footnote popups by @chrox in https://github.com/readest/readest/pull/5744\n* feat(reader): pair local audiobooks with ebooks by @chrox in https://github.com/readest/readest/pull/5754\n* fix(tts): make sentence and paragraph pauses consistent by @chrox in https://github.com/readest/readest/pull/5753\n* fix(reader): keep chapter images openable after repeated footnote popups by @chrox in https://github.com/readest/readest/pull/5756\n* docs: add contributor code of conduct by @chrox in https://github.com/readest/readest/pull/5758\n* fix(opds): honor the Manage Sync Books toggle for automatic cloud uploads by @chrox in https://github.com/readest/readest/pull/5759\n* feat(opds): confirm auto-download toggles and allow catalog reordering by @chrox in https://github.com/readest/readest/pull/5760\n* feat(i18n): add Georgian translations by @chrox in https://github.com/readest/readest/pull/5763\n* fix(cbz): order split chapter folders base-first by @chrox in https://github.com/readest/readest/pull/5762\n* fix(opds): drop the webview Origin header on native requests by @NoaHimesaka1873 in https://github.com/readest/readest/pull/5765\n* feat(dictionaries): add bundled plugin and Yomitan support by @chrox in https://github.com/readest/readest/pull/5764\n* feat: package for nix by @dastarruer in https://github.com/readest/readest/pull/5605\n* fix(reader): translate iframe text without duplicating TTS by @Columpio in https://github.com/readest/readest/pull/5772\n* fix(tts): allow chapters sharing sentences with earlier packs to download by @gfreitash in https://github.com/readest/readest/pull/5768\n* fix(deps): resolve open Dependabot alerts by @chrox in https://github.com/readest/readest/pull/5778\n* fix(nix): update pnpmDeps hash and verify dep hashes on PRs by @chrox in https://github.com/readest/readest/pull/5779\n* fix(library): recover from a failed startup instead of rendering a blank window by @chrox in https://github.com/readest/readest/pull/5789\n* chore(deps): bump the github-actions group with 7 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5796\n* docs: use git input instead of github input by @dastarruer in https://github.com/readest/readest/pull/5791\n* feat: Audiobookshelf integration with audiobook streaming and podcasts by @chrox in https://github.com/readest/readest/pull/5801\n* fix(reader): extend pull-to-bookmark to fixed layout and yield to late selection by @chrox in https://github.com/readest/readest/pull/5802\n* feat(reader): expose data-eink on the book document for per-device custom CSS by @chrox in https://github.com/readest/readest/pull/5803\n* fix(android): keep the reader alive when a Bluetooth controller connects (#5799) by @chrox in https://github.com/readest/readest/pull/5804\n* fix(reader): render markdown in the note bubble popup, closes #5785 by @chrox in https://github.com/readest/readest/pull/5805\n* feat(reader): add inline note editing by @libbybar in https://github.com/readest/readest/pull/5780\n* feat(reader): expose book title and series as data attributes for custom UI CSS, closes #5776 by @chrox in https://github.com/readest/readest/pull/5806\n* feat(reader): show PDF page labels as reference pages, closes #5822 by @chrox in https://github.com/readest/readest/pull/5824\n* feat(rsvp): add exact WPM entry and 10 WPM nudge to the speed dropdown, closes #5820 by @chrox in https://github.com/readest/readest/pull/5825\n* fix(translate): follow Bing regional host and show why a translation failed by @chrox in https://github.com/readest/readest/pull/5826\n* feat(reader): join PDF line wraps into paragraphs when copying, closes #5814 by @chrox in https://github.com/readest/readest/pull/5828\n* fix(annotator): hide the range editor handles while a lookup popup is open, closes #5815 by @chrox in https://github.com/readest/readest/pull/5829\n* feat(reader): show the book cover full screen from the sidebar and book details, closes #5813 by @chrox in https://github.com/readest/readest/pull/5827\n* perf(sync): merge stat_pages pushes in one upsert_stat_pages RPC by @chrox in https://github.com/readest/readest/pull/5832\n* feat(reader): select text across PDF pages as one selection, closes #5809 by @chrox in https://github.com/readest/readest/pull/5831\n* fix(koplugin): pull reading stats in bounded pages by @chrox in https://github.com/readest/readest/pull/5833\n* feat(stats): tier stat_pages history into R2 segments behind a 7-day hot window by @chrox in https://github.com/readest/readest/pull/5835\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5840\n* fix(audiobookshelf): hide ABS books without a server row and backfill covers unauthenticated by @chrox in https://github.com/readest/readest/pull/5841\n* fix(stats): survive PostgREST's row cap when building archive segments by @chrox in https://github.com/readest/readest/pull/5844\n* chore(stats): enable the archive compaction cron by @chrox in https://github.com/readest/readest/pull/5845\n* fix(sync): send S3 object keys in SigV4 canonical form by @chrox in https://github.com/readest/readest/pull/5849\n* fix(nix): match the Android AVD ABI to the host architecture (#5732) by @chrox in https://github.com/readest/readest/pull/5850\n* fix(koplugin): stop auto sync from prompting for Wi-Fi on book open and wake by @chrox in https://github.com/readest/readest/pull/5848\n* fix(backup): export only live library books and reclaim orphaned book files by @chrox in https://github.com/readest/readest/pull/5851\n* fix(reader): keep the reading position across screen rotations by @chrox in https://github.com/readest/readest/pull/5855\n* fix(sync): sync highlight deletions from KOReader to Readest by @chrox in https://github.com/readest/readest/pull/5853\n* feat(reader): pair an Audiobookshelf audiobook and read along (#5807) by @chrox in https://github.com/readest/readest/pull/5856\n* feat(reader): let users pick the Hardcover book a file syncs to, closes #5846 by @chrox in https://github.com/readest/readest/pull/5857\n* feat(toc): wrap long headings onto multiple lines instead of truncating by @chrox in https://github.com/readest/readest/pull/5858\n* fix(bookorbit): list the open book under Unmatched KOReader Books for manual linking by @chrox in https://github.com/readest/readest/pull/5860\n* fix(wordlens): build kaikki packs from the raw wiktextract dump by @chrox in https://github.com/readest/readest/pull/5861\n* fix(reader): move a paired audiobook by audio and decode WebP covers (#5863) by @chrox in https://github.com/readest/readest/pull/5865\n* fix(sync): stop OPDS re-downloads from losing reading progress (#5859) by @chrox in https://github.com/readest/readest/pull/5866\n* fix(reader): resolve media that book scripts add after the section loads, closes #1812 by @chrox in https://github.com/readest/readest/pull/5868\n* fix(sync): shelve an imported book on other devices without opening it first by @chrox in https://github.com/readest/readest/pull/5869\n* feat(library): add From Web Browser import with an in-app browser (#5775) by @chrox in https://github.com/readest/readest/pull/5870\n* fix(reader): render the IDPF EPUB 3 samples correctly (#480) by @chrox in https://github.com/readest/readest/pull/5872\n* fix(windows): match the main window's scroll bar style in clip and browser windows by @chrox in https://github.com/readest/readest/pull/5873\n* fix(library): rubber-band the bookshelf at both edges and keep the reader from overscrolling by @jadhavgaurav in https://github.com/readest/readest/pull/5867\n* fix(android): stop the launch crash on covers that decode 1px tall by @chrox in https://github.com/readest/readest/pull/5874\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5875\n* feat(ui): migrate to daisyUI 5 and Tailwind CSS 4 by @chrox in https://github.com/readest/readest/pull/5884\n* fix(library): save the new data location when migrating an empty library by @jadhavgaurav in https://github.com/readest/readest/pull/5878\n* fix(sync): apply pulled file-sync progress to the live reader by @chrox in https://github.com/readest/readest/pull/5886\n* feat(reader): jump from a footnote popup to the location in the book by @chrox in https://github.com/readest/readest/pull/5889\n* feat(library): select chapters when importing web novels by @chrox in https://github.com/readest/readest/pull/5892\n* chore(deps): upgrade to TypeScript 7 by @chrox in https://github.com/readest/readest/pull/5893\n* fix(ui): size toasts to their message and fade dialogs out whole by @chrox in https://github.com/readest/readest/pull/5894\n* fix(library): refresh PDF metadata on re-import by @chrox in https://github.com/readest/readest/pull/5895\n* fix(reader): do not truncate footnote popups by @alexander-pecheny in https://github.com/readest/readest/pull/5887\n* fix(reader): make cross-page selection actually work by @alexander-pecheny in https://github.com/readest/readest/pull/5888\n* chore(deps): bump the github-actions group with 6 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5902\n* fix(android): migrate Google Play Billing to v9 by @chrox in https://github.com/readest/readest/pull/5896\n* fix: folder import of Markdown, widget opens, comic zoom, selection handle and TTS word highlight by @chrox in https://github.com/readest/readest/pull/5903\n* fix(ui): restore the daisyUI 4 loading dots animation by @chrox in https://github.com/readest/readest/pull/5906\n* fix(sync): converge multi-device file sync (#5900) by @jadhavgaurav in https://github.com/readest/readest/pull/5905\n* feat(tts): lyric-style sentence view in the Read Aloud player (#5755) by @chrox in https://github.com/readest/readest/pull/5908\n* fix(tts): queue a lyric reload requested during an in-flight fetch by @chrox in https://github.com/readest/readest/pull/5909\n* feat(shortcuts): add customizable keyboard and mouse bindings by @WhiteHades in https://github.com/readest/readest/pull/5907\n* fix(translate): Chinese targets, provider rate limits, and translator popup layout by @chrox in https://github.com/readest/readest/pull/5913\n* fix(android): avoid full PDF parsing during import by @chrox in https://github.com/readest/readest/pull/5914\n* feat(localsend): brand the LAN transfer feature as Nearby BookDrop by @chrox in https://github.com/readest/readest/pull/5915\n* fix(ui): paint modal boxes that sit outside an open daisyUI modal by @chrox in https://github.com/readest/readest/pull/5916\n* fix(mobi): keep AZW3 text and TOC intact when section loads overlap by @chrox in https://github.com/readest/readest/pull/5920\n* fix(sync): report third-party sync status in the reader menu (#5910) by @chrox in https://github.com/readest/readest/pull/5922\n* fix(sync): resolve book groups and metadata on their own clock (#5911, #5912) by @chrox in https://github.com/readest/readest/pull/5921\n* fix(ui): search cloud storage files on demand instead of while typing (#5923) by @chrox in https://github.com/readest/readest/pull/5925\n* fix(reader): stop the a11y skip link from padding RTL sections with blank pages (#5924) by @chrox in https://github.com/readest/readest/pull/5926\n* fix(ui): align the keyboard shortcuts header with its group titles by @chrox in https://github.com/readest/readest/pull/5927\n* feat(reader): Notebook as a linked writing workspace by @chrox in https://github.com/readest/readest/pull/5928\n* release: version 0.12.6 by @chrox in https://github.com/readest/readest/pull/5929\n\n## New Contributors\n* @sloaner made their first contribution in https://github.com/readest/readest/pull/5637\n* @gfreitash made their first contribution in https://github.com/readest/readest/pull/5684\n* @chrisbutler made their first contribution in https://github.com/readest/readest/pull/5704\n* @NoaHimesaka1873 made their first contribution in https://github.com/readest/readest/pull/5765\n* @libbybar made their first contribution in https://github.com/readest/readest/pull/5780\n* @jadhavgaurav made their first contribution in https://github.com/readest/readest/pull/5867\n\n**Full Changelog**: https://github.com/readest/readest/compare/v0.12.1...v0.12.6",
+    "downloadIds": [
+      "mtdh82tqblkzqx",
+      "mtdh82tqjay3c8",
+      "mtdh82tqg98vlp",
+      "mtdh82tqwj75zx",
+      "mtdh82tqqrep2o",
+      "mtdh82tqwtqyj7",
+      "mtdh82tqasfs0g",
+      "mtdh82tq14us96",
+      "mtdh82tqr224po",
+      "mtdh82tqawwata",
+      "mtdh82tqj3fb1b",
+      "mtdh82tqmgr58u",
+      "mtdh82tq46jugw",
+      "mtdh82tqe7k3qn",
+      "mtdh82tqo3t1nv",
+      "mtdh82tqyl4qov",
+      "mtdh82tqjoyp9z",
+      "mtdh82tqbcl62r",
+      "mtdh82tqn5yuxf",
+      "mtdh82tq7arrgf",
+      "mtdh82tqlr0fk8",
+      "mtdh82tq8v9ge5",
+      "mtdh82tqmafhzc",
+      "mtdh82tqpiykhh",
+      "mtdh82tqqmm5jw",
+      "mtdh82tq6bpf9t",
+      "mtdh82tqa0k47f",
+      "mtdh82tqdjswue",
+      "mtdh82tqqnulcz",
+      "mtdh82tqbsfbi7",
+      "mtdh82tq5ena9z",
+      "mtdh82tqjjhhi5"
+    ]
+  },
+  {
+    "id": "msn8ll6pd3q3sm",
+    "projectId": "mqe091nl2j14ej",
+    "version": "v0.12.1",
+    "publishedAt": "2026-08-08T17:03:56Z",
+    "changelog": "## Release Highlight\n* Text-to-Speech: Books that come with recorded narration now play their own audio in step with the text, and you can set the sleep timer to stop at the end of a chapter\n* Library: Added full text search across your books with fuzzy and nearby-word matching, importing web novels from a link, bulk downloading from the shelf, and page counts in book details\n* Annotations: Your notes and highlights now live in one hub, where you can export and import them as a file, copy a link back to any highlight, and write math formulas in your notes\n* Reading: You can now pull down to add a bookmark, tap the page label to jump to any page, tap the footer to bring up the progress bar, and turn pages with an Apple Pencil double tap or squeeze\n* Reading: Fixed layout books can now scroll horizontally, image descriptions show in the image viewer, search results group by chapter, and the mouse cursor gets out of the way while you read\n* Sync: Added iCloud sync on iPhone, iPad and Mac, plus a BookOrbit integration that keeps your annotations, bookmarks, stats and reading status in step\n* Translation: Translated text now keeps its bold, italic and other inline formatting, and the Azure and Yandex translators work again\n* Styling: Added Ambient Mode on Android, a refreshed theme and background picker with separate looks for your library and reader, and cleaner popups throughout\n* PDF: Sharper text on desktop and a readable footer in scrolled mode\n* More: Markdown books now pick up their title and author automatically and show every heading in the contents, plus fixes for some crashes\n\n## What's Changed\n* fix(reader): resolve high-priority Sentry crashes by @chrox in https://github.com/readest/readest/pull/5231\n* fix(android): drop the Sentry NDK integration that destabilizes the WebView (#5227) by @chrox in https://github.com/readest/readest/pull/5234\n* fix(android): withdraw Android Auto opt-in to pass Play review by @chrox in https://github.com/readest/readest/pull/5235\n* Contain updater and native auth rejections by @chrox in https://github.com/readest/readest/pull/5237\n* Fix high-priority reader runtime errors by @chrox in https://github.com/readest/readest/pull/5236\n* refactor: remove the auto upload books option in the main menu in favor of the settings in Readest manage sync settings by @chrox in https://github.com/readest/readest/pull/5243\n* feat: style checked toggle by @dastarruer in https://github.com/readest/readest/pull/5242\n* fix: set `GDK_BACKEND` to `x11` to fix rendering issues by @dastarruer in https://github.com/readest/readest/pull/5248\n* feat: add setting to enable skeuomorphic book covers by @dastarruer in https://github.com/readest/readest/pull/5245\n* chore: migrate away from numtide devshell by @dastarruer in https://github.com/readest/readest/pull/5131\n* chore(deps): bump the github-actions group with 5 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5276\n* docs: fix typo in README by @dastarruer in https://github.com/readest/readest/pull/5298\n* fix(windows): enforce LF line endings and normalize test path separators by @LukashevychAndrii in https://github.com/readest/readest/pull/5302\n* feat(theme): unify theme selector and bg texture selector styling by @dastarruer in https://github.com/readest/readest/pull/5305\n* fix(reader): invalidate stale nav cache for encoded TOC hrefs (#5308) by @chrox in https://github.com/readest/readest/pull/5311\n* fix(rss): sync feed subscriptions across devices (#5307) by @chrox in https://github.com/readest/readest/pull/5314\n* feat(settings): rename \"Column Gap\" to \"Additional Margin\" by @chrox in https://github.com/readest/readest/pull/5315\n* fix(library): disable skeuomorphic book covers by default by @chrox in https://github.com/readest/readest/pull/5316\n* feat(reader): add collapsible chapter sections to search results by @WantenMN in https://github.com/readest/readest/pull/5282\n* Load OPDS catalogs when opening the Integrations panel by @chloeroform in https://github.com/readest/readest/pull/5283\n* perf(reader): improve Slide/Curl gesture responsiveness by @chihumyum in https://github.com/readest/readest/pull/5291\n* fix(opds): keep same-host links on https when the feed is https (#5300) by @chrox in https://github.com/readest/readest/pull/5324\n* fix(calibre): verify the cloud blob exists before a row-only push by @chrox in https://github.com/readest/readest/pull/5325\n* feat(calibre): Check Readest status action, with faster cloud lookups by @chrox in https://github.com/readest/readest/pull/5332\n* fix(macos): restore close-to-hide behavior on Tahoe by @liyafly in https://github.com/readest/readest/pull/5333\n* fix(reader): keep system brightness on after swipe by @alexander-pecheny in https://github.com/readest/readest/pull/5292\n* feat: calculate TTS gap based on rate by @dastarruer in https://github.com/readest/readest/pull/5326\n* Show import options when clicking the bookshelf add button by @bcrave in https://github.com/readest/readest/pull/5247\n* chore(deps): bump dependencies for open Dependabot advisories by @chrox in https://github.com/readest/readest/pull/5335\n* fix(auth): move ProviderLogin out of the auth page module by @chrox in https://github.com/readest/readest/pull/5336\n* fix(library): stop re-importing duplicate files from watched folders by @chrox in https://github.com/readest/readest/pull/5337\n* fix(reader): align paragraph mode chrome with the TTS player (#5275) by @chrox in https://github.com/readest/readest/pull/5338\n* feat(markdown): parse YAML frontmatter into book metadata by @chrox in https://github.com/readest/readest/pull/5344\n* fix(reader): keep book fonts when proofread rules change (#5277) by @chrox in https://github.com/readest/readest/pull/5345\n* fix(epub): fall back to cover-named zip entries by @chrox in https://github.com/readest/readest/pull/5339\n* fix(metadata): make \"Change cover image\" work on iOS by @chrox in https://github.com/readest/readest/pull/5346\n* fix(reader): keep the PDF footer readable in scrolled mode (#5342) by @chrox in https://github.com/readest/readest/pull/5347\n* fix(pdf): keep desktop PDF text sharp (#5251) by @chrox in https://github.com/readest/readest/pull/5348\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5358\n* fix(translate): restore Yandex Translate provider by @Columpio in https://github.com/readest/readest/pull/5256\n* feat(markdown): support full heading depth in the TOC (#5357) by @chrox in https://github.com/readest/readest/pull/5363\n* fix(reader): report image zoom against the image resolution, closes #5362 by @chrox in https://github.com/readest/readest/pull/5365\n* fix(sync): pull the books delta in bounded pages for large libraries by @chrox in https://github.com/readest/readest/pull/5364\n* fix: preserve U+200F/U+200E BiDi marks in Persian/Arabic ebooks (#5216) by @shahram7 in https://github.com/readest/readest/pull/5361\n* feat(tts): add End of Chapter option to sleep timer by @nurumubu in https://github.com/readest/readest/pull/5355\n* fix: disable hardcoded debug flag in AI logger by @fix2015 in https://github.com/readest/readest/pull/5370\n* fix(translate): restore Yandex auto-detection and translated TTS by @Columpio in https://github.com/readest/readest/pull/5374\n* fix(sync): stop a local-only delete from wiping the Drive copy (#5265) by @chrox in https://github.com/readest/readest/pull/5376\n* fix(android): keep All Files Access on the Play build (#5372) (#2862) by @chrox in https://github.com/readest/readest/pull/5378\n* feat(clip): capture login-walled articles with an in-app sign-in by @chrox in https://github.com/readest/readest/pull/5377\n* fix(ios): unbreak the share extension build after the clip capture change by @chrox in https://github.com/readest/readest/pull/5379\n* fix(window): cover the taskbar when entering fullscreen while maximized on Windows by @chrox in https://github.com/readest/readest/pull/5380\n* fix(discord): keep the rich presence cover URL stable (#5352) by @chrox in https://github.com/readest/readest/pull/5382\n* feat(library): import web novels from a URL (#5294) by @chrox in https://github.com/readest/readest/pull/5381\n* fix(css): keep image invert effective in dark mode with color override by @chrox in https://github.com/readest/readest/pull/5383\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5384\n* chore(deps): bump the github-actions group with 3 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5396\n* feat(reader): add font size setting and honor custom fonts in paragraph mode by @chrox in https://github.com/readest/readest/pull/5403\n* feat(reader): auto-hide the mouse cursor while reading (#5178) by @chrox in https://github.com/readest/readest/pull/5404\n* fix(ios): declare NSPhotoLibraryAddUsageDescription so saving images works (#5397) by @chrox in https://github.com/readest/readest/pull/5405\n* fix(layout): keep dropdown menus within viewport by @ChuwuYo in https://github.com/readest/readest/pull/5392\n* fix(library): do not dedupe distinct PDFs with identical metadata by @chrox in https://github.com/readest/readest/pull/5412\n* fix(reader): exclude trailing whitespace from double-click selection by @ChuwuYo in https://github.com/readest/readest/pull/5413\n* feat(theme): add Ambient Mode on Android by @Jesusm1229 in https://github.com/readest/readest/pull/5394\n* fix(ios): declare txt and md in fileAssociations so Files offers Readest again by @chrox in https://github.com/readest/readest/pull/5415\n* fix(tts): read TTS section documents through the display transform pipeline (#5406) by @chrox in https://github.com/readest/readest/pull/5416\n* fix(tts): cut Edge trailing silence on iOS playout so sentence pauses are honored (#5414) by @chrox in https://github.com/readest/readest/pull/5417\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5418\n* feat(library): add scoped full text search with fuzzy and nearby modes by @WhiteHades in https://github.com/readest/readest/pull/5389\n* fix(proofread): match Unicode punctuation next to letters by @ChuwuYo in https://github.com/readest/readest/pull/5421\n* feat(dictionaries): add Babylon BGL dictionary format by @chrox in https://github.com/readest/readest/pull/5428\n* fix(reader): normalize body text size in reflowable books by @ChuwuYo in https://github.com/readest/readest/pull/5422\n* fix(reader): suppress the Android system selection menu natively (#5427) by @chrox in https://github.com/readest/readest/pull/5430\n* fix(reader): eink popup pointer triangle rendered solid black above selections by @chrox in https://github.com/readest/readest/pull/5431\n* fix(reader): let long press reach the first line on mobile (#5429) by @chrox in https://github.com/readest/readest/pull/5432\n* fix(ci): pin the AppImage tauri-cli fork to a known-good rev by @chrox in https://github.com/readest/readest/pull/5433\n* fix(search): keep search options on one line at any text scale by @chrox in https://github.com/readest/readest/pull/5434\n* feat(reader): include book cover in annotation exports and Readwise sync (#5424) by @chrox in https://github.com/readest/readest/pull/5435\n* fix(reader): give the toolbar controls a 44px touch target (#5401) by @chrox in https://github.com/readest/readest/pull/5437\n* fix(library): keep subfolder groups for auto-imported books (#5423) by @chrox in https://github.com/readest/readest/pull/5436\n* fix(library): release parsed book documents after import, closes #5387 by @chrox in https://github.com/readest/readest/pull/5439\n* fix(sync): merge book metadata on its own clock so page turns cannot clobber edits by @chrox in https://github.com/readest/readest/pull/5442\n* feat(annotations): export and import annotations as JSON, closes #5400 by @chrox in https://github.com/readest/readest/pull/5440\n* fix(web): make CORS preflight responses cacheable for authenticated requests by @chrox in https://github.com/readest/readest/pull/5444\n* feat(settings): add library/reader scope switcher to background image picker by @chrox in https://github.com/readest/readest/pull/5443\n* feat(library): add bulk Download to the select-mode action bar (#5244) by @chrox in https://github.com/readest/readest/pull/5445\n* feat(tts): fine-tune the mini player time info and transport (#5310) by @chrox in https://github.com/readest/readest/pull/5446\n* fix(reader): lift the header into the notch on negative top margins by @chrox in https://github.com/readest/readest/pull/5447\n* feat(popup): restyle popups by @dastarruer in https://github.com/readest/readest/pull/5351\n* feat(reader): centralize notes and highlights in the annotations hub, closes #5398, #3870 by @chrox in https://github.com/readest/readest/pull/5448\n* feat(stats): count TTS listening as reading time by @chrox in https://github.com/readest/readest/pull/5450\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5449\n* fix(popup): center the marker glyph and compact the highlight style buttons by @chrox in https://github.com/readest/readest/pull/5451\n* fix(android): stabilize the nightly e2e lane and the top-inset touch overlays by @chrox in https://github.com/readest/readest/pull/5453\n* fix: install playwright browsers in nix flake by @dastarruer in https://github.com/readest/readest/pull/5454\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5458\n* feat(about): copy the version label to the clipboard on click by @chrox in https://github.com/readest/readest/pull/5461\n* fix(epub): parse OPF items and meta written with explicit closing tags by @chrox in https://github.com/readest/readest/pull/5463\n* feat(annotator): add an opt-in Copy Link tool to the selection toolbar by @chrox in https://github.com/readest/readest/pull/5464\n* feat(reader): tap the footer to show and dismiss the progress bar by @chrox in https://github.com/readest/readest/pull/5466\n* fix(settings): drop the \"Show\" prefix from the footer widget labels by @chrox in https://github.com/readest/readest/pull/5469\n* fix(library): render the book context menu in-app on Linux desktop by @chrox in https://github.com/readest/readest/pull/5467\n* fix(sync): gate dictionary preferences on the Dictionaries toggle by @chrox in https://github.com/readest/readest/pull/5470\n* fix(opds): use the cover advertised by the feed entry by @chrox in https://github.com/readest/readest/pull/5471\n* feat(reader): show the image description in the image viewer by @chrox in https://github.com/readest/readest/pull/5472\n* feat(library): give the \"Then by\" sort its own order, closes #5119 by @chrox in https://github.com/readest/readest/pull/5474\n* fix(linux): explain the missing file picker in SteamOS Gaming Mode by @chrox in https://github.com/readest/readest/pull/5475\n* fix(opds): apply the metadata advertised by the feed entry by @chrox in https://github.com/readest/readest/pull/5477\n* fix(reader): stop the header hover strip from covering the page text by @chrox in https://github.com/readest/readest/pull/5478\n* fix(reader): keep the aspect ratio of duokan fullscreen covers by @chrox in https://github.com/readest/readest/pull/5473\n* fix(sync): handle OneDrive OAuth callbacks by @ChuwuYo in https://github.com/readest/readest/pull/5479\n* feat(tts): play a book's own recorded narration (EPUB 3 Media Overlays) by @cubicruler in https://github.com/readest/readest/pull/5480\n* fix(android): correct the package name in the native-tts unit test by @chrox in https://github.com/readest/readest/pull/5484\n* feat(reader): horizontal scrolling mode for fixed layout books by @chrox in https://github.com/readest/readest/pull/5485\n* feat(bookorbit): add BookOrbit integration with annotations, bookmarks, stats, and status sync by @chrox in https://github.com/readest/readest/pull/5487\n* fix(library): select books in the recently read shelf and pull it with the grid by @chrox in https://github.com/readest/readest/pull/5486\n* fix(library): make search history chips translucent like the search input by @chrox in https://github.com/readest/readest/pull/5488\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5489\n* fix(reader): correct reading ruler transitions and line bounds by @ChuwuYo in https://github.com/readest/readest/pull/5490\n* feat(reader): support adding bookmarks with a pull-down gesture by @chrox in https://github.com/readest/readest/pull/5493\n* fix(opds): invalidate cached covers when the entry's updated value changes by @chrox in https://github.com/readest/readest/pull/5495\n* fix(db): close only the target connection when closing a native database by @chrox in https://github.com/readest/readest/pull/5497\n* fix(build): strip dangling sourceMappingURL comments from Tauri builds by @chrox in https://github.com/readest/readest/pull/5498\n* fix(reader): style annotation toolbar customizer and flatten popup chrome by @dastarruer in https://github.com/readest/readest/pull/5496\n* fix(opds): substitute percent-encoded {searchTerms} in OpenSearch templates (#5500) by @chrox in https://github.com/readest/readest/pull/5504\n* fix(reader): render fixed layout documents edge to edge in scrolled mode by @chrox in https://github.com/readest/readest/pull/5503\n* fix(auth): make the password sign-in form work with Android password managers by @chrox in https://github.com/readest/readest/pull/5505\n* fix(koplugin): keep book metadata hash consistent with Readest by @chrox in https://github.com/readest/readest/pull/5508\n* fix(koplugin): guard nil response on login/OTP failure by @jemyzhang in https://github.com/readest/readest/pull/5507\n* feat(reader): support Apple Pencil double tap and squeeze as page turners by @chrox in https://github.com/readest/readest/pull/5511\n* feat(send): clip locally opened html and xhtml pages with the browser extension by @chrox in https://github.com/readest/readest/pull/5512\n* chore(deps): bump transitive dependencies for security advisories by @chrox in https://github.com/readest/readest/pull/5518\n* fix(library): stop watched-folder scans from blocking the main thread by @chrox in https://github.com/readest/readest/pull/5517\n* fix(reader): keep the reading ruler anchored to its text across repagination by @chrox in https://github.com/readest/readest/pull/5519\n* test(reader): deflake DictionarySheet expand/collapse toggle test by @chrox in https://github.com/readest/readest/pull/5521\n* feat(library): show the page count in book details (#5516) by @chrox in https://github.com/readest/readest/pull/5523\n* feat(reader): jump to an entered page number from the progress label by @chrox in https://github.com/readest/readest/pull/5524\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5525\n* fix(annotator): return to the selection toolbar after closing a lookup popup (#5213) by @ChuwuYo in https://github.com/readest/readest/pull/5526\n* fix(kosync): stop re-prompting resolved sync conflicts on window re-activation (#5527) by @chrox in https://github.com/readest/readest/pull/5528\n* fix(annotator): fall back to the selection toolbar when the dictionary quick action gets a multi-word selection by @chrox in https://github.com/readest/readest/pull/5529\n* fix(android): deliver file picker results via a replayable plugin event by @chrox in https://github.com/readest/readest/pull/5531\n* chore(deps): bump the github-actions group with 5 updates by @dependabot[bot] in https://github.com/readest/readest/pull/5530\n* feat(sync): support iCloud as a cloud sync provider on iOS and macOS by @chrox in https://github.com/readest/readest/pull/5532\n* fix(reader): discard booknotes without a CFI to prevent an app crash by @chrox in https://github.com/readest/readest/pull/5533\n* fix(tts): settle Edge TTS synthesis when the Tauri WebSocket dies before turn.end by @chrox in https://github.com/readest/readest/pull/5534\n* fix(ios): restore Open With file associations by @chrox in https://github.com/readest/readest/pull/5535\n* feat(macos): enable iCloud sync in direct-distribution builds by @chrox in https://github.com/readest/readest/pull/5537\n* fix(window): avoid unavailable title-bar APIs on mobile by @chrox in https://github.com/readest/readest/pull/5536\n* fix(annotator): re-anchor the note bubble when a highlight is resized (#5538) by @chrox in https://github.com/readest/readest/pull/5541\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5543\n* feat(user): add a Danger Zone with Delete All Books by @chrox in https://github.com/readest/readest/pull/5542\n* fix(iap): consume Google Play one-time purchases so storage add-ons can be repurchased by @chrox in https://github.com/readest/readest/pull/5545\n* feat(tts): speak Japanese ruby readings instead of the base kanji by @chrox in https://github.com/readest/readest/pull/5546\n* feat(a11y): name the open book in the window title by @chrox in https://github.com/readest/readest/pull/5547\n* fix(rsvp): respect safe area insets in landscape by @chrox in https://github.com/readest/readest/pull/5548\n* fix(layout): keep code block indentation when overriding book layout by @chrox in https://github.com/readest/readest/pull/5549\n* fix(docker): apply db migrations on first boot and let the font CDN be overridden (#5550) by @chrox in https://github.com/readest/readest/pull/5551\n* fix(reader): scrolled-mode toggle fallout, proofread and footer chrome by @chrox in https://github.com/readest/readest/pull/5552\n* fix(translate): restore Azure Translator, keep paragraph layout, preserve inline formatting by @chrox in https://github.com/readest/readest/pull/5555\n* fix(reader): keep the cursor visible while text is selected by @chrox in https://github.com/readest/readest/pull/5557\n* feat(translate): preserve inline formatting with Google too by @chrox in https://github.com/readest/readest/pull/5556\n* fix(annotator): draw the highlight color check in the content color by @chrox in https://github.com/readest/readest/pull/5564\n* fix(tts): keep the WebView alive while paused so Bluetooth Play resumes (#5561) by @chrox in https://github.com/readest/readest/pull/5567\n* chore(store): rebuild store listings and manage them from fastlane by @chrox in https://github.com/readest/readest/pull/5573\n* chore(store): replace Play listing images instead of appending by @chrox in https://github.com/readest/readest/pull/5574\n* feat(reader): render math in annotation notes by @PolybiusPro in https://github.com/readest/readest/pull/5571\n* feat(reader): summarize annotation counts in the sidebar toolbar by @chrox in https://github.com/readest/readest/pull/5576\n* Add support for Custom HTTP Headers in Kosync/BookOrbit integrations  by @heckler1 in https://github.com/readest/readest/pull/5570\n* docs: update screenshots, closes #5368 by @chrox in https://github.com/readest/readest/pull/5577\n* fix(tts): play Media Overlay narration via native AVPlayer on iOS by @Juansero29 in https://github.com/readest/readest/pull/5562\n* fix: highlight swatch colors, window set-title ACL, and debug-build Sentry DSN by @chrox in https://github.com/readest/readest/pull/5578\n* chore: update agent memories by @chrox in https://github.com/readest/readest/pull/5579\n* fix: fix occasional stuck when dismissing bookshelf menu by @chrox in https://github.com/readest/readest/pull/5580\n* release: version 0.12.1 by @chrox in https://github.com/readest/readest/pull/5581\n\n## New Contributors\n* @LukashevychAndrii made their first contribution in https://github.com/readest/readest/pull/5302\n* @liyafly made their first contribution in https://github.com/readest/readest/pull/5333\n* @alexander-pecheny made their first contribution in https://github.com/readest/readest/pull/5292\n* @bcrave made their first contribution in https://github.com/readest/readest/pull/5247\n* @shahram7 made their first contribution in https://github.com/readest/readest/pull/5361\n* @nurumubu made their first contribution in https://github.com/readest/readest/pull/5355\n* @fix2015 made their first contribution in https://github.com/readest/readest/pull/5370\n* @cubicruler made their first contribution in https://github.com/readest/readest/pull/5480\n* @jemyzhang made their first contribution in https://github.com/readest/readest/pull/5507\n* @PolybiusPro made their first contribution in https://github.com/readest/readest/pull/5571\n* @heckler1 made their first contribution in https://github.com/readest/readest/pull/5570\n* @Juansero29 made their first contribution in https://github.com/readest/readest/pull/5562\n\n**Full Changelog**: https://github.com/readest/readest/compare/v0.11.20...v0.12.1",
+    "downloadIds": [
+      "msn8ll6p62pr1v",
+      "msn8ll6po8uetz",
+      "msn8ll6p1pdp8a",
+      "msn8ll6p2ejuni",
+      "msn8ll6pbvdar6",
+      "msn8ll6pgmwkh4",
+      "msn8ll6pktutmm",
+      "msn8ll6plecej3",
+      "msn8ll6q78dn93",
+      "msn8ll6q3p954a",
+      "msn8ll6qcuahfl",
+      "msn8ll6qwfhxhu",
+      "msn8ll6qt2ftp8",
+      "msn8ll6qtc4zdq",
+      "msn8ll6q2tghpm",
+      "msn8ll6q4an2m2",
+      "msn8ll6qbl6nvp",
+      "msn8ll6q02bsgm",
+      "msn8ll6qyvisrj",
+      "msn8ll6q0k23il",
+      "msn8ll6qn419hf",
+      "msn8ll6qpunerq",
+      "msn8ll6q6amcwo",
+      "msn8ll6qhtmo2f",
+      "msn8ll6qw38qzs",
+      "msn8ll6qtwgwd7",
+      "msn8ll6qtms5x7",
+      "msn8ll6qlwfhe6",
+      "msn8ll6qlmhxwz",
+      "msn8ll6quw6629",
+      "msn8ll6qhopt5n",
+      "msn8ll6qd13vwk"
     ]
   },
   {

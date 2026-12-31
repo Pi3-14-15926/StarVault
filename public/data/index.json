@@ -7,12 +7,12 @@
     "description": "阅读Archive继承自 Lyc 维护的 Legado 分支，增强界面、AI、EPUB、漫画、视频和主题能力。",
     "logo": "https://raw.githubusercontent.com/Rimchars/legado/main/docs/archive_icon.svg",
     "featured": false,
-    "latestVersionId": "mryz6aheb56jqn",
-    "latestUpdateTime": "2026-07-24T07:45:32Z",
+    "latestVersionId": "mu5q47or3co9w0",
+    "latestUpdateTime": "2026-09-16T19:22:45Z",
     "githubRepo": "Rimchars/legado",
     "githubUrl": "https://github.com/Rimchars/legado",
-    "stars": 405,
-    "forks": 18
+    "stars": 544,
+    "forks": 33
   },
   {
     "id": "mqdordihsc5rxn",
@@ -26,8 +26,8 @@
     "latestUpdateTime": "2026-06-07T15:49:08Z",
     "githubRepo": "anxcye/anx-reader",
     "githubUrl": "https://github.com/anxcye/anx-reader",
-    "stars": 8543,
-    "forks": 587
+    "stars": 8875,
+    "forks": 629
   },
   {
     "id": "mpwowqbvn123ig",
@@ -37,12 +37,12 @@
     "description": "开源阅读修改版，添加基于cron的定时任务支持。",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/阅读-T.webp",
     "featured": false,
-    "latestVersionId": "mruoxa6hkr8zex",
-    "latestUpdateTime": "2026-07-21T13:00:23Z",
+    "latestVersionId": "msynd8kmau3ywt",
+    "latestUpdateTime": "2026-08-18T04:36:13Z",
     "githubRepo": "skybbk1001/legadoT",
     "githubUrl": "https://github.com/skybbk1001/legadoT",
-    "stars": 95,
-    "forks": 14
+    "stars": 130,
+    "forks": 23
   },
   {
     "id": "mpwouieuddbq2d",
@@ -52,12 +52,12 @@
     "description": "使用 Material Design 3 全新设计的阅读 3.0",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/阅读-MD3.webp",
     "featured": false,
-    "latestVersionId": "ms1tgqoxfuvxkd",
-    "latestUpdateTime": "2026-07-25T20:30:07Z",
+    "latestVersionId": "mubjdi96xn6zkj",
+    "latestUpdateTime": "2026-09-20T20:41:28Z",
     "githubRepo": "HapeLee/legado-with-MD3",
     "githubUrl": "https://github.com/HapeLee/legado-with-MD3",
-    "stars": 5295,
-    "forks": 592
+    "stars": 6195,
+    "forks": 694
   },
   {
     "id": "mpwp1hvpsn5ffl",
@@ -71,8 +71,8 @@
     "latestUpdateTime": "2026-06-17T15:43:18Z",
     "githubRepo": "youfengknight/Legado_Max",
     "githubUrl": "https://github.com/youfengknight/Legado_Max",
-    "stars": 268,
-    "forks": 30
+    "stars": 278,
+    "forks": 34
   },
   {
     "id": "mq1yoxoecx1loi",
@@ -101,7 +101,7 @@
     "latestUpdateTime": "2026-05-28T16:44:14Z",
     "githubRepo": "LegadoTeam/Legado-Tauri-Release",
     "githubUrl": "https://github.com/LegadoTeam/Legado-Tauri-Release",
-    "stars": 184,
+    "stars": 181,
     "forks": 15
   },
   {
@@ -116,8 +116,8 @@
     "latestUpdateTime": "2026-07-15T15:09:08Z",
     "githubRepo": "Luoyacheng/legado",
     "githubUrl": "https://github.com/Luoyacheng/legado",
-    "stars": 2177,
-    "forks": 483
+    "stars": 2717,
+    "forks": 636
   },
   {
     "id": "mqe091nl2j14ej",
@@ -127,12 +127,12 @@
     "description": "Readest是一款现代、功能丰富的电子书阅读器,专为狂热读者设计,提供无缝的跨平台访问、强大的工具和直观的界面,提升您的阅读体验。",
     "logo": "https://avatars.githubusercontent.com/u/190965649?v=4",
     "featured": false,
-    "latestVersionId": "mrtagps6k3t4xd",
-    "latestUpdateTime": "2026-07-19T20:11:12Z",
+    "latestVersionId": "mtsunq9s4piu1d",
+    "latestUpdateTime": "2026-09-07T19:43:08Z",
     "githubRepo": "readest/readest",
     "githubUrl": "https://github.com/readest/readest",
-    "stars": 22781,
-    "forks": 1401
+    "stars": 24507,
+    "forks": 1603
   },
   {
     "id": "mpwreu1xdmxt5v",
@@ -142,12 +142,12 @@
     "description": "一个基于 Electron 的音乐软件",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/LX-Music-桌面版.webp",
     "featured": true,
-    "latestVersionId": "mpwreeavwjr9sc",
-    "latestUpdateTime": "2026-05-01T05:35:34Z",
+    "latestVersionId": "mu8j4k5gcswg6z",
+    "latestUpdateTime": "2026-09-19T02:23:52Z",
     "githubRepo": "lyswhut/lx-music-desktop",
     "githubUrl": "https://github.com/lyswhut/lx-music-desktop",
-    "stars": 52347,
-    "forks": 6924
+    "stars": 53818,
+    "forks": 7023
   },
   {
     "id": "mqdz0w9jb6a6mx",
@@ -157,13 +157,13 @@
     "description": "一个基于 React native 开发的音乐软件",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/lx-music-mobile.webp",
     "featured": false,
-    "latestVersionId": "mqdz0wa7fzztrb",
-    "latestUpdateTime": "2026-05-01T09:36:09Z",
+    "latestVersionId": "mu8j4kj0nuodw2",
+    "latestUpdateTime": "2026-09-19T02:04:49Z",
     "githubRepo": "lyswhut/lx-music-mobile",
     "githubUrl": "https://github.com/lyswhut/lx-music-mobile",
     "website": "LX Music 移动版",
-    "stars": 17578,
-    "forks": 2018
+    "stars": 18372,
+    "forks": 2112
   },
   {
     "id": "mqdz4vlw18enkx",
@@ -173,12 +173,12 @@
     "description": "插件化、定制化、无广告的免费音乐播放器",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/MusicFree-移动版.webp",
     "featured": false,
-    "latestVersionId": "mqdz4vmh2bz4go",
-    "latestUpdateTime": "2026-01-06T14:15:47Z",
+    "latestVersionId": "mtzz1wv8ix8x3a",
+    "latestUpdateTime": "2026-09-13T14:28:51Z",
     "githubRepo": "maotoumao/MusicFree",
     "githubUrl": "https://github.com/maotoumao/MusicFree",
-    "stars": 25717,
-    "forks": 1819
+    "stars": 27029,
+    "forks": 1936
   },
   {
     "id": "mqdz5tn7va86j4",
@@ -192,8 +192,8 @@
     "latestUpdateTime": "2026-03-23T09:15:42Z",
     "githubRepo": "maotoumao/MusicFreeDesktop",
     "githubUrl": "https://github.com/maotoumao/MusicFreeDesktop",
-    "stars": 8614,
-    "forks": 841
+    "stars": 8881,
+    "forks": 857
   },
   {
     "id": "mqdzbe8bbd2xu8",
@@ -203,12 +203,12 @@
     "description": "青听音乐-一款免费无广告的本地音乐播放器。",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/QingMusic-青听音乐.webp",
     "featured": false,
-    "latestVersionId": "mr0q5bu8bvsfya",
-    "latestUpdateTime": "2026-06-30T06:24:55Z",
+    "latestVersionId": "mu2v8vklg5zqw6",
+    "latestUpdateTime": "2026-09-15T10:56:25Z",
     "githubRepo": "kejichangqing/QingMusic",
     "githubUrl": "https://github.com/kejichangqing/QingMusic",
-    "stars": 1358,
-    "forks": 68
+    "stars": 1620,
+    "forks": 75
   },
   {
     "id": "mqdzae23et9isy",
@@ -218,12 +218,12 @@
     "description": "椒盐播放器，深受数十万用户信赖和选择的本地音乐播放器",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/SaltPlayer-椒盐音乐.webp",
     "featured": false,
-    "latestVersionId": "mr7tmpaav4d6tu",
-    "latestUpdateTime": "2026-07-05T07:31:34Z",
+    "latestVersionId": "mtpxic3k5rr7hc",
+    "latestUpdateTime": "2026-09-06T12:59:47Z",
     "githubRepo": "Moriafly/SaltPlayerSource",
     "githubUrl": "https://github.com/Moriafly/SaltPlayerSource",
-    "stars": 7103,
-    "forks": 208
+    "stars": 7377,
+    "forks": 217
   },
   {
     "id": "mqa2ifsduzlphs",
@@ -233,12 +233,12 @@
     "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/AniCh.webp",
     "featured": false,
-    "latestVersionId": "mrjbdwigjjrukf",
-    "latestUpdateTime": "2026-07-13T04:35:19Z",
+    "latestVersionId": "mu4afctjcc481w",
+    "latestUpdateTime": "2026-09-15T22:35:34Z",
     "githubRepo": "Sle2p/AniCh",
     "githubUrl": "https://github.com/Sle2p/AniCh",
-    "stars": 5607,
-    "forks": 123
+    "stars": 6442,
+    "forks": 132
   },
   {
     "id": "mpzjkpvzeuh3zl",
@@ -248,12 +248,12 @@
     "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/Kazumi.webp",
     "featured": false,
-    "latestVersionId": "mrxkg8ubh8ax3r",
-    "latestUpdateTime": "2026-07-23T05:09:55Z",
+    "latestVersionId": "mu2v8wqpujlyna",
+    "latestUpdateTime": "2026-09-15T14:24:43Z",
     "githubRepo": "Predidit/Kazumi",
     "githubUrl": "https://github.com/Predidit/Kazumi",
-    "stars": 28111,
-    "forks": 823
+    "stars": 30137,
+    "forks": 899
   },
   {
     "id": "mpzjjzg2ylm14p",
@@ -263,12 +263,12 @@
     "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
     "logo": "https://avatars.githubusercontent.com/u/166622089?v=4",
     "featured": true,
-    "latestVersionId": "mryz6ivd5yq1xw",
-    "latestUpdateTime": "2026-07-24T11:22:44Z",
+    "latestVersionId": "mu5q4ezuydsmbe",
+    "latestUpdateTime": "2026-09-17T09:39:06Z",
     "githubRepo": "open-ani/animeko",
     "githubUrl": "https://github.com/open-ani/animeko",
-    "stars": 19067,
-    "forks": 522
+    "stars": 20207,
+    "forks": 574
   },
   {
     "id": "mqf2wp9ruusxo6",
@@ -306,8 +306,8 @@
     "latestUpdateTime": "2026-03-11T18:03:11Z",
     "githubRepo": "BeyondDimension/SteamTools",
     "githubUrl": "https://github.com/BeyondDimension/SteamTools",
-    "stars": 26288,
-    "forks": 1669
+    "stars": 26916,
+    "forks": 1715
   },
   {
     "id": "mqf8eoolhym84x",
@@ -317,12 +317,12 @@
     "description": "轻松下载和管理单机游戏作弊工具，方便使用",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/GameCheatsManager-游戏辅助管理.webp",
     "featured": false,
-    "latestVersionId": "mqf8eoqlmqnjeq",
-    "latestUpdateTime": "2026-03-16T03:25:44Z",
+    "latestVersionId": "mu9yqhqg6wn1je",
+    "latestUpdateTime": "2026-09-19T18:22:43Z",
     "githubRepo": "dyang886/Game-Cheats-Manager",
     "githubUrl": "https://github.com/dyang886/Game-Cheats-Manager",
-    "stars": 13590,
-    "forks": 468
+    "stars": 14780,
+    "forks": 505
   },
   {
     "id": "mqf8l4hpnnnf0w",
@@ -332,11 +332,11 @@
     "description": "在 Android 平台上使用 Steam、Epic、GOG 和 Amazon 集成的原生 PC 游戏。",
     "logo": "https://raw.githubusercontent.com/Pi3-14-15926/SoftwareHub/image/public/icons/GameNative-游戏模拟器.webp",
     "featured": false,
-    "latestVersionId": "ms1tgyijwo7fy2",
-    "latestUpdateTime": "2026-07-26T00:16:49Z",
+    "latestVersionId": "mtzz20ocj9z59s",
+    "latestUpdateTime": "2026-09-13T13:36:34Z",
     "githubRepo": "utkarshdalal/GameNative",
     "githubUrl": "https://github.com/utkarshdalal/GameNative",
-    "stars": 9355,
-    "forks": 341
+    "stars": 10670,
+    "forks": 427
   }
 ]

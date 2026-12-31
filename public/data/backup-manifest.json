@@ -3,24 +3,29 @@
     {
       "category": "阅读",
       "project": "阅读_Archive",
-      "versionDir": "阅读/阅读_Archive/2026-07-24_archive-v3-3.26.07241418",
+      "versionDir": "阅读/阅读_Archive/2026-09-16_archive-v3-3.26.09160852-smooth",
       "files": [
         {
-          "name": "legado_app_3.26.07241418_29747898.apk",
-          "size": 40055603.2,
-          "url": "/SoftwareHub/阅读/阅读_Archive/2026-07-24_archive-v3-3.26.07241418/legado_app_3.26.07241418_29747898.apk"
+          "name": "legado_app_3.26.09160852-smooth_29825332.apk",
+          "size": 41209036.8,
+          "url": "/SoftwareHub/阅读/阅读_Archive/2026-09-16_archive-v3-3.26.09160852-smooth/legado_app_3.26.09160852-smooth_29825332.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 0,
+          "url": "/SoftwareHub/阅读/阅读_Archive/2026-09-16_archive-v3-3.26.09160852-smooth/SHA256SUMS.txt"
         }
       ]
     },
     {
       "category": "阅读",
       "project": "阅读_Archive",
-      "versionDir": "阅读/阅读_Archive/2026-07-23_archive-v3-3.26.07231310",
+      "versionDir": "阅读/阅读_Archive/2026-09-04_archive-v3-3.26.09041221",
       "files": [
         {
-          "name": "legado_app_3.26.07231310_29746390.apk",
-          "size": 43725619.2,
-          "url": "/SoftwareHub/阅读/阅读_Archive/2026-07-23_archive-v3-3.26.07231310/legado_app_3.26.07231310_29746390.apk"
+          "name": "legado_app_3.26.09041221_29808261.apk",
+          "size": 40579891.2,
+          "url": "/SoftwareHub/阅读/阅读_Archive/2026-09-04_archive-v3-3.26.09041221/legado_app_3.26.09041221_29808261.apk"
         }
       ]
     },
@@ -84,6 +89,28 @@
     {
       "category": "阅读",
       "project": "阅读_T",
+      "versionDir": "阅读/阅读_T/2026-08-18_3.26.081812",
+      "files": [
+        {
+          "name": "legado_app_3.26.081812_arm64-v8a.apk",
+          "size": 15099494.4,
+          "url": "/SoftwareHub/阅读/阅读_T/2026-08-18_3.26.081812/legado_app_3.26.081812_arm64-v8a.apk"
+        },
+        {
+          "name": "legado_app_3.26.081812_armeabi-v7a.apk",
+          "size": 14470348.8,
+          "url": "/SoftwareHub/阅读/阅读_T/2026-08-18_3.26.081812/legado_app_3.26.081812_armeabi-v7a.apk"
+        },
+        {
+          "name": "legado_app_3.26.081812_universal.apk",
+          "size": 15309209.6,
+          "url": "/SoftwareHub/阅读/阅读_T/2026-08-18_3.26.081812/legado_app_3.26.081812_universal.apk"
+        }
+      ]
+    },
+    {
+      "category": "阅读",
+      "project": "阅读_T",
       "versionDir": "阅读/阅读_T/2026-07-21_3.26.072120",
       "files": [
         {
@@ -100,72 +127,55 @@
     },
     {
       "category": "阅读",
-      "project": "阅读_T",
-      "versionDir": "阅读/阅读_T/2026-07-13_3.26.071316",
+      "project": "阅读_MD3",
+      "versionDir": "阅读/阅读_MD3/2026-09-20_3.26.16-beta.39",
       "files": [
         {
-          "name": "legado_app_3.26.071316_arm64-v8a.apk",
-          "size": 12897484.8,
-          "url": "/SoftwareHub/阅读/阅读_T/2026-07-13_3.26.071316/legado_app_3.26.071316_arm64-v8a.apk"
+          "name": "legado-3.26.16-beta.39-arm64-v8a.apk",
+          "size": 19818086.4,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-20_3.26.16-beta.39/legado-3.26.16-beta.39-arm64-v8a.apk"
         },
         {
-          "name": "legado_app_3.26.071316_armeabi-v7a.apk",
-          "size": 12268339.2,
-          "url": "/SoftwareHub/阅读/阅读_T/2026-07-13_3.26.071316/legado_app_3.26.071316_armeabi-v7a.apk"
+          "name": "legado-3.26.16-beta.39-armeabi-v7a.apk",
+          "size": 19398656,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-20_3.26.16-beta.39/legado-3.26.16-beta.39-armeabi-v7a.apk"
+        },
+        {
+          "name": "legado-3.26.16-beta.39.apk",
+          "size": 26424115.2,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-20_3.26.16-beta.39/legado-3.26.16-beta.39.apk"
+        },
+        {
+          "name": "mapping.txt",
+          "size": 268750028.8,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-20_3.26.16-beta.39/mapping.txt"
         }
       ]
     },
     {
       "category": "阅读",
       "project": "阅读_MD3",
-      "versionDir": "阅读/阅读_MD3/2026-07-25_3.26.16-beta.6",
+      "versionDir": "阅读/阅读_MD3/2026-09-18_3.26.16-beta.38",
       "files": [
         {
-          "name": "legado-3.26.16-beta.6-arm64-v8a.apk",
-          "size": 19188940.8,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-25_3.26.16-beta.6/legado-3.26.16-beta.6-arm64-v8a.apk"
+          "name": "legado-3.26.16-beta.38-arm64-v8a.apk",
+          "size": 19713228.8,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-18_3.26.16-beta.38/legado-3.26.16-beta.38-arm64-v8a.apk"
         },
         {
-          "name": "legado-3.26.16-beta.6-armeabi-v7a.apk",
-          "size": 18664652.8,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-25_3.26.16-beta.6/legado-3.26.16-beta.6-armeabi-v7a.apk"
+          "name": "legado-3.26.16-beta.38-armeabi-v7a.apk",
+          "size": 19293798.4,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-18_3.26.16-beta.38/legado-3.26.16-beta.38-armeabi-v7a.apk"
         },
         {
-          "name": "legado-3.26.16-beta.6.apk",
-          "size": 25690112,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-25_3.26.16-beta.6/legado-3.26.16-beta.6.apk"
+          "name": "legado-3.26.16-beta.38.apk",
+          "size": 26319257.6,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-18_3.26.16-beta.38/legado-3.26.16-beta.38.apk"
         },
         {
           "name": "mapping.txt",
-          "size": 250714521.6,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-25_3.26.16-beta.6/mapping.txt"
-        }
-      ]
-    },
-    {
-      "category": "阅读",
-      "project": "阅读_MD3",
-      "versionDir": "阅读/阅读_MD3/2026-07-22_3.26.16-beta.5",
-      "files": [
-        {
-          "name": "legado-3.26.16-beta.5-arm64-v8a.apk",
-          "size": 18979225.6,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-22_3.26.16-beta.5/legado-3.26.16-beta.5-arm64-v8a.apk"
-        },
-        {
-          "name": "legado-3.26.16-beta.5-armeabi-v7a.apk",
-          "size": 18559795.2,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-22_3.26.16-beta.5/legado-3.26.16-beta.5-armeabi-v7a.apk"
-        },
-        {
-          "name": "legado-3.26.16-beta.5.apk",
-          "size": 25585254.4,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-22_3.26.16-beta.5/legado-3.26.16-beta.5.apk"
-        },
-        {
-          "name": "mapping.txt",
-          "size": 249561088,
-          "url": "/SoftwareHub/阅读/阅读_MD3/2026-07-22_3.26.16-beta.5/mapping.txt"
+          "size": 267701452.8,
+          "url": "/SoftwareHub/阅读/阅读_MD3/2026-09-18_3.26.16-beta.38/mapping.txt"
         }
       ]
     },
@@ -358,721 +368,726 @@
     {
       "category": "阅读",
       "project": "Readest",
-      "versionDir": "阅读/Readest/2026-07-19_v0.11.20",
+      "versionDir": "阅读/Readest/2026-09-07_v0.12.8",
       "files": [
         {
           "name": "latest.json",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/latest.json"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/latest.json"
         },
         {
-          "name": "Readest-0.11.20-1.aarch64.rpm",
-          "size": 40370176,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20-1.aarch64.rpm"
+          "name": "Readest-0.12.8-1.aarch64.rpm",
+          "size": 145122918.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8-1.aarch64.rpm"
         },
         {
-          "name": "Readest-0.11.20-1.aarch64.rpm.sig",
+          "name": "Readest-0.12.8-1.aarch64.rpm.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20-1.aarch64.rpm.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8-1.aarch64.rpm.sig"
         },
         {
-          "name": "Readest-0.11.20-1.koplugin.zip",
-          "size": 209715.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20-1.koplugin.zip"
+          "name": "Readest-0.12.8-1.koplugin.zip",
+          "size": 5767168,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8-1.koplugin.zip"
         },
         {
-          "name": "Readest-0.11.20-1.x86_64.rpm",
-          "size": 39741030.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20-1.x86_64.rpm"
+          "name": "Readest-0.12.8-1.x86_64.rpm",
+          "size": 146171494.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8-1.x86_64.rpm"
         },
         {
-          "name": "Readest-0.11.20-1.x86_64.rpm.sig",
+          "name": "Readest-0.12.8-1.x86_64.rpm.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20-1.x86_64.rpm.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8-1.x86_64.rpm.sig"
         },
         {
-          "name": "Readest-0.11.20.calibre-plugin.zip",
+          "name": "Readest-0.12.8.calibre-plugin.zip",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest-0.11.20.calibre-plugin.zip"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest-0.12.8.calibre-plugin.zip"
         },
         {
-          "name": "Readest_0.11.20_aarch64.AppImage",
-          "size": 144493772.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_aarch64.AppImage"
+          "name": "Readest_0.12.8_aarch64.AppImage",
+          "size": 254594252.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_aarch64.AppImage"
         },
         {
-          "name": "Readest_0.11.20_aarch64.AppImage.sig",
+          "name": "Readest_0.12.8_aarch64.AppImage.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_aarch64.AppImage.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_aarch64.AppImage.sig"
         },
         {
-          "name": "Readest_0.11.20_amd64.AppImage",
-          "size": 152987238.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_amd64.AppImage"
+          "name": "Readest_0.12.8_amd64.AppImage",
+          "size": 215796940.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_amd64.AppImage"
         },
         {
-          "name": "Readest_0.11.20_amd64.AppImage.sig",
+          "name": "Readest_0.12.8_amd64.AppImage.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_amd64.AppImage.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_amd64.AppImage.sig"
         },
         {
-          "name": "Readest_0.11.20_amd64.deb",
-          "size": 39741030.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_amd64.deb"
+          "name": "Readest_0.12.8_amd64.deb",
+          "size": 184339660.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_amd64.deb"
         },
         {
-          "name": "Readest_0.11.20_amd64.deb.sig",
+          "name": "Readest_0.12.8_amd64.deb.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_amd64.deb.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_amd64.deb.sig"
         },
         {
-          "name": "Readest_0.11.20_arm64-portable.exe",
-          "size": 58929971.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64-portable.exe"
+          "name": "Readest_0.12.8_arm64-portable.exe",
+          "size": 90492108.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64-portable.exe"
         },
         {
-          "name": "Readest_0.11.20_arm64-portable.exe.sig",
+          "name": "Readest_0.12.8_arm64-portable.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64-portable.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64-portable.exe.sig"
         },
         {
-          "name": "Readest_0.11.20_arm64-setup.exe",
-          "size": 31562137.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64-setup.exe"
+          "name": "Readest_0.12.8_arm64-setup.exe",
+          "size": 58405683.2,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64-setup.exe"
         },
         {
-          "name": "Readest_0.11.20_arm64-setup.exe.sig",
+          "name": "Readest_0.12.8_arm64-setup.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64-setup.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64-setup.exe.sig"
         },
         {
-          "name": "Readest_0.11.20_arm64.apk",
-          "size": 76965478.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64.apk"
+          "name": "Readest_0.12.8_arm64.apk",
+          "size": 88814387.2,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64.apk"
         },
         {
-          "name": "Readest_0.11.20_arm64.apk.sig",
+          "name": "Readest_0.12.8_arm64.apk.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64.apk.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64.apk.sig"
         },
         {
-          "name": "Readest_0.11.20_arm64.deb",
-          "size": 40370176,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64.deb"
+          "name": "Readest_0.12.8_arm64.deb",
+          "size": 189163110.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64.deb"
         },
         {
-          "name": "Readest_0.11.20_arm64.deb.sig",
+          "name": "Readest_0.12.8_arm64.deb.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_arm64.deb.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_arm64.deb.sig"
         },
         {
-          "name": "Readest_0.11.20_universal.apk",
-          "size": 281857228.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_universal.apk"
+          "name": "Readest_0.12.8_universal.apk",
+          "size": 325897420.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_universal.apk"
         },
         {
-          "name": "Readest_0.11.20_universal.apk.sig",
+          "name": "Readest_0.12.8_universal.apk.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_universal.apk.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_universal.apk.sig"
         },
         {
-          "name": "Readest_0.11.20_universal.app.tar.gz",
-          "size": 74973184,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_universal.app.tar.gz"
+          "name": "Readest_0.12.8_universal.app.tar.gz",
+          "size": 81579212.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_universal.app.tar.gz"
         },
         {
-          "name": "Readest_0.11.20_universal.app.tar.gz.sig",
+          "name": "Readest_0.12.8_universal.app.tar.gz.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_universal.app.tar.gz.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_universal.app.tar.gz.sig"
         },
         {
-          "name": "Readest_0.11.20_universal.dmg",
-          "size": 75497472,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_universal.dmg"
+          "name": "Readest_0.12.8_universal.dmg",
+          "size": 81893785.6,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_universal.dmg"
         },
         {
-          "name": "Readest_0.11.20_x64-portable.exe",
-          "size": 67213721.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_x64-portable.exe"
+          "name": "Readest_0.12.8_x64-portable.exe",
+          "size": 99824435.2,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_x64-portable.exe"
         },
         {
-          "name": "Readest_0.11.20_x64-portable.exe.sig",
+          "name": "Readest_0.12.8_x64-portable.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_x64-portable.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_x64-portable.exe.sig"
         },
         {
-          "name": "Readest_0.11.20_x64-setup.exe",
-          "size": 33030144,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_x64-setup.exe"
+          "name": "Readest_0.12.8_x64-setup.exe",
+          "size": 59978547.2,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_x64-setup.exe"
         },
         {
-          "name": "Readest_0.11.20_x64-setup.exe.sig",
+          "name": "Readest_0.12.8_x64-setup.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/Readest_0.11.20_x64-setup.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/Readest_0.12.8_x64-setup.exe.sig"
         },
         {
           "name": "release-notes.json",
           "size": 104857.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/release-notes.json"
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/release-notes.json"
         },
         {
           "name": "send-to-readest-0.2.1.zip",
-          "size": 419430.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-19_v0.11.20/send-to-readest-0.2.1.zip"
+          "size": 524288,
+          "url": "/SoftwareHub/阅读/Readest/2026-09-07_v0.12.8/send-to-readest-0.2.1.zip"
         }
       ]
     },
     {
       "category": "阅读",
       "project": "Readest",
-      "versionDir": "阅读/Readest/2026-07-07_v0.11.18",
+      "versionDir": "阅读/Readest/2026-08-28_v0.12.6",
       "files": [
         {
           "name": "latest.json",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/latest.json"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/latest.json"
         },
         {
-          "name": "Readest-0.11.18-1.aarch64.rpm",
-          "size": 40160460.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18-1.aarch64.rpm"
+          "name": "Readest-0.12.6-1.aarch64.rpm",
+          "size": 43306188.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6-1.aarch64.rpm"
         },
         {
-          "name": "Readest-0.11.18-1.aarch64.rpm.sig",
+          "name": "Readest-0.12.6-1.aarch64.rpm.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18-1.aarch64.rpm.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6-1.aarch64.rpm.sig"
         },
         {
-          "name": "Readest-0.11.18-1.koplugin.zip",
-          "size": 209715.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18-1.koplugin.zip"
+          "name": "Readest-0.12.6-1.koplugin.zip",
+          "size": 5767168,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6-1.koplugin.zip"
         },
         {
-          "name": "Readest-0.11.18-1.x86_64.rpm",
-          "size": 40055603.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18-1.x86_64.rpm"
+          "name": "Readest-0.12.6-1.x86_64.rpm",
+          "size": 42467328,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6-1.x86_64.rpm"
         },
         {
-          "name": "Readest-0.11.18-1.x86_64.rpm.sig",
+          "name": "Readest-0.12.6-1.x86_64.rpm.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18-1.x86_64.rpm.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6-1.x86_64.rpm.sig"
         },
         {
-          "name": "Readest-0.11.18.calibre-plugin.zip",
+          "name": "Readest-0.12.6.calibre-plugin.zip",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest-0.11.18.calibre-plugin.zip"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest-0.12.6.calibre-plugin.zip"
         },
         {
-          "name": "Readest_0.11.18_aarch64.AppImage",
-          "size": 144388915.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_aarch64.AppImage"
+          "name": "Readest_0.12.6_aarch64.AppImage",
+          "size": 146171494.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_aarch64.AppImage"
         },
         {
-          "name": "Readest_0.11.18_aarch64.AppImage.sig",
+          "name": "Readest_0.12.6_aarch64.AppImage.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_aarch64.AppImage.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_aarch64.AppImage.sig"
         },
         {
-          "name": "Readest_0.11.18_amd64.AppImage",
-          "size": 153092096,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_amd64.AppImage"
+          "name": "Readest_0.12.6_amd64.AppImage",
+          "size": 154769817.6,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_amd64.AppImage"
         },
         {
-          "name": "Readest_0.11.18_amd64.AppImage.sig",
+          "name": "Readest_0.12.6_amd64.AppImage.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_amd64.AppImage.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_amd64.AppImage.sig"
         },
         {
-          "name": "Readest_0.11.18_amd64.deb",
-          "size": 40055603.2,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_amd64.deb"
+          "name": "Readest_0.12.6_amd64.deb",
+          "size": 42467328,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_amd64.deb"
         },
         {
-          "name": "Readest_0.11.18_amd64.deb.sig",
+          "name": "Readest_0.12.6_amd64.deb.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_amd64.deb.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_amd64.deb.sig"
         },
         {
-          "name": "Readest_0.11.18_arm64-portable.exe",
-          "size": 58825113.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64-portable.exe"
+          "name": "Readest_0.12.6_arm64-portable.exe",
+          "size": 88709529.6,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64-portable.exe"
         },
         {
-          "name": "Readest_0.11.18_arm64-portable.exe.sig",
+          "name": "Readest_0.12.6_arm64-portable.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64-portable.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64-portable.exe.sig"
         },
         {
-          "name": "Readest_0.11.18_arm64-setup.exe",
-          "size": 31562137.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64-setup.exe"
+          "name": "Readest_0.12.6_arm64-setup.exe",
+          "size": 57671680,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64-setup.exe"
         },
         {
-          "name": "Readest_0.11.18_arm64-setup.exe.sig",
+          "name": "Readest_0.12.6_arm64-setup.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64-setup.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64-setup.exe.sig"
         },
         {
-          "name": "Readest_0.11.18_arm64.apk",
-          "size": 71408025.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64.apk"
+          "name": "Readest_0.12.6_arm64.apk",
+          "size": 86192947.2,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64.apk"
         },
         {
-          "name": "Readest_0.11.18_arm64.apk.sig",
+          "name": "Readest_0.12.6_arm64.apk.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64.apk.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64.apk.sig"
         },
         {
-          "name": "Readest_0.11.18_arm64.deb",
-          "size": 40160460.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64.deb"
+          "name": "Readest_0.12.6_arm64.deb",
+          "size": 43306188.8,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64.deb"
         },
         {
-          "name": "Readest_0.11.18_arm64.deb.sig",
+          "name": "Readest_0.12.6_arm64.deb.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_arm64.deb.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_arm64.deb.sig"
         },
         {
-          "name": "Readest_0.11.18_universal.apk",
-          "size": 259312844.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_universal.apk"
+          "name": "Readest_0.12.6_universal.apk",
+          "size": 317089382.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_universal.apk"
         },
         {
-          "name": "Readest_0.11.18_universal.apk.sig",
+          "name": "Readest_0.12.6_universal.apk.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_universal.apk.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_universal.apk.sig"
         },
         {
-          "name": "Readest_0.11.18_universal.app.tar.gz",
-          "size": 75916902.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_universal.app.tar.gz"
+          "name": "Readest_0.12.6_universal.app.tar.gz",
+          "size": 80320921.6,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_universal.app.tar.gz"
         },
         {
-          "name": "Readest_0.11.18_universal.app.tar.gz.sig",
+          "name": "Readest_0.12.6_universal.app.tar.gz.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_universal.app.tar.gz.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_universal.app.tar.gz.sig"
         },
         {
-          "name": "Readest_0.11.18_universal.dmg",
-          "size": 76441190.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_universal.dmg"
+          "name": "Readest_0.12.6_universal.dmg",
+          "size": 80635494.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_universal.dmg"
         },
         {
-          "name": "Readest_0.11.18_x64-portable.exe",
-          "size": 67004006.4,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_x64-portable.exe"
+          "name": "Readest_0.12.6_x64-portable.exe",
+          "size": 98041856,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_x64-portable.exe"
         },
         {
-          "name": "Readest_0.11.18_x64-portable.exe.sig",
+          "name": "Readest_0.12.6_x64-portable.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_x64-portable.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_x64-portable.exe.sig"
         },
         {
-          "name": "Readest_0.11.18_x64-setup.exe",
-          "size": 32820428.8,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_x64-setup.exe"
+          "name": "Readest_0.12.6_x64-setup.exe",
+          "size": 59139686.4,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_x64-setup.exe"
         },
         {
-          "name": "Readest_0.11.18_x64-setup.exe.sig",
+          "name": "Readest_0.12.6_x64-setup.exe.sig",
           "size": 0,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/Readest_0.11.18_x64-setup.exe.sig"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/Readest_0.12.6_x64-setup.exe.sig"
         },
         {
           "name": "release-notes.json",
           "size": 104857.6,
-          "url": "/SoftwareHub/阅读/Readest/2026-07-07_v0.11.18/release-notes.json"
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/release-notes.json"
+        },
+        {
+          "name": "send-to-readest-0.2.1.zip",
+          "size": 524288,
+          "url": "/SoftwareHub/阅读/Readest/2026-08-28_v0.12.6/send-to-readest-0.2.1.zip"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "LX_Music_桌面版",
-      "versionDir": "音乐/LX_Music_桌面版/2026-05-01_v2.12.2",
+      "versionDir": "音乐/LX_Music_桌面版/2026-09-19_v2.12.6",
       "files": [
         {
           "name": "latest-linux-arm.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/latest-linux-arm.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/latest-linux-arm.yml"
         },
         {
           "name": "latest-linux-arm64.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/latest-linux-arm64.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/latest-linux-arm64.yml"
         },
         {
           "name": "latest-linux.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/latest-linux.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/latest-linux.yml"
         },
         {
           "name": "latest-mac.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/latest-mac.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/latest-mac.yml"
         },
         {
           "name": "latest.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/latest.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/latest.yml"
         },
         {
-          "name": "lx-music-desktop-2.12.2-arm64.dmg",
-          "size": 124361113.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-2.12.2-arm64.dmg"
+          "name": "lx-music-desktop-2.12.6-arm64.dmg",
+          "size": 131176857.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-2.12.6-arm64.dmg"
         },
         {
-          "name": "lx-music-desktop-2.12.2-arm64.dmg.blockmap",
+          "name": "lx-music-desktop-2.12.6-arm64.dmg.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-2.12.2-arm64.dmg.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-2.12.6-arm64.dmg.blockmap"
         },
         {
-          "name": "lx-music-desktop-2.12.2-x64.dmg",
-          "size": 129079705.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-2.12.2-x64.dmg"
+          "name": "lx-music-desktop-2.12.6-x64.dmg",
+          "size": 135161446.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-2.12.6-x64.dmg"
         },
         {
-          "name": "lx-music-desktop-2.12.2-x64.dmg.blockmap",
+          "name": "lx-music-desktop-2.12.6-x64.dmg.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-2.12.2-x64.dmg.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-2.12.6-x64.dmg.blockmap"
         },
         {
-          "name": "lx-music-desktop-2.12.2.x64.rpm",
-          "size": 90282393.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-2.12.2.x64.rpm"
+          "name": "lx-music-desktop-2.12.6.x64.rpm",
+          "size": 96364134.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-2.12.6.x64.rpm"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-arm64-Setup.exe",
-          "size": 109576192,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-arm64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.6-arm64-Setup.exe",
+          "size": 116706508.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-arm64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-arm64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.6-arm64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-arm64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-arm64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win7_x64-green.7z",
-          "size": 71303168,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win7_x64-green.7z"
+          "name": "lx-music-desktop-v2.12.6-win7_x64-green.7z",
+          "size": 70674022.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win7_x64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win7_x64-Setup.exe",
-          "size": 79482060.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win7_x64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.6-win7_x64-Setup.exe",
+          "size": 84724940.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win7_x64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win7_x64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.6-win7_x64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win7_x64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win7_x64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win7_x86-green.7z",
-          "size": 67528294.4,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win7_x86-green.7z"
+          "name": "lx-music-desktop-v2.12.6-win7_x86-green.7z",
+          "size": 67213721.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win7_x86-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win_arm64-green.7z",
-          "size": 99824435.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win_arm64-green.7z"
+          "name": "lx-music-desktop-v2.12.6-win_arm64-green.7z",
+          "size": 94896128,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win_arm64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-win_x64-green.7z",
-          "size": 96993280,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-win_x64-green.7z"
+          "name": "lx-music-desktop-v2.12.6-win_x64-green.7z",
+          "size": 100768153.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-win_x64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-x64-Setup.exe",
-          "size": 107059609.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-x64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.6-x64-Setup.exe",
+          "size": 121425100.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-x64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.2-x64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.6-x64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop-v2.12.2-x64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop-v2.12.6-x64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop_2.12.2_amd64.deb",
-          "size": 101921587.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop_2.12.2_amd64.deb"
+          "name": "lx-music-desktop_2.12.6_amd64.deb",
+          "size": 109366476.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop_2.12.6_amd64.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.2_arm64.deb",
-          "size": 96783564.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop_2.12.2_arm64.deb"
+          "name": "lx-music-desktop_2.12.6_arm64.deb",
+          "size": 104543027.2,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop_2.12.6_arm64.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.2_armv7l.deb",
-          "size": 94686412.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop_2.12.2_armv7l.deb"
+          "name": "lx-music-desktop_2.12.6_armv7l.deb",
+          "size": 107374182.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop_2.12.6_armv7l.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.2_x64.AppImage",
-          "size": 129708851.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop_2.12.2_x64.AppImage"
+          "name": "lx-music-desktop_2.12.6_x64.AppImage",
+          "size": 139670323.2,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop_2.12.6_x64.AppImage"
         },
         {
-          "name": "lx-music-desktop_2.12.2_x64.pacman",
-          "size": 92274688,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-05-01_v2.12.2/lx-music-desktop_2.12.2_x64.pacman"
+          "name": "lx-music-desktop_2.12.6_x64.pacman",
+          "size": 98985574.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-19_v2.12.6/lx-music-desktop_2.12.6_x64.pacman"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "LX_Music_桌面版",
-      "versionDir": "音乐/LX_Music_桌面版/2026-02-16_v2.12.1",
+      "versionDir": "音乐/LX_Music_桌面版/2026-09-13_v2.12.5",
       "files": [
         {
           "name": "latest-linux-arm.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/latest-linux-arm.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/latest-linux-arm.yml"
         },
         {
           "name": "latest-linux-arm64.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/latest-linux-arm64.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/latest-linux-arm64.yml"
         },
         {
           "name": "latest-linux.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/latest-linux.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/latest-linux.yml"
         },
         {
           "name": "latest-mac.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/latest-mac.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/latest-mac.yml"
         },
         {
           "name": "latest.yml",
           "size": 0,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/latest.yml"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/latest.yml"
         },
         {
-          "name": "lx-music-desktop-2.12.1-arm64.dmg",
-          "size": 120900812.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-2.12.1-arm64.dmg"
+          "name": "lx-music-desktop-2.12.5-arm64.dmg",
+          "size": 131176857.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-2.12.5-arm64.dmg"
         },
         {
-          "name": "lx-music-desktop-2.12.1-arm64.dmg.blockmap",
+          "name": "lx-music-desktop-2.12.5-arm64.dmg.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-2.12.1-arm64.dmg.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-2.12.5-arm64.dmg.blockmap"
         },
         {
-          "name": "lx-music-desktop-2.12.1-x64.dmg",
-          "size": 125619404.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-2.12.1-x64.dmg"
+          "name": "lx-music-desktop-2.12.5-x64.dmg",
+          "size": 135161446.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-2.12.5-x64.dmg"
         },
         {
-          "name": "lx-music-desktop-2.12.1-x64.dmg.blockmap",
+          "name": "lx-music-desktop-2.12.5-x64.dmg.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-2.12.1-x64.dmg.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-2.12.5-x64.dmg.blockmap"
         },
         {
-          "name": "lx-music-desktop-2.12.1.x64.rpm",
-          "size": 90072678.4,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-2.12.1.x64.rpm"
+          "name": "lx-music-desktop-2.12.5.x64.rpm",
+          "size": 96364134.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-2.12.5.x64.rpm"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-arm64-Setup.exe",
-          "size": 99300147.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-arm64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.5-arm64-Setup.exe",
+          "size": 116706508.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-arm64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-arm64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.5-arm64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-arm64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-arm64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win7_x64-green.7z",
-          "size": 71408025.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win7_x64-green.7z"
+          "name": "lx-music-desktop-v2.12.5-win7_x64-green.7z",
+          "size": 70674022.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win7_x64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win7_x64-Setup.exe",
-          "size": 79586918.4,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win7_x64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.5-win7_x64-Setup.exe",
+          "size": 84829798.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win7_x64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win7_x64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.5-win7_x64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win7_x64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win7_x64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win7_x86-green.7z",
-          "size": 67633152,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win7_x86-green.7z"
+          "name": "lx-music-desktop-v2.12.5-win7_x86-green.7z",
+          "size": 67213721.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win7_x86-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win_arm64-green.7z",
-          "size": 90701824,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win_arm64-green.7z"
+          "name": "lx-music-desktop-v2.12.5-win_arm64-green.7z",
+          "size": 94896128,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win_arm64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-win_x64-green.7z",
-          "size": 88814387.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-win_x64-green.7z"
+          "name": "lx-music-desktop-v2.12.5-win_x64-green.7z",
+          "size": 100873011.2,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-win_x64-green.7z"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-x64-Setup.exe",
-          "size": 97832140.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-x64-Setup.exe"
+          "name": "lx-music-desktop-v2.12.5-x64-Setup.exe",
+          "size": 121634816,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-x64-Setup.exe"
         },
         {
-          "name": "lx-music-desktop-v2.12.1-x64-Setup.exe.blockmap",
+          "name": "lx-music-desktop-v2.12.5-x64-Setup.exe.blockmap",
           "size": 104857.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop-v2.12.1-x64-Setup.exe.blockmap"
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop-v2.12.5-x64-Setup.exe.blockmap"
         },
         {
-          "name": "lx-music-desktop_2.12.1_amd64.deb",
-          "size": 101502156.8,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop_2.12.1_amd64.deb"
+          "name": "lx-music-desktop_2.12.5_amd64.deb",
+          "size": 109366476.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop_2.12.5_amd64.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.1_arm64.deb",
-          "size": 96049561.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop_2.12.1_arm64.deb"
+          "name": "lx-music-desktop_2.12.5_arm64.deb",
+          "size": 104438169.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop_2.12.5_arm64.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.1_armv7l.deb",
-          "size": 93532979.2,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop_2.12.1_armv7l.deb"
+          "name": "lx-music-desktop_2.12.5_armv7l.deb",
+          "size": 107374182.4,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop_2.12.5_armv7l.deb"
         },
         {
-          "name": "lx-music-desktop_2.12.1_x64.AppImage",
-          "size": 128869990.4,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop_2.12.1_x64.AppImage"
+          "name": "lx-music-desktop_2.12.5_x64.AppImage",
+          "size": 139565465.6,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop_2.12.5_x64.AppImage"
         },
         {
-          "name": "lx-music-desktop_2.12.1_x64.pacman",
-          "size": 91855257.6,
-          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-02-16_v2.12.1/lx-music-desktop_2.12.1_x64.pacman"
+          "name": "lx-music-desktop_2.12.5_x64.pacman",
+          "size": 98880716.8,
+          "url": "/SoftwareHub/音乐/LX_Music_桌面版/2026-09-13_v2.12.5/lx-music-desktop_2.12.5_x64.pacman"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "LX_Music_移动版",
-      "versionDir": "音乐/LX_Music_移动版/2026-05-01_v1.8.4",
+      "versionDir": "音乐/LX_Music_移动版/2026-09-19_v1.9.1",
       "files": [
         {
-          "name": "lx-music-mobile-v1.8.4-arm64-v8a.apk",
-          "size": 14050918.4,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-05-01_v1.8.4/lx-music-mobile-v1.8.4-arm64-v8a.apk"
+          "name": "lx-music-mobile-v1.9.1-arm64-v8a.apk",
+          "size": 13841203.2,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-19_v1.9.1/lx-music-mobile-v1.9.1-arm64-v8a.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.4-armeabi-v7a.apk",
-          "size": 13002342.4,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-05-01_v1.8.4/lx-music-mobile-v1.8.4-armeabi-v7a.apk"
+          "name": "lx-music-mobile-v1.9.1-armeabi-v7a.apk",
+          "size": 12897484.8,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-19_v1.9.1/lx-music-mobile-v1.9.1-armeabi-v7a.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.4-universal.apk",
-          "size": 29045555.2,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-05-01_v1.8.4/lx-music-mobile-v1.8.4-universal.apk"
+          "name": "lx-music-mobile-v1.9.1-universal.apk",
+          "size": 28835840,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-19_v1.9.1/lx-music-mobile-v1.9.1-universal.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.4-x86.apk",
-          "size": 14470348.8,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-05-01_v1.8.4/lx-music-mobile-v1.8.4-x86.apk"
-        },
-        {
-          "name": "lx-music-mobile-v1.8.4-x86_64.apk",
+          "name": "lx-music-mobile-v1.9.1-x86.apk",
           "size": 14365491.2,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-05-01_v1.8.4/lx-music-mobile-v1.8.4-x86_64.apk"
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-19_v1.9.1/lx-music-mobile-v1.9.1-x86.apk"
+        },
+        {
+          "name": "lx-music-mobile-v1.9.1-x86_64.apk",
+          "size": 14155776,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-19_v1.9.1/lx-music-mobile-v1.9.1-x86_64.apk"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "LX_Music_移动版",
-      "versionDir": "音乐/LX_Music_移动版/2026-04-30_v1.8.3",
+      "versionDir": "音乐/LX_Music_移动版/2026-09-12_v1.9.0",
       "files": [
         {
-          "name": "lx-music-mobile-v1.8.3-arm64-v8a.apk",
-          "size": 14050918.4,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-04-30_v1.8.3/lx-music-mobile-v1.8.3-arm64-v8a.apk"
+          "name": "lx-music-mobile-v1.9.0-arm64-v8a.apk",
+          "size": 13841203.2,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-12_v1.9.0/lx-music-mobile-v1.9.0-arm64-v8a.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.3-armeabi-v7a.apk",
-          "size": 13002342.4,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-04-30_v1.8.3/lx-music-mobile-v1.8.3-armeabi-v7a.apk"
+          "name": "lx-music-mobile-v1.9.0-armeabi-v7a.apk",
+          "size": 12897484.8,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-12_v1.9.0/lx-music-mobile-v1.9.0-armeabi-v7a.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.3-universal.apk",
-          "size": 29045555.2,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-04-30_v1.8.3/lx-music-mobile-v1.8.3-universal.apk"
+          "name": "lx-music-mobile-v1.9.0-universal.apk",
+          "size": 28835840,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-12_v1.9.0/lx-music-mobile-v1.9.0-universal.apk"
         },
         {
-          "name": "lx-music-mobile-v1.8.3-x86.apk",
-          "size": 14470348.8,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-04-30_v1.8.3/lx-music-mobile-v1.8.3-x86.apk"
-        },
-        {
-          "name": "lx-music-mobile-v1.8.3-x86_64.apk",
+          "name": "lx-music-mobile-v1.9.0-x86.apk",
           "size": 14365491.2,
-          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-04-30_v1.8.3/lx-music-mobile-v1.8.3-x86_64.apk"
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-12_v1.9.0/lx-music-mobile-v1.9.0-x86.apk"
+        },
+        {
+          "name": "lx-music-mobile-v1.9.0-x86_64.apk",
+          "size": 14155776,
+          "url": "/SoftwareHub/音乐/LX_Music_移动版/2026-09-12_v1.9.0/lx-music-mobile-v1.9.0-x86_64.apk"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "MusicFree_移动版",
-      "versionDir": "音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1",
+      "versionDir": "音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3",
       "files": [
         {
           "name": "app-arm64-v8a-release.apk",
-          "size": 22544384,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1/app-arm64-v8a-release.apk"
+          "size": 27367833.6,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3/app-arm64-v8a-release.apk"
         },
         {
           "name": "app-armeabi-v7a-release.apk",
-          "size": 21810380.8,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1/app-armeabi-v7a-release.apk"
+          "size": 25480396.8,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3/app-armeabi-v7a-release.apk"
         },
         {
           "name": "app-universal-release.apk",
-          "size": 37853593.6,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1/app-universal-release.apk"
+          "size": 66060288,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3/app-universal-release.apk"
         },
         {
           "name": "app-x86-release.apk",
-          "size": 23068672,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1/app-x86-release.apk"
+          "size": 28416409.6,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3/app-x86-release.apk"
         },
         {
           "name": "app-x86_64-release.apk",
-          "size": 22963814.4,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-01-06_v0.6.3-beta.1/app-x86_64-release.apk"
+          "size": 28101836.8,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-13_v1.0.0-beta.3/app-x86_64-release.apk"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "MusicFree_移动版",
-      "versionDir": "音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0",
+      "versionDir": "音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2",
       "files": [
         {
           "name": "app-arm64-v8a-release.apk",
-          "size": 21600665.6,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0/app-arm64-v8a-release.apk"
+          "size": 27262976,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2/app-arm64-v8a-release.apk"
         },
         {
           "name": "app-armeabi-v7a-release.apk",
-          "size": 20971520,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0/app-armeabi-v7a-release.apk"
+          "size": 25480396.8,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2/app-armeabi-v7a-release.apk"
         },
         {
           "name": "app-universal-release.apk",
-          "size": 35022438.4,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0/app-universal-release.apk"
+          "size": 65955430.4,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2/app-universal-release.apk"
         },
         {
           "name": "app-x86-release.apk",
-          "size": 22020096,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0/app-x86-release.apk"
+          "size": 28311552,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2/app-x86-release.apk"
         },
         {
           "name": "app-x86_64-release.apk",
-          "size": 21705523.2,
-          "url": "/SoftwareHub/音乐/MusicFree_移动版/2025-11-17_v0.6.3-beta.0/app-x86_64-release.apk"
+          "size": 27996979.2,
+          "url": "/SoftwareHub/音乐/MusicFree_移动版/2026-09-06_v1.0.0-beta.2/app-x86_64-release.apk"
         }
       ]
     },
@@ -1173,605 +1188,610 @@
     {
       "category": "音乐",
       "project": "QingMusic_青听音乐",
-      "versionDir": "音乐/QingMusic_青听音乐/2026-06-30_v1.3.7",
+      "versionDir": "音乐/QingMusic_青听音乐/2026-09-15_v1.3.9",
       "files": [
         {
-          "name": "QingMusic-v1.3.7-arm.apk",
-          "size": 51904512,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-06-30_v1.3.7/QingMusic-v1.3.7-arm.apk"
+          "name": "QingMusic-v1.3.9-arm.apk",
+          "size": 43935334.4,
+          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-09-15_v1.3.9/QingMusic-v1.3.9-arm.apk"
         },
         {
-          "name": "QingMusic-v1.3.7-x86.apk",
-          "size": 57776537.6,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-06-30_v1.3.7/QingMusic-v1.3.7-x86.apk"
+          "name": "QingMusic-v1.3.9-x86.apk",
+          "size": 48968499.2,
+          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-09-15_v1.3.9/QingMusic-v1.3.9-x86.apk"
         }
       ]
     },
     {
       "category": "音乐",
       "project": "QingMusic_青听音乐",
-      "versionDir": "音乐/QingMusic_青听音乐/2026-05-29_v1.3.6",
+      "versionDir": "音乐/QingMusic_青听音乐/2026-08-05_v1.3.8",
       "files": [
         {
-          "name": "QingMusic_v1.3.6-.universal.apk",
-          "size": 63963136,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-05-29_v1.3.6/QingMusic_v1.3.6-.universal.apk"
+          "name": "QingMusic-arm-v1.3.8.apk",
+          "size": 57252249.6,
+          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-08-05_v1.3.8/QingMusic-arm-v1.3.8.apk"
         },
         {
-          "name": "QingMusic_v1.3.6-arm64-v8a.apk",
-          "size": 29045555.2,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-05-29_v1.3.6/QingMusic_v1.3.6-arm64-v8a.apk"
+          "name": "QingMusic-x86-v1.3.8.apk",
+          "size": 63333990.4,
+          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-08-05_v1.3.8/QingMusic-x86-v1.3.8.apk"
+        }
+      ]
+    },
+    {
+      "category": "音乐",
+      "project": "SaltPlayer_椒盐音乐",
+      "versionDir": "音乐/SaltPlayer_椒盐音乐/2026-09-06_12.3.2",
+      "files": [
+        {
+          "name": "12.3.2-2026090601-official-arm64-v8a.apk",
+          "size": 10066329.6,
+          "url": "/SoftwareHub/音乐/SaltPlayer_椒盐音乐/2026-09-06_12.3.2/12.3.2-2026090601-official-arm64-v8a.apk"
+        }
+      ]
+    },
+    {
+      "category": "音乐",
+      "project": "SaltPlayer_椒盐音乐",
+      "versionDir": "音乐/SaltPlayer_椒盐音乐/2026-09-02_12.3.1",
+      "files": [
+        {
+          "name": "12.3.1-2026090201-official-arm64-v8a.apk",
+          "size": 10380902.4,
+          "url": "/SoftwareHub/音乐/SaltPlayer_椒盐音乐/2026-09-02_12.3.1/12.3.1-2026090201-official-arm64-v8a.apk"
+        }
+      ]
+    },
+    {
+      "category": "动漫",
+      "project": "AniCh",
+      "versionDir": "动漫/AniCh/2026-09-15_1.5.25",
+      "files": [
+        {
+          "name": "anich-android-arm64-v8a-1.5.25.apk",
+          "size": 26528972.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-android-arm64-v8a-1.5.25.apk"
         },
         {
-          "name": "QingMusic_v1.3.6-armeabi-v7a.apk",
-          "size": 25375539.2,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-05-29_v1.3.6/QingMusic_v1.3.6-armeabi-v7a.apk"
+          "name": "anich-android-armeabi-v7a-1.5.25.apk",
+          "size": 24851251.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-android-armeabi-v7a-1.5.25.apk"
         },
         {
-          "name": "QingMusic_v1.3.6-x86-release.apk",
+          "name": "anich-android-universal-1.5.25.apk",
+          "size": 74973184,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-android-universal-1.5.25.apk"
+        },
+        {
+          "name": "anich-android-x86_64-1.5.25.apk",
+          "size": 26843545.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-android-x86_64-1.5.25.apk"
+        },
+        {
+          "name": "anich-ios-no_sign-1.5.25.ipa",
+          "size": 41209036.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-ios-no_sign-1.5.25.ipa"
+        },
+        {
+          "name": "anich-linux-1.5.25.deb",
+          "size": 22439526.4,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-linux-1.5.25.deb"
+        },
+        {
+          "name": "anich-linux-1.5.25.zip",
+          "size": 30198988.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-linux-1.5.25.zip"
+        },
+        {
+          "name": "anich-macos-1.5.25.dmg",
+          "size": 55889100.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-macos-1.5.25.dmg"
+        },
+        {
+          "name": "anich-macos-1.5.25.zip",
+          "size": 54630809.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-macos-1.5.25.zip"
+        },
+        {
+          "name": "anich-ohos-unsigned-1.5.25.hap",
+          "size": 71408025.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-ohos-unsigned-1.5.25.hap"
+        },
+        {
+          "name": "anich-windows-1.5.25.zip",
+          "size": 50017075.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-windows-1.5.25.zip"
+        },
+        {
+          "name": "anich-windows-installer-1.5.25.exe",
+          "size": 37748736,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-15_1.5.25/anich-windows-installer-1.5.25.exe"
+        }
+      ]
+    },
+    {
+      "category": "动漫",
+      "project": "AniCh",
+      "versionDir": "动漫/AniCh/2026-09-04_1.5.24",
+      "files": [
+        {
+          "name": "anich-android-arm64-v8a-1.5.24.apk",
+          "size": 26424115.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-android-arm64-v8a-1.5.24.apk"
+        },
+        {
+          "name": "anich-android-armeabi-v7a-1.5.24.apk",
+          "size": 24851251.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-android-armeabi-v7a-1.5.24.apk"
+        },
+        {
+          "name": "anich-android-universal-1.5.24.apk",
+          "size": 74973184,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-android-universal-1.5.24.apk"
+        },
+        {
+          "name": "anich-android-x86_64-1.5.24.apk",
+          "size": 26843545.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-android-x86_64-1.5.24.apk"
+        },
+        {
+          "name": "anich-ios-no_sign-1.5.24.ipa",
+          "size": 41209036.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-ios-no_sign-1.5.24.ipa"
+        },
+        {
+          "name": "anich-linux-1.5.24.deb",
+          "size": 22439526.4,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-linux-1.5.24.deb"
+        },
+        {
+          "name": "anich-linux-1.5.24.zip",
+          "size": 30094131.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-linux-1.5.24.zip"
+        },
+        {
+          "name": "anich-macos-1.5.24.dmg",
+          "size": 55889100.8,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-macos-1.5.24.dmg"
+        },
+        {
+          "name": "anich-macos-1.5.24.zip",
+          "size": 54630809.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-macos-1.5.24.zip"
+        },
+        {
+          "name": "anich-ohos-unsigned-1.5.24.hap",
+          "size": 71408025.6,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-ohos-unsigned-1.5.24.hap"
+        },
+        {
+          "name": "anich-windows-1.5.24.zip",
+          "size": 50017075.2,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-windows-1.5.24.zip"
+        },
+        {
+          "name": "anich-windows-installer-1.5.24.exe",
+          "size": 37748736,
+          "url": "/SoftwareHub/动漫/AniCh/2026-09-04_1.5.24/anich-windows-installer-1.5.24.exe"
+        }
+      ]
+    },
+    {
+      "category": "动漫",
+      "project": "Kazumi",
+      "versionDir": "动漫/Kazumi/2026-09-15_2.3.3",
+      "files": [
+        {
+          "name": "Kazumi_android_2.3.3.apk",
+          "size": 31666995.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_android_2.3.3.apk"
+        },
+        {
+          "name": "Kazumi_ios_2.3.3_no_sign.ipa",
           "size": 29779558.4,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-05-29_v1.3.6/QingMusic_v1.3.6-x86-release.apk"
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_ios_2.3.3_no_sign.ipa"
         },
         {
-          "name": "QingMusic_v1.3.6-x86_64.apk",
-          "size": 28730982.4,
-          "url": "/SoftwareHub/音乐/QingMusic_青听音乐/2026-05-29_v1.3.6/QingMusic_v1.3.6-x86_64.apk"
-        }
-      ]
-    },
-    {
-      "category": "音乐",
-      "project": "SaltPlayer_椒盐音乐",
-      "versionDir": "音乐/SaltPlayer_椒盐音乐/2026-07-05_12.1.1",
-      "files": [
-        {
-          "name": "12.1.1-2026070502-official-arm64-v8a.apk",
-          "size": 12163481.6,
-          "url": "/SoftwareHub/音乐/SaltPlayer_椒盐音乐/2026-07-05_12.1.1/12.1.1-2026070502-official-arm64-v8a.apk"
-        }
-      ]
-    },
-    {
-      "category": "音乐",
-      "project": "SaltPlayer_椒盐音乐",
-      "versionDir": "音乐/SaltPlayer_椒盐音乐/2026-07-03_12.1.0",
-      "files": [
-        {
-          "name": "12.1.0-2026070208-official-arm64-v8a.apk",
-          "size": 12163481.6,
-          "url": "/SoftwareHub/音乐/SaltPlayer_椒盐音乐/2026-07-03_12.1.0/12.1.0-2026070208-official-arm64-v8a.apk"
-        }
-      ]
-    },
-    {
-      "category": "动漫",
-      "project": "AniCh",
-      "versionDir": "动漫/AniCh/2026-07-13_1.5.20",
-      "files": [
-        {
-          "name": "anich-android-arm64-v8a-1.5.20.apk",
-          "size": 25375539.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-android-arm64-v8a-1.5.20.apk"
+          "name": "Kazumi_linux_2.3.3_amd64.deb",
+          "size": 25899827.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_linux_2.3.3_amd64.deb"
         },
         {
-          "name": "anich-android-armeabi-v7a-1.5.20.apk",
-          "size": 23907532.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-android-armeabi-v7a-1.5.20.apk"
+          "name": "Kazumi_linux_2.3.3_amd64.tar.gz",
+          "size": 30932992,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_linux_2.3.3_amd64.tar.gz"
         },
         {
-          "name": "anich-android-universal-1.5.20.apk",
-          "size": 70674022.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-android-universal-1.5.20.apk"
+          "name": "Kazumi_linux_2.3.3_arm64.deb",
+          "size": 24641536,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_linux_2.3.3_arm64.deb"
         },
         {
-          "name": "anich-android-x86_64-1.5.20.apk",
-          "size": 25794969.6,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-android-x86_64-1.5.20.apk"
+          "name": "Kazumi_linux_2.3.3_arm64.tar.gz",
+          "size": 29464985.6,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_linux_2.3.3_arm64.tar.gz"
         },
         {
-          "name": "anich-ios-no_sign-1.5.20.ipa",
-          "size": 41209036.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-ios-no_sign-1.5.20.ipa"
+          "name": "Kazumi_macos_2.3.3.dmg",
+          "size": 54211379.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_macos_2.3.3.dmg"
         },
         {
-          "name": "anich-linux-1.5.20.deb",
-          "size": 22439526.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-linux-1.5.20.deb"
+          "name": "Kazumi_windows_2.3.3.msix",
+          "size": 46242201.6,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_windows_2.3.3.msix"
         },
         {
-          "name": "anich-linux-1.5.20.zip",
-          "size": 29989273.6,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-linux-1.5.20.zip"
-        },
-        {
-          "name": "anich-macos-1.5.20.dmg",
-          "size": 56098816,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-macos-1.5.20.dmg"
-        },
-        {
-          "name": "anich-macos-1.5.20.zip",
-          "size": 54735667.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-macos-1.5.20.zip"
-        },
-        {
-          "name": "anich-ohos-unsigned-1.5.20.hap",
-          "size": 71093452.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-ohos-unsigned-1.5.20.hap"
-        },
-        {
-          "name": "anich-windows-1.5.20.zip",
-          "size": 50226790.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-windows-1.5.20.zip"
-        },
-        {
-          "name": "anich-windows-installer-1.5.20.exe",
-          "size": 37958451.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.20/anich-windows-installer-1.5.20.exe"
-        }
-      ]
-    },
-    {
-      "category": "动漫",
-      "project": "AniCh",
-      "versionDir": "动漫/AniCh/2026-07-13_1.5.19",
-      "files": [
-        {
-          "name": "anich-android-arm64-v8a-1.5.19.apk",
-          "size": 25375539.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-android-arm64-v8a-1.5.19.apk"
-        },
-        {
-          "name": "anich-android-armeabi-v7a-1.5.19.apk",
-          "size": 23907532.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-android-armeabi-v7a-1.5.19.apk"
-        },
-        {
-          "name": "anich-android-universal-1.5.19.apk",
-          "size": 70674022.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-android-universal-1.5.19.apk"
-        },
-        {
-          "name": "anich-android-x86_64-1.5.19.apk",
-          "size": 25794969.6,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-android-x86_64-1.5.19.apk"
-        },
-        {
-          "name": "anich-ios-no_sign-1.5.19.ipa",
-          "size": 41209036.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-ios-no_sign-1.5.19.ipa"
-        },
-        {
-          "name": "anich-linux-1.5.19.deb",
-          "size": 22439526.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-linux-1.5.19.deb"
-        },
-        {
-          "name": "anich-linux-1.5.19.zip",
-          "size": 29989273.6,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-linux-1.5.19.zip"
-        },
-        {
-          "name": "anich-macos-1.5.19.dmg",
-          "size": 56098816,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-macos-1.5.19.dmg"
-        },
-        {
-          "name": "anich-macos-1.5.19.zip",
-          "size": 54735667.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-macos-1.5.19.zip"
-        },
-        {
-          "name": "anich-ohos-unsigned-1.5.19.hap",
-          "size": 71093452.8,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-ohos-unsigned-1.5.19.hap"
-        },
-        {
-          "name": "anich-windows-1.5.19.zip",
-          "size": 50226790.4,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-windows-1.5.19.zip"
-        },
-        {
-          "name": "anich-windows-installer-1.5.19.exe",
-          "size": 37958451.2,
-          "url": "/SoftwareHub/动漫/AniCh/2026-07-13_1.5.19/anich-windows-installer-1.5.19.exe"
+          "name": "Kazumi_windows_2.3.3.zip",
+          "size": 41313894.4,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.3/Kazumi_windows_2.3.3.zip"
         }
       ]
     },
     {
       "category": "动漫",
       "project": "Kazumi",
-      "versionDir": "动漫/Kazumi/2026-07-23_2.2.3",
+      "versionDir": "动漫/Kazumi/2026-09-15_2.3.2",
       "files": [
         {
-          "name": "Kazumi_android_2.2.3.apk",
-          "size": 31352422.4,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_android_2.2.3.apk"
+          "name": "Kazumi_android_2.3.2.apk",
+          "size": 31666995.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_android_2.3.2.apk"
         },
         {
-          "name": "Kazumi_ios_2.2.3_no_sign.ipa",
-          "size": 29150412.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_ios_2.2.3_no_sign.ipa"
+          "name": "Kazumi_ios_2.3.2_no_sign.ipa",
+          "size": 29779558.4,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_ios_2.3.2_no_sign.ipa"
         },
         {
-          "name": "Kazumi_linux_2.2.3_amd64.deb",
-          "size": 25165824,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_linux_2.2.3_amd64.deb"
+          "name": "Kazumi_linux_2.3.2_amd64.deb",
+          "size": 25899827.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_linux_2.3.2_amd64.deb"
         },
         {
-          "name": "Kazumi_linux_2.2.3_amd64.tar.gz",
-          "size": 29989273.6,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_linux_2.2.3_amd64.tar.gz"
+          "name": "Kazumi_linux_2.3.2_amd64.tar.gz",
+          "size": 30932992,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_linux_2.3.2_amd64.tar.gz"
         },
         {
-          "name": "Kazumi_linux_2.2.3_arm64.deb",
-          "size": 24431820.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_linux_2.2.3_arm64.deb"
+          "name": "Kazumi_linux_2.3.2_arm64.deb",
+          "size": 24641536,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_linux_2.3.2_arm64.deb"
         },
         {
-          "name": "Kazumi_linux_2.2.3_arm64.tar.gz",
-          "size": 29150412.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_linux_2.2.3_arm64.tar.gz"
+          "name": "Kazumi_linux_2.3.2_arm64.tar.gz",
+          "size": 29464985.6,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_linux_2.3.2_arm64.tar.gz"
         },
         {
-          "name": "Kazumi_macos_2.2.3.dmg",
-          "size": 53582233.6,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_macos_2.2.3.dmg"
+          "name": "Kazumi_macos_2.3.2.dmg",
+          "size": 54211379.2,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_macos_2.3.2.dmg"
         },
         {
-          "name": "Kazumi_windows_2.2.3.msix",
-          "size": 46661632,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_windows_2.2.3.msix"
+          "name": "Kazumi_windows_2.3.2.msix",
+          "size": 46242201.6,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_windows_2.3.2.msix"
         },
         {
-          "name": "Kazumi_windows_2.2.3.zip",
-          "size": 41838182.4,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.3/Kazumi_windows_2.2.3.zip"
-        }
-      ]
-    },
-    {
-      "category": "动漫",
-      "project": "Kazumi",
-      "versionDir": "动漫/Kazumi/2026-07-23_2.2.2",
-      "files": [
-        {
-          "name": "Kazumi_android_2.2.2.apk",
-          "size": 31352422.4,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_android_2.2.2.apk"
-        },
-        {
-          "name": "Kazumi_ios_2.2.2_no_sign.ipa",
-          "size": 29150412.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_ios_2.2.2_no_sign.ipa"
-        },
-        {
-          "name": "Kazumi_linux_2.2.2_amd64.deb",
-          "size": 25165824,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_linux_2.2.2_amd64.deb"
-        },
-        {
-          "name": "Kazumi_linux_2.2.2_amd64.tar.gz",
-          "size": 29989273.6,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_linux_2.2.2_amd64.tar.gz"
-        },
-        {
-          "name": "Kazumi_linux_2.2.2_arm64.deb",
-          "size": 24431820.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_linux_2.2.2_arm64.deb"
-        },
-        {
-          "name": "Kazumi_linux_2.2.2_arm64.tar.gz",
-          "size": 29150412.8,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_linux_2.2.2_arm64.tar.gz"
-        },
-        {
-          "name": "Kazumi_macos_2.2.2.dmg",
-          "size": 53582233.6,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_macos_2.2.2.dmg"
-        },
-        {
-          "name": "Kazumi_windows_2.2.2.msix",
-          "size": 46661632,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_windows_2.2.2.msix"
-        },
-        {
-          "name": "Kazumi_windows_2.2.2.zip",
-          "size": 41838182.4,
-          "url": "/SoftwareHub/动漫/Kazumi/2026-07-23_2.2.2/Kazumi_windows_2.2.2.zip"
+          "name": "Kazumi_windows_2.3.2.zip",
+          "size": 41313894.4,
+          "url": "/SoftwareHub/动漫/Kazumi/2026-09-15_2.3.2/Kazumi_windows_2.3.2.zip"
         }
       ]
     },
     {
       "category": "动漫",
       "project": "Animeko",
-      "versionDir": "动漫/Animeko/2026-07-24_v6.0.0-beta01",
+      "versionDir": "动漫/Animeko/2026-09-17_v6.2.0-alpha01",
       "files": [
         {
-          "name": "ani-6.0.0-beta01-arm64-v8a.apk",
-          "size": 34288435.2,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-arm64-v8a.apk"
+          "name": "ani-6.2.0-alpha01-arm64-v8a.apk",
+          "size": 36805017.6,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-arm64-v8a.apk"
         },
         {
-          "name": "ani-6.0.0-beta01-arm64-v8a.apk.sha1",
+          "name": "ani-6.2.0-alpha01-arm64-v8a.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-arm64-v8a.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-arm64-v8a.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-armeabi-v7a.apk",
-          "size": 32925286.4,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-armeabi-v7a.apk"
+          "name": "ani-6.2.0-alpha01-armeabi-v7a.apk",
+          "size": 35441868.8,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-armeabi-v7a.apk"
         },
         {
-          "name": "ani-6.0.0-beta01-armeabi-v7a.apk.sha1",
+          "name": "ani-6.2.0-alpha01-armeabi-v7a.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-armeabi-v7a.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-armeabi-v7a.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-linux-x86_64.appimage",
-          "size": 331454873.6,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-linux-x86_64.appimage"
+          "name": "ani-6.2.0-alpha01-linux-x86_64.appimage",
+          "size": 337536614.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage"
         },
         {
-          "name": "ani-6.0.0-beta01-linux-x86_64.appimage.sha1",
+          "name": "ani-6.2.0-alpha01-linux-x86_64.appimage.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-linux-x86_64.appimage.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-linux-x86_64.appimage.zsync",
-          "size": 524288,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-linux-x86_64.appimage.zsync"
+          "name": "ani-6.2.0-alpha01-linux-x86_64.appimage.zsync",
+          "size": 629145.6,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.zsync"
         },
         {
-          "name": "ani-6.0.0-beta01-linux-x86_64.appimage.zsync.sha1",
+          "name": "ani-6.2.0-alpha01-linux-x86_64.appimage.zsync.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-linux-x86_64.appimage.zsync.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.zsync.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-macos-aarch64.dmg",
-          "size": 312790220.8,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-macos-aarch64.dmg"
+          "name": "ani-6.2.0-alpha01-macos-aarch64.dmg",
+          "size": 317194240,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-macos-aarch64.dmg"
         },
         {
-          "name": "ani-6.0.0-beta01-macos-aarch64.dmg.sha1",
+          "name": "ani-6.2.0-alpha01-macos-aarch64.dmg.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-macos-aarch64.dmg.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-macos-aarch64.dmg.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-macos-x86_64.zip",
-          "size": 331874304,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-macos-x86_64.zip"
+          "name": "ani-6.2.0-alpha01-macos-x86_64.zip",
+          "size": 346659225.6,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-macos-x86_64.zip"
         },
         {
-          "name": "ani-6.0.0-beta01-macos-x86_64.zip.sha1",
+          "name": "ani-6.2.0-alpha01-macos-x86_64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-macos-x86_64.zip.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-macos-x86_64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk",
-          "size": 63648563.2,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk"
+          "name": "ani-6.2.0-alpha01-universal.apk",
+          "size": 67528294.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk.cloudflare.qrcode.png",
+          "name": "ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk.cloudflare.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk.cloudflare.qrcode.png.sha1",
+          "name": "ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk.cloudflare.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk.github.qrcode.png",
+          "name": "ani-6.2.0-alpha01-universal.apk.github.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk.github.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.github.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk.github.qrcode.png.sha1",
+          "name": "ani-6.2.0-alpha01-universal.apk.github.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk.github.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.github.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-universal.apk.sha1",
+          "name": "ani-6.2.0-alpha01-universal.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-universal.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-windows-x86_64.zip",
-          "size": 311322214.4,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-windows-x86_64.zip"
+          "name": "ani-6.2.0-alpha01-windows-aarch64.zip",
+          "size": 429916160,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-windows-aarch64.zip"
         },
         {
-          "name": "ani-6.0.0-beta01-windows-x86_64.zip.sha1",
+          "name": "ani-6.2.0-alpha01-windows-aarch64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-windows-x86_64.zip.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-windows-aarch64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01-x86_64.apk",
-          "size": 35651584,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-x86_64.apk"
+          "name": "ani-6.2.0-alpha01-windows-x86_64.zip",
+          "size": 314153369.6,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-windows-x86_64.zip"
         },
         {
-          "name": "ani-6.0.0-beta01-x86_64.apk.sha1",
+          "name": "ani-6.2.0-alpha01-windows-x86_64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01-x86_64.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-windows-x86_64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa",
-          "size": 40475033.6,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa"
+          "name": "ani-6.2.0-alpha01-x86_64.apk",
+          "size": 38168166.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-x86_64.apk"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa.cloudflare.qrcode.png",
+          "name": "ani-6.2.0-alpha01-x86_64.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa.cloudflare.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01-x86_64.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa.cloudflare.qrcode.png.sha1",
-          "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa.cloudflare.qrcode.png.sha1"
+          "name": "ani-6.2.0-alpha01.ipa",
+          "size": 44774195.2,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa.github.qrcode.png",
+          "name": "ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa.github.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa.github.qrcode.png.sha1",
+          "name": "ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa.github.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-beta01.ipa.sha1",
+          "name": "ani-6.2.0-alpha01.ipa.github.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-24_v6.0.0-beta01/ani-6.0.0-beta01.ipa.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.github.qrcode.png"
+        },
+        {
+          "name": "ani-6.2.0-alpha01.ipa.github.qrcode.png.sha1",
+          "size": 0,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.github.qrcode.png.sha1"
+        },
+        {
+          "name": "ani-6.2.0-alpha01.ipa.sha1",
+          "size": 0,
+          "url": "/SoftwareHub/动漫/Animeko/2026-09-17_v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.sha1"
         }
       ]
     },
     {
       "category": "动漫",
       "project": "Animeko",
-      "versionDir": "动漫/Animeko/2026-07-14_v6.0.0-alpha02",
+      "versionDir": "动漫/Animeko/2026-08-28_v6.1.0",
       "files": [
         {
-          "name": "ani-6.0.0-alpha02-arm64-v8a.apk",
-          "size": 24117248,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-arm64-v8a.apk"
+          "name": "ani-6.1.0-arm64-v8a.apk",
+          "size": 36595302.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-arm64-v8a.apk"
         },
         {
-          "name": "ani-6.0.0-alpha02-arm64-v8a.apk.sha1",
+          "name": "ani-6.1.0-arm64-v8a.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-arm64-v8a.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-arm64-v8a.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-armeabi-v7a.apk",
-          "size": 23592960,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-armeabi-v7a.apk"
+          "name": "ani-6.1.0-armeabi-v7a.apk",
+          "size": 35232153.6,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-armeabi-v7a.apk"
         },
         {
-          "name": "ani-6.0.0-alpha02-armeabi-v7a.apk.sha1",
+          "name": "ani-6.1.0-armeabi-v7a.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-armeabi-v7a.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-armeabi-v7a.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-linux-x86_64.appimage",
-          "size": 303772467.2,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-linux-x86_64.appimage"
+          "name": "ani-6.1.0-linux-x86_64.appimage",
+          "size": 336802611.2,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-linux-x86_64.appimage"
         },
         {
-          "name": "ani-6.0.0-alpha02-linux-x86_64.appimage.sha1",
+          "name": "ani-6.1.0-linux-x86_64.appimage.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-linux-x86_64.appimage.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-linux-x86_64.appimage.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-linux-x86_64.appimage.zsync",
+          "name": "ani-6.1.0-linux-x86_64.appimage.zsync",
           "size": 524288,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-linux-x86_64.appimage.zsync"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-linux-x86_64.appimage.zsync"
         },
         {
-          "name": "ani-6.0.0-alpha02-linux-x86_64.appimage.zsync.sha1",
+          "name": "ani-6.1.0-linux-x86_64.appimage.zsync.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-linux-x86_64.appimage.zsync.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-linux-x86_64.appimage.zsync.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-macos-aarch64.dmg",
-          "size": 287309824,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-macos-aarch64.dmg"
+          "name": "ani-6.1.0-macos-aarch64.dmg",
+          "size": 316460236.8,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-macos-aarch64.dmg"
         },
         {
-          "name": "ani-6.0.0-alpha02-macos-aarch64.dmg.sha1",
+          "name": "ani-6.1.0-macos-aarch64.dmg.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-macos-aarch64.dmg.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-macos-aarch64.dmg.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-macos-x86_64.zip",
-          "size": 306603622.4,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-macos-x86_64.zip"
+          "name": "ani-6.1.0-macos-x86_64.zip",
+          "size": 345925222.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-macos-x86_64.zip"
         },
         {
-          "name": "ani-6.0.0-alpha02-macos-x86_64.zip.sha1",
+          "name": "ani-6.1.0-macos-x86_64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-macos-x86_64.zip.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-macos-x86_64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk",
-          "size": 36071014.4,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk"
+          "name": "ani-6.1.0-universal.apk",
+          "size": 67318579.2,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk.cloudflare.qrcode.png",
+          "name": "ani-6.1.0-universal.apk.cloudflare.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk.cloudflare.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk.cloudflare.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk.cloudflare.qrcode.png.sha1",
+          "name": "ani-6.1.0-universal.apk.cloudflare.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk.cloudflare.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk.cloudflare.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk.github.qrcode.png",
+          "name": "ani-6.1.0-universal.apk.github.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk.github.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk.github.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk.github.qrcode.png.sha1",
+          "name": "ani-6.1.0-universal.apk.github.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk.github.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk.github.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-universal.apk.sha1",
+          "name": "ani-6.1.0-universal.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-universal.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-universal.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-windows-x86_64.zip",
-          "size": 286785536,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-windows-x86_64.zip"
+          "name": "ani-6.1.0-windows-aarch64.zip",
+          "size": 428657868.8,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-windows-aarch64.zip"
         },
         {
-          "name": "ani-6.0.0-alpha02-windows-x86_64.zip.sha1",
+          "name": "ani-6.1.0-windows-aarch64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-windows-x86_64.zip.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-windows-aarch64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02-x86_64.apk",
-          "size": 24222105.6,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-x86_64.apk"
+          "name": "ani-6.1.0-windows-x86_64.zip",
+          "size": 313419366.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-windows-x86_64.zip"
         },
         {
-          "name": "ani-6.0.0-alpha02-x86_64.apk.sha1",
+          "name": "ani-6.1.0-windows-x86_64.zip.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02-x86_64.apk.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-windows-x86_64.zip.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa",
-          "size": 31142707.2,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa"
+          "name": "ani-6.1.0-x86_64.apk",
+          "size": 37958451.2,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-x86_64.apk"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa.cloudflare.qrcode.png",
+          "name": "ani-6.1.0-x86_64.apk.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa.cloudflare.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0-x86_64.apk.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa.cloudflare.qrcode.png.sha1",
-          "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa.cloudflare.qrcode.png.sha1"
+          "name": "ani-6.1.0.ipa",
+          "size": 44459622.4,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa.github.qrcode.png",
+          "name": "ani-6.1.0.ipa.cloudflare.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa.github.qrcode.png"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa.cloudflare.qrcode.png"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa.github.qrcode.png.sha1",
+          "name": "ani-6.1.0.ipa.cloudflare.qrcode.png.sha1",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa.github.qrcode.png.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa.cloudflare.qrcode.png.sha1"
         },
         {
-          "name": "ani-6.0.0-alpha02.ipa.sha1",
+          "name": "ani-6.1.0.ipa.github.qrcode.png",
           "size": 0,
-          "url": "/SoftwareHub/动漫/Animeko/2026-07-14_v6.0.0-alpha02/ani-6.0.0-alpha02.ipa.sha1"
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa.github.qrcode.png"
+        },
+        {
+          "name": "ani-6.1.0.ipa.github.qrcode.png.sha1",
+          "size": 0,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa.github.qrcode.png.sha1"
+        },
+        {
+          "name": "ani-6.1.0.ipa.sha1",
+          "size": 0,
+          "url": "/SoftwareHub/动漫/Animeko/2026-08-28_v6.1.0/ani-6.1.0.ipa.sha1"
         }
       ]
     },
@@ -1837,66 +1857,71 @@
     {
       "category": "游戏",
       "project": "GameCheatsManager_游戏辅助管理",
-      "versionDir": "游戏/GameCheatsManager_游戏辅助管理/2026-03-16_v2.4.6",
+      "versionDir": "游戏/GameCheatsManager_游戏辅助管理/2026-09-19_v2.5.1",
       "files": [
         {
-          "name": "Game.Cheats.Manager.Setup.2.4.6.exe",
-          "size": 44669337.6,
-          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-03-16_v2.4.6/Game.Cheats.Manager.Setup.2.4.6.exe"
+          "name": "Game.Cheats.Manager.Portable.2.5.1.zip",
+          "size": 53791948.8,
+          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-09-19_v2.5.1/Game.Cheats.Manager.Portable.2.5.1.zip"
+        },
+        {
+          "name": "Game.Cheats.Manager.Setup.2.5.1.exe",
+          "size": 39426457.6,
+          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-09-19_v2.5.1/Game.Cheats.Manager.Setup.2.5.1.exe"
         }
       ]
     },
     {
       "category": "游戏",
       "project": "GameCheatsManager_游戏辅助管理",
-      "versionDir": "游戏/GameCheatsManager_游戏辅助管理/2026-03-08_v2.4.5",
+      "versionDir": "游戏/GameCheatsManager_游戏辅助管理/2026-08-22_v2.5.0",
       "files": [
         {
-          "name": "Game.Cheats.Manager.Setup.2.4.5.exe",
-          "size": 44669337.6,
-          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-03-08_v2.4.5/Game.Cheats.Manager.Setup.2.4.5.exe"
+          "name": "Game.Cheats.Manager.Portable.2.5.0.zip",
+          "size": 55993958.4,
+          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-08-22_v2.5.0/Game.Cheats.Manager.Portable.2.5.0.zip"
+        },
+        {
+          "name": "Game.Cheats.Manager.Setup.2.5.0.exe",
+          "size": 40999321.6,
+          "url": "/SoftwareHub/游戏/GameCheatsManager_游戏辅助管理/2026-08-22_v2.5.0/Game.Cheats.Manager.Setup.2.5.0.exe"
         }
       ]
     },
     {
       "category": "游戏",
       "project": "GameNative_游戏模拟器",
-      "versionDir": "游戏/GameNative_游戏模拟器/2026-07-26_v1.1.1",
+      "versionDir": "游戏/GameNative_游戏模拟器/2026-09-13_v1.2.1",
       "files": [
         {
-          "name": "gamenative-v1.1.1-legacy-xr.apk",
-          "size": 566231040,
-          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-07-26_v1.1.1/gamenative-v1.1.1-legacy-xr.apk"
+          "name": "gamenative-v1.2.1-legacy-xr.apk",
+          "size": 568537907.2,
+          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-09-13_v1.2.1/gamenative-v1.2.1-legacy-xr.apk"
         },
         {
-          "name": "gamenative-v1.1.1.apk",
-          "size": 566231040,
-          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-07-26_v1.1.1/gamenative-v1.1.1.apk"
+          "name": "gamenative-v1.2.1.apk",
+          "size": 567279616,
+          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-09-13_v1.2.1/gamenative-v1.2.1.apk"
         }
       ]
     },
     {
       "category": "游戏",
       "project": "GameNative_游戏模拟器",
-      "versionDir": "游戏/GameNative_游戏模拟器/2026-07-14_v1.1.1-prerelease",
+      "versionDir": "游戏/GameNative_游戏模拟器/2026-09-06_v1.2.1-prerelease",
       "files": [
         {
-          "name": "gamenative-v1.1.1-prerelease-legacy-xr.apk",
-          "size": 566021324.8,
-          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-07-14_v1.1.1-prerelease/gamenative-v1.1.1-prerelease-legacy-xr.apk"
+          "name": "gamenative-v1.2.1-prerelease-legacy-xr.apk",
+          "size": 568537907.2,
+          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-09-06_v1.2.1-prerelease/gamenative-v1.2.1-prerelease-legacy-xr.apk"
         },
         {
-          "name": "gamenative-v1.1.1-prerelease-modern.apk",
-          "size": 117964800,
-          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-07-14_v1.1.1-prerelease/gamenative-v1.1.1-prerelease-modern.apk"
-        },
-        {
-          "name": "gamenative-v1.1.1-prerelease.apk",
-          "size": 566021324.8,
-          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-07-14_v1.1.1-prerelease/gamenative-v1.1.1-prerelease.apk"
+          "name": "gamenative-v1.2.1-prerelease.apk",
+          "size": 567174758.4,
+          "url": "/SoftwareHub/游戏/GameNative_游戏模拟器/2026-09-06_v1.2.1-prerelease/gamenative-v1.2.1-prerelease.apk"
         }
       ]
     }
   ],
-  "updatedAt": "2026-07-26T18:21:26.756Z"
+  "updatedAt": "2026-09-21T21:32:47.299Z"
 }

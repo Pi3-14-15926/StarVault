@@ -1,5 +1,485 @@
 [
   {
+    "id": "mu4afctj8r21jd",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Android",
+    "filename": "anich-android-arm64-v8a-1.5.25.apk",
+    "size": "25.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-android-arm64-v8a-1.5.25.apk"
+  },
+  {
+    "id": "mu4afctj9aw6ra",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Android",
+    "filename": "anich-android-armeabi-v7a-1.5.25.apk",
+    "size": "23.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-android-armeabi-v7a-1.5.25.apk"
+  },
+  {
+    "id": "mu4afctje3gb6d",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Android",
+    "filename": "anich-android-universal-1.5.25.apk",
+    "size": "71.5 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-android-universal-1.5.25.apk"
+  },
+  {
+    "id": "mu4afctjos4pkj",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Android",
+    "filename": "anich-android-x86_64-1.5.25.apk",
+    "size": "25.6 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-android-x86_64-1.5.25.apk"
+  },
+  {
+    "id": "mu4afctjz9hhh9",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Other",
+    "filename": "anich-ios-no_sign-1.5.25.ipa",
+    "size": "39.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-ios-no_sign-1.5.25.ipa"
+  },
+  {
+    "id": "mu4afctj4uamgc",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.25.deb",
+    "size": "21.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-linux-1.5.25.deb"
+  },
+  {
+    "id": "mu4afctjtr2wfr",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.25.zip",
+    "size": "28.8 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-linux-1.5.25.zip"
+  },
+  {
+    "id": "mu4afctjo33rji",
+    "versionId": "mu4afctjcc481w",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.25.dmg",
+    "size": "53.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-macos-1.5.25.dmg"
+  },
+  {
+    "id": "mu4afctjuqjk6x",
+    "versionId": "mu4afctjcc481w",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.25.zip",
+    "size": "52.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-macos-1.5.25.zip"
+  },
+  {
+    "id": "mu4afctjys945q",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Other",
+    "filename": "anich-ohos-unsigned-1.5.25.hap",
+    "size": "68.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-ohos-unsigned-1.5.25.hap"
+  },
+  {
+    "id": "mu4afctjqbbxux",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Windows",
+    "filename": "anich-windows-1.5.25.zip",
+    "size": "47.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-windows-1.5.25.zip"
+  },
+  {
+    "id": "mu4afctjvcznsj",
+    "versionId": "mu4afctjcc481w",
+    "platform": "Windows",
+    "filename": "anich-windows-installer-1.5.25.exe",
+    "size": "36.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.25/anich-windows-installer-1.5.25.exe"
+  },
+  {
+    "id": "mtoha57o033zxe",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Android",
+    "filename": "anich-android-arm64-v8a-1.5.24.apk",
+    "size": "25.2 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-android-arm64-v8a-1.5.24.apk"
+  },
+  {
+    "id": "mtoha57omk6cqa",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Android",
+    "filename": "anich-android-armeabi-v7a-1.5.24.apk",
+    "size": "23.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-android-armeabi-v7a-1.5.24.apk"
+  },
+  {
+    "id": "mtoha57odep4ru",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Android",
+    "filename": "anich-android-universal-1.5.24.apk",
+    "size": "71.5 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-android-universal-1.5.24.apk"
+  },
+  {
+    "id": "mtoha57oenflok",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Android",
+    "filename": "anich-android-x86_64-1.5.24.apk",
+    "size": "25.6 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-android-x86_64-1.5.24.apk"
+  },
+  {
+    "id": "mtoha57o6en4cv",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Other",
+    "filename": "anich-ios-no_sign-1.5.24.ipa",
+    "size": "39.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-ios-no_sign-1.5.24.ipa"
+  },
+  {
+    "id": "mtoha57oi2u3hz",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.24.deb",
+    "size": "21.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-linux-1.5.24.deb"
+  },
+  {
+    "id": "mtoha57ot0doh6",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.24.zip",
+    "size": "28.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-linux-1.5.24.zip"
+  },
+  {
+    "id": "mtoha57ozf1ril",
+    "versionId": "mtoha57o48o5il",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.24.dmg",
+    "size": "53.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-macos-1.5.24.dmg"
+  },
+  {
+    "id": "mtoha57ocnzz8f",
+    "versionId": "mtoha57o48o5il",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.24.zip",
+    "size": "52.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-macos-1.5.24.zip"
+  },
+  {
+    "id": "mtoha57o0bku93",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Other",
+    "filename": "anich-ohos-unsigned-1.5.24.hap",
+    "size": "68.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-ohos-unsigned-1.5.24.hap"
+  },
+  {
+    "id": "mtoha57op4h19z",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Windows",
+    "filename": "anich-windows-1.5.24.zip",
+    "size": "47.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-windows-1.5.24.zip"
+  },
+  {
+    "id": "mtoha57ounsixe",
+    "versionId": "mtoha57o48o5il",
+    "platform": "Windows",
+    "filename": "anich-windows-installer-1.5.24.exe",
+    "size": "36.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.24/anich-windows-installer-1.5.24.exe"
+  },
+  {
+    "id": "mt8nj993x7m8b6",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Android",
+    "filename": "anich-android-arm64-v8a-1.5.23.apk",
+    "size": "25.2 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-android-arm64-v8a-1.5.23.apk"
+  },
+  {
+    "id": "mt8nj9934nu972",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Android",
+    "filename": "anich-android-armeabi-v7a-1.5.23.apk",
+    "size": "23.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-android-armeabi-v7a-1.5.23.apk"
+  },
+  {
+    "id": "mt8nj993and8vv",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Android",
+    "filename": "anich-android-universal-1.5.23.apk",
+    "size": "71.5 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-android-universal-1.5.23.apk"
+  },
+  {
+    "id": "mt8nj993ok4jaz",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Android",
+    "filename": "anich-android-x86_64-1.5.23.apk",
+    "size": "25.6 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-android-x86_64-1.5.23.apk"
+  },
+  {
+    "id": "mt8nj993i4xqan",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Other",
+    "filename": "anich-ios-no_sign-1.5.23.ipa",
+    "size": "39.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-ios-no_sign-1.5.23.ipa"
+  },
+  {
+    "id": "mt8nj993420sa7",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.23.deb",
+    "size": "21.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-linux-1.5.23.deb"
+  },
+  {
+    "id": "mt8nj993s1ibhy",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.23.zip",
+    "size": "28.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-linux-1.5.23.zip"
+  },
+  {
+    "id": "mt8nj993zbc9zb",
+    "versionId": "mt8nj993i6993i",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.23.dmg",
+    "size": "53.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-macos-1.5.23.dmg"
+  },
+  {
+    "id": "mt8nj993i5tnns",
+    "versionId": "mt8nj993i6993i",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.23.zip",
+    "size": "52.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-macos-1.5.23.zip"
+  },
+  {
+    "id": "mt8nj993yke4h4",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Other",
+    "filename": "anich-ohos-unsigned-1.5.23.hap",
+    "size": "68.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-ohos-unsigned-1.5.23.hap"
+  },
+  {
+    "id": "mt8nj993cy2tif",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Windows",
+    "filename": "anich-windows-1.5.23.zip",
+    "size": "47.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-windows-1.5.23.zip"
+  },
+  {
+    "id": "mt8nj993oh4pdo",
+    "versionId": "mt8nj993i6993i",
+    "platform": "Windows",
+    "filename": "anich-windows-installer-1.5.23.exe",
+    "size": "36.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.23/anich-windows-installer-1.5.23.exe"
+  },
+  {
+    "id": "mt784j85zal7v4",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Android",
+    "filename": "anich-android-arm64-v8a-1.5.22.apk",
+    "size": "25.2 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-android-arm64-v8a-1.5.22.apk"
+  },
+  {
+    "id": "mt784j85a6h30z",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Android",
+    "filename": "anich-android-armeabi-v7a-1.5.22.apk",
+    "size": "23.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-android-armeabi-v7a-1.5.22.apk"
+  },
+  {
+    "id": "mt784j8570wte2",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Android",
+    "filename": "anich-android-universal-1.5.22.apk",
+    "size": "71.5 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-android-universal-1.5.22.apk"
+  },
+  {
+    "id": "mt784j85x69mlx",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Android",
+    "filename": "anich-android-x86_64-1.5.22.apk",
+    "size": "25.6 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-android-x86_64-1.5.22.apk"
+  },
+  {
+    "id": "mt784j85mmxmia",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Other",
+    "filename": "anich-ios-no_sign-1.5.22.ipa",
+    "size": "39.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-ios-no_sign-1.5.22.ipa"
+  },
+  {
+    "id": "mt784j85j6hm9d",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.22.deb",
+    "size": "21.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-linux-1.5.22.deb"
+  },
+  {
+    "id": "mt784j85resi7d",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.22.zip",
+    "size": "28.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-linux-1.5.22.zip"
+  },
+  {
+    "id": "mt784j857zaynf",
+    "versionId": "mt784j8512b7wl",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.22.dmg",
+    "size": "53.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-macos-1.5.22.dmg"
+  },
+  {
+    "id": "mt784j8573ttwp",
+    "versionId": "mt784j8512b7wl",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.22.zip",
+    "size": "52.1 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-macos-1.5.22.zip"
+  },
+  {
+    "id": "mt784j85rbbi3p",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Other",
+    "filename": "anich-ohos-unsigned-1.5.22.hap",
+    "size": "68.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-ohos-unsigned-1.5.22.hap"
+  },
+  {
+    "id": "mt784j85ws36zm",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Windows",
+    "filename": "anich-windows-1.5.22.zip",
+    "size": "47.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-windows-1.5.22.zip"
+  },
+  {
+    "id": "mt784j85grbf5o",
+    "versionId": "mt784j8512b7wl",
+    "platform": "Windows",
+    "filename": "anich-windows-installer-1.5.22.exe",
+    "size": "36.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.22/anich-windows-installer-1.5.22.exe"
+  },
+  {
+    "id": "msriz5gj1hugym",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Android",
+    "filename": "anich-android-arm64-v8a-1.5.21.apk",
+    "size": "24.3 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-android-arm64-v8a-1.5.21.apk"
+  },
+  {
+    "id": "msriz5gjx0srvo",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Android",
+    "filename": "anich-android-armeabi-v7a-1.5.21.apk",
+    "size": "22.8 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-android-armeabi-v7a-1.5.21.apk"
+  },
+  {
+    "id": "msriz5gjm7oim4",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Android",
+    "filename": "anich-android-universal-1.5.21.apk",
+    "size": "67.6 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-android-universal-1.5.21.apk"
+  },
+  {
+    "id": "msriz5gjdsj8tc",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Android",
+    "filename": "anich-android-x86_64-1.5.21.apk",
+    "size": "24.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-android-x86_64-1.5.21.apk"
+  },
+  {
+    "id": "msriz5gjmaypzp",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Other",
+    "filename": "anich-ios-no_sign-1.5.21.ipa",
+    "size": "39.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-ios-no_sign-1.5.21.ipa"
+  },
+  {
+    "id": "msriz5gju7cemv",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.21.deb",
+    "size": "21.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-linux-1.5.21.deb"
+  },
+  {
+    "id": "msriz5gjeqhiup",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Linux",
+    "filename": "anich-linux-1.5.21.zip",
+    "size": "28.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-linux-1.5.21.zip"
+  },
+  {
+    "id": "msriz5gjfuphdq",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.21.dmg",
+    "size": "53.7 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-macos-1.5.21.dmg"
+  },
+  {
+    "id": "msriz5gj2nd1lo",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "MacOS",
+    "filename": "anich-macos-1.5.21.zip",
+    "size": "52.4 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-macos-1.5.21.zip"
+  },
+  {
+    "id": "msriz5gjml7pg7",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Other",
+    "filename": "anich-ohos-unsigned-1.5.21.hap",
+    "size": "68.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-ohos-unsigned-1.5.21.hap"
+  },
+  {
+    "id": "msriz5gjpf6vd5",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Windows",
+    "filename": "anich-windows-1.5.21.zip",
+    "size": "48.0 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-windows-1.5.21.zip"
+  },
+  {
+    "id": "msriz5gjdudjkz",
+    "versionId": "msriz5gj0ohwo5",
+    "platform": "Windows",
+    "filename": "anich-windows-installer-1.5.21.exe",
+    "size": "36.2 MB",
+    "url": "https://github.com/Sle2p/AniCh/releases/download/1.5.21/anich-windows-installer-1.5.21.exe"
+  },
+  {
     "id": "mrjbdwigqur2eu",
     "versionId": "mrjbdwigjjrukf",
     "platform": "Android",
@@ -2498,6 +2978,726 @@
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
   },
   {
+    "id": "mu2v8wqpktsek6",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.3.3.apk",
+    "size": "30.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_android_2.3.3.apk"
+  },
+  {
+    "id": "mu2v8wqpi3s6af",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.3.3_no_sign.ipa",
+    "size": "28.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_ios_2.3.3_no_sign.ipa"
+  },
+  {
+    "id": "mu2v8wqptpijhv",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.3_amd64.deb",
+    "size": "24.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_linux_2.3.3_amd64.deb"
+  },
+  {
+    "id": "mu2v8wqpby42ba",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.3_amd64.tar.gz",
+    "size": "29.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_linux_2.3.3_amd64.tar.gz"
+  },
+  {
+    "id": "mu2v8wqptjuyxw",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.3_arm64.deb",
+    "size": "23.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_linux_2.3.3_arm64.deb"
+  },
+  {
+    "id": "mu2v8wqp7h9bq2",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.3_arm64.tar.gz",
+    "size": "28.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_linux_2.3.3_arm64.tar.gz"
+  },
+  {
+    "id": "mu2v8wqppbqbrn",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.3.3.dmg",
+    "size": "51.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_macos_2.3.3.dmg"
+  },
+  {
+    "id": "mu2v8wqpjctl65",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.3.msix",
+    "size": "44.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_windows_2.3.3.msix"
+  },
+  {
+    "id": "mu2v8wqpmgl020",
+    "versionId": "mu2v8wqpujlyna",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.3.zip",
+    "size": "39.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.3/Kazumi_windows_2.3.3.zip"
+  },
+  {
+    "id": "mu2v8wqpvx6201",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.3.2.apk",
+    "size": "30.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_android_2.3.2.apk"
+  },
+  {
+    "id": "mu2v8wqp22p1ix",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.3.2_no_sign.ipa",
+    "size": "28.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_ios_2.3.2_no_sign.ipa"
+  },
+  {
+    "id": "mu2v8wqpulzr21",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.2_amd64.deb",
+    "size": "24.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_linux_2.3.2_amd64.deb"
+  },
+  {
+    "id": "mu2v8wqpialjrb",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.2_amd64.tar.gz",
+    "size": "29.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_linux_2.3.2_amd64.tar.gz"
+  },
+  {
+    "id": "mu2v8wqptgkh66",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.2_arm64.deb",
+    "size": "23.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_linux_2.3.2_arm64.deb"
+  },
+  {
+    "id": "mu2v8wqpfncsx4",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.2_arm64.tar.gz",
+    "size": "28.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_linux_2.3.2_arm64.tar.gz"
+  },
+  {
+    "id": "mu2v8wqpjyxewy",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.3.2.dmg",
+    "size": "51.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_macos_2.3.2.dmg"
+  },
+  {
+    "id": "mu2v8wqpoo5swt",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.2.msix",
+    "size": "44.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_windows_2.3.2.msix"
+  },
+  {
+    "id": "mu2v8wqpxcov1k",
+    "versionId": "mu2v8wqpcidvsw",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.2.zip",
+    "size": "39.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.2/Kazumi_windows_2.3.2.zip"
+  },
+  {
+    "id": "mtrhvj0ppamo8a",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.3.1.apk",
+    "size": "30.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_android_2.3.1.apk"
+  },
+  {
+    "id": "mtrhvj0pgqvmt6",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.3.1_no_sign.ipa",
+    "size": "28.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_ios_2.3.1_no_sign.ipa"
+  },
+  {
+    "id": "mtrhvj0ptfd0bc",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.1_amd64.deb",
+    "size": "24.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_linux_2.3.1_amd64.deb"
+  },
+  {
+    "id": "mtrhvj0p4pdkad",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.1_amd64.tar.gz",
+    "size": "29.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_linux_2.3.1_amd64.tar.gz"
+  },
+  {
+    "id": "mtrhvj0pf7j8gv",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.1_arm64.deb",
+    "size": "23.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_linux_2.3.1_arm64.deb"
+  },
+  {
+    "id": "mtrhvj0pubhfko",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.1_arm64.tar.gz",
+    "size": "28.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_linux_2.3.1_arm64.tar.gz"
+  },
+  {
+    "id": "mtrhvj0pbbjaw2",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.3.1.dmg",
+    "size": "51.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_macos_2.3.1.dmg"
+  },
+  {
+    "id": "mtrhvj0pcel4rh",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.1.msix",
+    "size": "44.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_windows_2.3.1.msix"
+  },
+  {
+    "id": "mtrhvj0pp5sxzg",
+    "versionId": "mtrhvj0p2c62he",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.1.zip",
+    "size": "39.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.1/Kazumi_windows_2.3.1.zip"
+  },
+  {
+    "id": "mtdh86fezqtakw",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.3.0.apk",
+    "size": "30.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_android_2.3.0.apk"
+  },
+  {
+    "id": "mtdh86fenroxme",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.3.0_no_sign.ipa",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_ios_2.3.0_no_sign.ipa"
+  },
+  {
+    "id": "mtdh86fe7pno4w",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.0_amd64.deb",
+    "size": "24.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_linux_2.3.0_amd64.deb"
+  },
+  {
+    "id": "mtdh86feud6q75",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.0_amd64.tar.gz",
+    "size": "29.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_linux_2.3.0_amd64.tar.gz"
+  },
+  {
+    "id": "mtdh86fe3i4nyn",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.0_arm64.deb",
+    "size": "23.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_linux_2.3.0_arm64.deb"
+  },
+  {
+    "id": "mtdh86fef6rsrc",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.3.0_arm64.tar.gz",
+    "size": "27.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_linux_2.3.0_arm64.tar.gz"
+  },
+  {
+    "id": "mtdh86fevdyd0q",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.3.0.dmg",
+    "size": "51.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_macos_2.3.0.dmg"
+  },
+  {
+    "id": "mtdh86fe9g6b8b",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.0.msix",
+    "size": "44.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_windows_2.3.0.msix"
+  },
+  {
+    "id": "mtdh86feuqfmk7",
+    "versionId": "mtdh86fehr1kh0",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.3.0.zip",
+    "size": "39.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.3.0/Kazumi_windows_2.3.0.zip"
+  },
+  {
+    "id": "mt2xq0aiqphc8k",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.9.apk",
+    "size": "30.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_android_2.2.9.apk"
+  },
+  {
+    "id": "mt2xq0aitdn7q5",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.9_no_sign.ipa",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_ios_2.2.9_no_sign.ipa"
+  },
+  {
+    "id": "mt2xq0aiibfz44",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.9_amd64.deb",
+    "size": "24.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_linux_2.2.9_amd64.deb"
+  },
+  {
+    "id": "mt2xq0aic5kc7d",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.9_amd64.tar.gz",
+    "size": "29.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_linux_2.2.9_amd64.tar.gz"
+  },
+  {
+    "id": "mt2xq0aiqvqv2d",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.9_arm64.deb",
+    "size": "23.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_linux_2.2.9_arm64.deb"
+  },
+  {
+    "id": "mt2xq0ailiwfzd",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.9_arm64.tar.gz",
+    "size": "27.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_linux_2.2.9_arm64.tar.gz"
+  },
+  {
+    "id": "mt2xq0aiyt1tds",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.9.dmg",
+    "size": "51.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_macos_2.2.9.dmg"
+  },
+  {
+    "id": "mt2xq0aiyhsuap",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.9.msix",
+    "size": "44.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_windows_2.2.9.msix"
+  },
+  {
+    "id": "mt2xq0aiiluh1e",
+    "versionId": "mt2xq0airax1j7",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.9.zip",
+    "size": "39.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.9/Kazumi_windows_2.2.9.zip"
+  },
+  {
+    "id": "msvs92zqhyg73y",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.8.apk",
+    "size": "30.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_android_2.2.8.apk"
+  },
+  {
+    "id": "msvs92zqems63a",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.8_no_sign.ipa",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_ios_2.2.8_no_sign.ipa"
+  },
+  {
+    "id": "msvs92zqrtrw34",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.8_amd64.deb",
+    "size": "24.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_linux_2.2.8_amd64.deb"
+  },
+  {
+    "id": "msvs92zqc8taqv",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.8_amd64.tar.gz",
+    "size": "29.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_linux_2.2.8_amd64.tar.gz"
+  },
+  {
+    "id": "msvs92zqccbamb",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.8_arm64.deb",
+    "size": "23.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_linux_2.2.8_arm64.deb"
+  },
+  {
+    "id": "msvs92zqfu2e64",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.8_arm64.tar.gz",
+    "size": "27.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_linux_2.2.8_arm64.tar.gz"
+  },
+  {
+    "id": "msvs92zq9ot14z",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.8.dmg",
+    "size": "51.4 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_macos_2.2.8.dmg"
+  },
+  {
+    "id": "msvs92zqt87xgg",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.8.msix",
+    "size": "44.1 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_windows_2.2.8.msix"
+  },
+  {
+    "id": "msvs92zqpyx7n5",
+    "versionId": "msvs92zqg8dz83",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.8.zip",
+    "size": "39.5 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.8/Kazumi_windows_2.2.8.zip"
+  },
+  {
+    "id": "mskd0xwxk0h820",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.7.apk",
+    "size": "30.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_android_2.2.7.apk"
+  },
+  {
+    "id": "mskd0xwxg8g1gu",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.7_no_sign.ipa",
+    "size": "28.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_ios_2.2.7_no_sign.ipa"
+  },
+  {
+    "id": "mskd0xwx4nk2p1",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.7_amd64.deb",
+    "size": "24.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_linux_2.2.7_amd64.deb"
+  },
+  {
+    "id": "mskd0xwxm2uqf7",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.7_amd64.tar.gz",
+    "size": "29.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_linux_2.2.7_amd64.tar.gz"
+  },
+  {
+    "id": "mskd0xwxy94654",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.7_arm64.deb",
+    "size": "23.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_linux_2.2.7_arm64.deb"
+  },
+  {
+    "id": "mskd0xwxs5tza0",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.7_arm64.tar.gz",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_linux_2.2.7_arm64.tar.gz"
+  },
+  {
+    "id": "mskd0xwxv1in36",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.7.dmg",
+    "size": "51.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_macos_2.2.7.dmg"
+  },
+  {
+    "id": "mskd0xwx5djzyr",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.7.msix",
+    "size": "44.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_windows_2.2.7.msix"
+  },
+  {
+    "id": "mskd0xwx39dd5f",
+    "versionId": "mskd0xwx63dbhg",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.7.zip",
+    "size": "40.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.7/Kazumi_windows_2.2.7.zip"
+  },
+  {
+    "id": "msae1r9l8behj1",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.6.apk",
+    "size": "30.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_android_2.2.6.apk"
+  },
+  {
+    "id": "msae1r9lp2cbyu",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.6_no_sign.ipa",
+    "size": "28.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_ios_2.2.6_no_sign.ipa"
+  },
+  {
+    "id": "msae1r9lp7hgcb",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.6_amd64.deb",
+    "size": "24.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_linux_2.2.6_amd64.deb"
+  },
+  {
+    "id": "msae1r9lbiy8t4",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.6_amd64.tar.gz",
+    "size": "29.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_linux_2.2.6_amd64.tar.gz"
+  },
+  {
+    "id": "msae1r9l6wfmia",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.6_arm64.deb",
+    "size": "23.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_linux_2.2.6_arm64.deb"
+  },
+  {
+    "id": "msae1r9lkxodv1",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.6_arm64.tar.gz",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_linux_2.2.6_arm64.tar.gz"
+  },
+  {
+    "id": "msae1r9l8n2o84",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.6.dmg",
+    "size": "51.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_macos_2.2.6.dmg"
+  },
+  {
+    "id": "msae1r9lueo4ed",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.6.msix",
+    "size": "44.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_windows_2.2.6.msix"
+  },
+  {
+    "id": "msae1r9ldhfyby",
+    "versionId": "msae1r9lh4gt6f",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.6.zip",
+    "size": "40.0 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.6/Kazumi_windows_2.2.6.zip"
+  },
+  {
+    "id": "ms907nhneqlslb",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.5.apk",
+    "size": "29.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_android_2.2.5.apk"
+  },
+  {
+    "id": "ms907nhop0w7vu",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.5_no_sign.ipa",
+    "size": "28.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_ios_2.2.5_no_sign.ipa"
+  },
+  {
+    "id": "ms907nhoh17xoq",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.5_amd64.deb",
+    "size": "24.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_linux_2.2.5_amd64.deb"
+  },
+  {
+    "id": "ms907nhosg54f4",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.5_amd64.tar.gz",
+    "size": "29.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_linux_2.2.5_amd64.tar.gz"
+  },
+  {
+    "id": "ms907nhot46y2j",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.5_arm64.deb",
+    "size": "23.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_linux_2.2.5_arm64.deb"
+  },
+  {
+    "id": "ms907nhor1j973",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.5_arm64.tar.gz",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_linux_2.2.5_arm64.tar.gz"
+  },
+  {
+    "id": "ms907nho0w5jt2",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.5.dmg",
+    "size": "51.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_macos_2.2.5.dmg"
+  },
+  {
+    "id": "ms907nhoy7eymx",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.5.msix",
+    "size": "44.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_windows_2.2.5.msix"
+  },
+  {
+    "id": "ms907nhor2iqbp",
+    "versionId": "ms907nhnrjwl91",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.5.zip",
+    "size": "39.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.5/Kazumi_windows_2.2.5.zip"
+  },
+  {
+    "id": "ms7klfamh7dwfh",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Android",
+    "filename": "Kazumi_android_2.2.4.apk",
+    "size": "29.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_android_2.2.4.apk"
+  },
+  {
+    "id": "ms7klfam2lqbn2",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Other",
+    "filename": "Kazumi_ios_2.2.4_no_sign.ipa",
+    "size": "27.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_ios_2.2.4_no_sign.ipa"
+  },
+  {
+    "id": "ms7klfam7vuvsa",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.4_amd64.deb",
+    "size": "24.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_linux_2.2.4_amd64.deb"
+  },
+  {
+    "id": "ms7klfam7r2vyn",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.4_amd64.tar.gz",
+    "size": "29.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_linux_2.2.4_amd64.tar.gz"
+  },
+  {
+    "id": "ms7klfamj8mcq9",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.4_arm64.deb",
+    "size": "23.7 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_linux_2.2.4_arm64.deb"
+  },
+  {
+    "id": "ms7klfamwj1q81",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Linux",
+    "filename": "Kazumi_linux_2.2.4_arm64.tar.gz",
+    "size": "28.3 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_linux_2.2.4_arm64.tar.gz"
+  },
+  {
+    "id": "ms7klfamkb2vfu",
+    "versionId": "ms7klfam92urgd",
+    "platform": "MacOS",
+    "filename": "Kazumi_macos_2.2.4.dmg",
+    "size": "51.2 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_macos_2.2.4.dmg"
+  },
+  {
+    "id": "ms7klfamlac9cu",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.4.msix",
+    "size": "44.6 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_windows_2.2.4.msix"
+  },
+  {
+    "id": "ms7klfamyhhd3k",
+    "versionId": "ms7klfam92urgd",
+    "platform": "Windows",
+    "filename": "Kazumi_windows_2.2.4.zip",
+    "size": "39.9 MB",
+    "url": "https://github.com/Predidit/Kazumi/releases/download/2.2.4/Kazumi_windows_2.2.4.zip"
+  },
+  {
     "id": "mrxkg8ub2rgws9",
     "versionId": "mrxkg8ubh8ax3r",
     "platform": "Android",
@@ -4400,6 +5600,1686 @@
     "url": "https://github.com/Predidit/Kazumi/releases/download/1.9.3/Kazumi_windows_1.9.3.zip",
     "downloadCount": 27401,
     "downloadCountSyncedAt": "2026-06-16T09:42:58.547Z"
+  },
+  {
+    "id": "mu5q4ezueaowbv",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-arm64-v8a.apk",
+    "size": "35.1 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-arm64-v8a.apk"
+  },
+  {
+    "id": "mu5q4ezuvl3rfd",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "mu5q4ezusl269n",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-armeabi-v7a.apk",
+    "size": "33.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-armeabi-v7a.apk"
+  },
+  {
+    "id": "mu5q4ezun08zdr",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "mu5q4ezuc77y2i",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Linux",
+    "filename": "ani-6.2.0-alpha01-linux-x86_64.appimage",
+    "size": "321.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage"
+  },
+  {
+    "id": "mu5q4ezupvg2kn",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Linux",
+    "filename": "ani-6.2.0-alpha01-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "mu5q4ezuh87zim",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Linux",
+    "filename": "ani-6.2.0-alpha01-linux-x86_64.appimage.zsync",
+    "size": "0.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "mu5q4ezu7cq4jv",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Linux",
+    "filename": "ani-6.2.0-alpha01-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "mu5q4ezu7twyku",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "MacOS",
+    "filename": "ani-6.2.0-alpha01-macos-aarch64.dmg",
+    "size": "302.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-macos-aarch64.dmg"
+  },
+  {
+    "id": "mu5q4ezubnn8gy",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "MacOS",
+    "filename": "ani-6.2.0-alpha01-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "mu5q4ezurp529w",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "MacOS",
+    "filename": "ani-6.2.0-alpha01-macos-x86_64.zip",
+    "size": "330.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-macos-x86_64.zip"
+  },
+  {
+    "id": "mu5q4ezur38izy",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "MacOS",
+    "filename": "ani-6.2.0-alpha01-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "mu5q4ezugtugh0",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk",
+    "size": "64.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk"
+  },
+  {
+    "id": "mu5q4ezu7s5x83",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mu5q4ezuuqk57k",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mu5q4ezulxng5c",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "mu5q4ezumz0f1j",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mu5q4ezuecrygl",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-universal.apk.sha1"
+  },
+  {
+    "id": "mu5q4ezuxaa8zz",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Windows",
+    "filename": "ani-6.2.0-alpha01-windows-aarch64.zip",
+    "size": "410.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-windows-aarch64.zip"
+  },
+  {
+    "id": "mu5q4ezuatir4m",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Windows",
+    "filename": "ani-6.2.0-alpha01-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "mu5q4ezu7q0jwf",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Windows",
+    "filename": "ani-6.2.0-alpha01-windows-x86_64.zip",
+    "size": "299.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-windows-x86_64.zip"
+  },
+  {
+    "id": "mu5q4ezuj545ad",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Windows",
+    "filename": "ani-6.2.0-alpha01-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "mu5q4ezuqx5s91",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-x86_64.apk",
+    "size": "36.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-x86_64.apk"
+  },
+  {
+    "id": "mu5q4ezut1dc8q",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Android",
+    "filename": "ani-6.2.0-alpha01-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01-x86_64.apk.sha1"
+  },
+  {
+    "id": "mu5q4ezug8wdd6",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa",
+    "size": "42.7 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa"
+  },
+  {
+    "id": "mu5q4ezud9enf0",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mu5q4ezuyz7qzw",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mu5q4ezuym3yqk",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.github.qrcode.png"
+  },
+  {
+    "id": "mu5q4ezu9zm6bg",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mu5q4ezum3s11o",
+    "versionId": "mu5q4ezuydsmbe",
+    "platform": "Other",
+    "filename": "ani-6.2.0-alpha01.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.2.0-alpha01/ani-6.2.0-alpha01.ipa.sha1"
+  },
+  {
+    "id": "mtdh8700hdt3gr",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-arm64-v8a.apk",
+    "size": "34.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-arm64-v8a.apk"
+  },
+  {
+    "id": "mtdh87006zkutt",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "mtdh8700ncgpbb",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-armeabi-v7a.apk",
+    "size": "33.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtdh8700sfqiap",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "mtdh8700p3q3z3",
+    "versionId": "mtdh87005capu1",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-linux-x86_64.appimage",
+    "size": "321.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-linux-x86_64.appimage"
+  },
+  {
+    "id": "mtdh8700nvgk9e",
+    "versionId": "mtdh87005capu1",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "mtdh8700dpnvhw",
+    "versionId": "mtdh87005capu1",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "mtdh870012qcz8",
+    "versionId": "mtdh87005capu1",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "mtdh87001xm88u",
+    "versionId": "mtdh87005capu1",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-macos-aarch64.dmg",
+    "size": "301.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-macos-aarch64.dmg"
+  },
+  {
+    "id": "mtdh8700l1f8gz",
+    "versionId": "mtdh87005capu1",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "mtdh870076pmas",
+    "versionId": "mtdh87005capu1",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-macos-x86_64.zip",
+    "size": "329.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-macos-x86_64.zip"
+  },
+  {
+    "id": "mtdh87003bw7si",
+    "versionId": "mtdh87005capu1",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "mtdh8700d2uyd4",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk",
+    "size": "64.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk"
+  },
+  {
+    "id": "mtdh87000q4g8x",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mtdh8700caao4n",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mtdh8700e77xwp",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "mtdh8700l5xi9j",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mtdh8700dak524",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-universal.apk.sha1"
+  },
+  {
+    "id": "mtdh87003dvqx5",
+    "versionId": "mtdh87005capu1",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-windows-aarch64.zip",
+    "size": "408.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-windows-aarch64.zip"
+  },
+  {
+    "id": "mtdh8700oxkz7r",
+    "versionId": "mtdh87005capu1",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "mtdh8700insdty",
+    "versionId": "mtdh87005capu1",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-windows-x86_64.zip",
+    "size": "298.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-windows-x86_64.zip"
+  },
+  {
+    "id": "mtdh8700tri7to",
+    "versionId": "mtdh87005capu1",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "mtdh8700970621",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-x86_64.apk",
+    "size": "36.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-x86_64.apk"
+  },
+  {
+    "id": "mtdh8700opcgmp",
+    "versionId": "mtdh87005capu1",
+    "platform": "Android",
+    "filename": "ani-6.1.0-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0-x86_64.apk.sha1"
+  },
+  {
+    "id": "mtdh8700s899is",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa",
+    "size": "42.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa"
+  },
+  {
+    "id": "mtdh8700wmavm0",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mtdh8700hs0c6l",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mtdh8700tlvqvz",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa.github.qrcode.png"
+  },
+  {
+    "id": "mtdh8700rf1thh",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mtdh8700slve5x",
+    "versionId": "mtdh87005capu1",
+    "platform": "Other",
+    "filename": "ani-6.1.0.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa.sha1"
+  },
+  {
+    "id": "mtc1q4sour6dh2",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-arm64-v8a.apk",
+    "size": "34.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-arm64-v8a.apk"
+  },
+  {
+    "id": "mtc1q4sopaa3tf",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "mtc1q4soi8jtoi",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-armeabi-v7a.apk",
+    "size": "33.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-armeabi-v7a.apk"
+  },
+  {
+    "id": "mtc1q4so6a0yev",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "mtc1q4so29dnav",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-beta01-linux-x86_64.appimage",
+    "size": "321.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-linux-x86_64.appimage"
+  },
+  {
+    "id": "mtc1q4so96sd0q",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-beta01-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "mtc1q4soogjl43",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-beta01-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "mtc1q4so91mpx3",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-beta01-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "mtc1q4soupzzii",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-beta01-macos-aarch64.dmg",
+    "size": "301.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-macos-aarch64.dmg"
+  },
+  {
+    "id": "mtc1q4soh9sxom",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-beta01-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "mtc1q4soxgnsjp",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-beta01-macos-x86_64.zip",
+    "size": "329.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-macos-x86_64.zip"
+  },
+  {
+    "id": "mtc1q4so33eqcm",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-beta01-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "mtc1q4sovh9yyy",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk",
+    "size": "64.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk"
+  },
+  {
+    "id": "mtc1q4sozh0iaf",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mtc1q4so50ompm",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mtc1q4son1735o",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "mtc1q4soyy8wws",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mtc1q4sotbmzd6",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-universal.apk.sha1"
+  },
+  {
+    "id": "mtc1q4sojr4fsp",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-beta01-windows-aarch64.zip",
+    "size": "408.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-windows-aarch64.zip"
+  },
+  {
+    "id": "mtc1q4so8jzcv0",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-beta01-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "mtc1q4sob4ao4h",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-beta01-windows-x86_64.zip",
+    "size": "298.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-windows-x86_64.zip"
+  },
+  {
+    "id": "mtc1q4sovou6ws",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-beta01-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "mtc1q4so9rctyy",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-x86_64.apk",
+    "size": "36.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-x86_64.apk"
+  },
+  {
+    "id": "mtc1q4so6rtvxg",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Android",
+    "filename": "ani-6.1.0-beta01-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01-x86_64.apk.sha1"
+  },
+  {
+    "id": "mtc1q4sonspnuq",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa",
+    "size": "42.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa"
+  },
+  {
+    "id": "mtc1q4sob6xzd1",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mtc1q4sowqonq8",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mtc1q4so3yb8rn",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa.github.qrcode.png"
+  },
+  {
+    "id": "mtc1q4sov4v0ml",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mtc1q4so4awxtg",
+    "versionId": "mtc1q4so9ctvji",
+    "platform": "Other",
+    "filename": "ani-6.1.0-beta01.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-beta01/ani-6.1.0-beta01.ipa.sha1"
+  },
+  {
+    "id": "mt5sd1ba8139zu",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-arm64-v8a.apk",
+    "size": "34.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-arm64-v8a.apk"
+  },
+  {
+    "id": "mt5sd1baf7qg8d",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "mt5sd1baknw4bo",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-armeabi-v7a.apk",
+    "size": "33.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt5sd1baoewv73",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "mt5sd1batykqro",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha03-linux-x86_64.appimage",
+    "size": "321.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-linux-x86_64.appimage"
+  },
+  {
+    "id": "mt5sd1ba6oambb",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha03-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "mt5sd1bafeegpb",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha03-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "mt5sd1bal2pglb",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha03-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "mt5sd1ba98a41s",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha03-macos-aarch64.dmg",
+    "size": "301.7 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-macos-aarch64.dmg"
+  },
+  {
+    "id": "mt5sd1bags1zw4",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha03-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "mt5sd1bakz4eif",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha03-macos-x86_64.zip",
+    "size": "329.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-macos-x86_64.zip"
+  },
+  {
+    "id": "mt5sd1bajf24ik",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha03-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1ban90qfx",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk",
+    "size": "64.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk"
+  },
+  {
+    "id": "mt5sd1ba7heyu0",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mt5sd1bam5jx0m",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1baeexnwi",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "mt5sd1bai87avw",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1ba0fiw2k",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-universal.apk.sha1"
+  },
+  {
+    "id": "mt5sd1bau0hnuo",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha03-windows-aarch64.zip",
+    "size": "408.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-windows-aarch64.zip"
+  },
+  {
+    "id": "mt5sd1bavx7ggx",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha03-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1ba2438gt",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha03-windows-x86_64.zip",
+    "size": "298.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-windows-x86_64.zip"
+  },
+  {
+    "id": "mt5sd1bagodjph",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha03-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1bawjnx6g",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-x86_64.apk",
+    "size": "36.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-x86_64.apk"
+  },
+  {
+    "id": "mt5sd1bape5d9m",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha03-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03-x86_64.apk.sha1"
+  },
+  {
+    "id": "mt5sd1batjqym3",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa",
+    "size": "42.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa"
+  },
+  {
+    "id": "mt5sd1bacx0z6v",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mt5sd1ba50kuov",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1babi7mp4",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa.github.qrcode.png"
+  },
+  {
+    "id": "mt5sd1ba6yt79r",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1bantbkj0",
+    "versionId": "mt5sd1ban1pk1y",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha03.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha03/ani-6.1.0-alpha03.ipa.sha1"
+  },
+  {
+    "id": "mt5sd1bardwn7v",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-arm64-v8a.apk",
+    "size": "34.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-arm64-v8a.apk"
+  },
+  {
+    "id": "mt5sd1baz7pz3f",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "mt5sd1ba9mvxjv",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-armeabi-v7a.apk",
+    "size": "33.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-armeabi-v7a.apk"
+  },
+  {
+    "id": "mt5sd1baaj7ohw",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "mt5sd1barn6hn3",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha02-linux-x86_64.appimage",
+    "size": "321.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-linux-x86_64.appimage"
+  },
+  {
+    "id": "mt5sd1bahwb8zx",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha02-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "mt5sd1baj5oike",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha02-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "mt5sd1bauc9wu2",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Linux",
+    "filename": "ani-6.1.0-alpha02-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "mt5sd1bamlgov1",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha02-macos-aarch64.dmg",
+    "size": "301.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-macos-aarch64.dmg"
+  },
+  {
+    "id": "mt5sd1ba78175g",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha02-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "mt5sd1baiuyvvv",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha02-macos-x86_64.zip",
+    "size": "329.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-macos-x86_64.zip"
+  },
+  {
+    "id": "mt5sd1bafxka5a",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "MacOS",
+    "filename": "ani-6.1.0-alpha02-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1bak3m6fb",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk",
+    "size": "64.1 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk"
+  },
+  {
+    "id": "mt5sd1bao0884t",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mt5sd1ba0paoeh",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1baodrv9p",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "mt5sd1bahtsowf",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1ba0g7qgq",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-universal.apk.sha1"
+  },
+  {
+    "id": "mt5sd1bawyyrxu",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha02-windows-aarch64.zip",
+    "size": "408.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-windows-aarch64.zip"
+  },
+  {
+    "id": "mt5sd1ba7ribc8",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha02-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1baiwluj7",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha02-windows-x86_64.zip",
+    "size": "298.7 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-windows-x86_64.zip"
+  },
+  {
+    "id": "mt5sd1ba5genet",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Windows",
+    "filename": "ani-6.1.0-alpha02-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "mt5sd1bassje0s",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-x86_64.apk",
+    "size": "36.1 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-x86_64.apk"
+  },
+  {
+    "id": "mt5sd1barvqf7y",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Android",
+    "filename": "ani-6.1.0-alpha02-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02-x86_64.apk.sha1"
+  },
+  {
+    "id": "mt5sd1ba8n66hp",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa",
+    "size": "42.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa"
+  },
+  {
+    "id": "mt5sd1babrp023",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "mt5sd1banww2cb",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1bac93koc",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa.github.qrcode.png"
+  },
+  {
+    "id": "mt5sd1balyw1sl",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "mt5sd1bammnf2y",
+    "versionId": "mt5sd1ba4gcca7",
+    "platform": "Other",
+    "filename": "ani-6.1.0-alpha02.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.1.0-alpha02/ani-6.1.0-alpha02.ipa.sha1"
+  },
+  {
+    "id": "msbtkbkajhr4xv",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-arm64-v8a.apk",
+    "size": "33.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-arm64-v8a.apk"
+  },
+  {
+    "id": "msbtkbkaeni8z7",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "msbtkbka7t0axa",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-armeabi-v7a.apk",
+    "size": "32.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-armeabi-v7a.apk"
+  },
+  {
+    "id": "msbtkbka5902yr",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "msbtkbkaf8avyu",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-linux-x86_64.appimage",
+    "size": "321.2 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-linux-x86_64.appimage"
+  },
+  {
+    "id": "msbtkbkae5fx3o",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "msbtkbkapzwdkg",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "msbtkbkauqoq2w",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "msbtkbkafwetix",
+    "versionId": "msbtkbkaf17953",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-macos-aarch64.dmg",
+    "size": "300.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-macos-aarch64.dmg"
+  },
+  {
+    "id": "msbtkbka89svma",
+    "versionId": "msbtkbkaf17953",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "msbtkbkapi1wqr",
+    "versionId": "msbtkbkaf17953",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-macos-x86_64.zip",
+    "size": "319.3 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-macos-x86_64.zip"
+  },
+  {
+    "id": "msbtkbka57pq4c",
+    "versionId": "msbtkbkaf17953",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "msbtkbkatxl7e9",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk",
+    "size": "61.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk"
+  },
+  {
+    "id": "msbtkbka7z98nc",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "msbtkbkam3o3xw",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "msbtkbkar4ooq8",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "msbtkbka7rohp7",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "msbtkbkaa0c2nf",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-universal.apk.sha1"
+  },
+  {
+    "id": "msbtkbka1i9yu0",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-windows-aarch64.zip",
+    "size": "408.7 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-windows-aarch64.zip"
+  },
+  {
+    "id": "msbtkbka78a6d0",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "msbtkbkaix0ien",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-windows-x86_64.zip",
+    "size": "298.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-windows-x86_64.zip"
+  },
+  {
+    "id": "msbtkbkara9vpm",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "msbtkbkad2078m",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-x86_64.apk",
+    "size": "34.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-x86_64.apk"
+  },
+  {
+    "id": "msbtkbkad9lzhj",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Android",
+    "filename": "ani-6.0.0-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0-x86_64.apk.sha1"
+  },
+  {
+    "id": "msbtkbka3f3s60",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa",
+    "size": "39.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa"
+  },
+  {
+    "id": "msbtkbkazvknvi",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "msbtkbkax4bf95",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "msbtkbkaqj8ltx",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa.github.qrcode.png"
+  },
+  {
+    "id": "msbtkbka24dx4i",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "msbtkbkatk5m6l",
+    "versionId": "msbtkbkaf17953",
+    "platform": "Other",
+    "filename": "ani-6.0.0.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0/ani-6.0.0.ipa.sha1"
+  },
+  {
+    "id": "ms4pxa64kajr89",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-arm64-v8a.apk",
+    "size": "32.7 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-arm64-v8a.apk"
+  },
+  {
+    "id": "ms4pxa649jx6ux",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-arm64-v8a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-arm64-v8a.apk.sha1"
+  },
+  {
+    "id": "ms4pxa649xwrhf",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-armeabi-v7a.apk",
+    "size": "31.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-armeabi-v7a.apk"
+  },
+  {
+    "id": "ms4pxa64ia7sn0",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-armeabi-v7a.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-armeabi-v7a.apk.sha1"
+  },
+  {
+    "id": "ms4pxa64y1srtt",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-beta02-linux-x86_64.appimage",
+    "size": "320.3 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-linux-x86_64.appimage"
+  },
+  {
+    "id": "ms4pxa648ya8r5",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-beta02-linux-x86_64.appimage.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-linux-x86_64.appimage.sha1"
+  },
+  {
+    "id": "ms4pxa644lq78f",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-beta02-linux-x86_64.appimage.zsync",
+    "size": "0.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-linux-x86_64.appimage.zsync"
+  },
+  {
+    "id": "ms4pxa64k2uab7",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Linux",
+    "filename": "ani-6.0.0-beta02-linux-x86_64.appimage.zsync.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-linux-x86_64.appimage.zsync.sha1"
+  },
+  {
+    "id": "ms4pxa64a4cp60",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-beta02-macos-aarch64.dmg",
+    "size": "299.4 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-macos-aarch64.dmg"
+  },
+  {
+    "id": "ms4pxa64xn1pnh",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-beta02-macos-aarch64.dmg.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-macos-aarch64.dmg.sha1"
+  },
+  {
+    "id": "ms4pxa64z60n8l",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-beta02-macos-x86_64.zip",
+    "size": "318.5 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-macos-x86_64.zip"
+  },
+  {
+    "id": "ms4pxa646bxz1a",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "MacOS",
+    "filename": "ani-6.0.0-beta02-macos-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-macos-x86_64.zip.sha1"
+  },
+  {
+    "id": "ms4pxa64ggmxef",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk",
+    "size": "60.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk"
+  },
+  {
+    "id": "ms4pxa64vitqy9",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk.cloudflare.qrcode.png"
+  },
+  {
+    "id": "ms4pxa64hakrtq",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "ms4pxa64gajjcj",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk.github.qrcode.png"
+  },
+  {
+    "id": "ms4pxa644f031a",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk.github.qrcode.png.sha1"
+  },
+  {
+    "id": "ms4pxa644lhl5p",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-universal.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-universal.apk.sha1"
+  },
+  {
+    "id": "ms4pxa64ra7i4b",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-beta02-windows-aarch64.zip",
+    "size": "407.9 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-windows-aarch64.zip"
+  },
+  {
+    "id": "ms4pxa64gi9eyu",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-beta02-windows-aarch64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-windows-aarch64.zip.sha1"
+  },
+  {
+    "id": "ms4pxa64h4eake",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-beta02-windows-x86_64.zip",
+    "size": "297.8 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-windows-x86_64.zip"
+  },
+  {
+    "id": "ms4pxa64b6sn8a",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Windows",
+    "filename": "ani-6.0.0-beta02-windows-x86_64.zip.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-windows-x86_64.zip.sha1"
+  },
+  {
+    "id": "ms4pxa64xlinyg",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-x86_64.apk",
+    "size": "34.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-x86_64.apk"
+  },
+  {
+    "id": "ms4pxa649ih3s6",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Android",
+    "filename": "ani-6.0.0-beta02-x86_64.apk.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02-x86_64.apk.sha1"
+  },
+  {
+    "id": "ms4pxa64jp89q6",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa",
+    "size": "38.6 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa"
+  },
+  {
+    "id": "ms4pxa64t4u545",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa.cloudflare.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa.cloudflare.qrcode.png"
+  },
+  {
+    "id": "ms4pxa64m5cma7",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa.cloudflare.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa.cloudflare.qrcode.png.sha1"
+  },
+  {
+    "id": "ms4pxa64vxbbbo",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa.github.qrcode.png",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa.github.qrcode.png"
+  },
+  {
+    "id": "ms4pxa64h1uwas",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa.github.qrcode.png.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa.github.qrcode.png.sha1"
+  },
+  {
+    "id": "ms4pxa64zc2gw7",
+    "versionId": "ms4pxa63dum0tv",
+    "platform": "Other",
+    "filename": "ani-6.0.0-beta02.ipa.sha1",
+    "size": "0.0 MB",
+    "url": "https://github.com/open-ani/animeko/releases/download/v6.0.0-beta02/ani-6.0.0-beta02.ipa.sha1"
   },
   {
     "id": "mryz6ivdwa63ke",
